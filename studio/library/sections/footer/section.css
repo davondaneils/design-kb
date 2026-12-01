@@ -1,0 +1,69 @@
+/* footer: Phone first footer on the dark surface. */
+.ft { --ft-gap: var(--space-8); position: relative; overflow: hidden; background: var(--color-bg); color: var(--color-text); font: var(--weight-regular) var(--text-base)/var(--leading-body) var(--font-sans); }
+.ft, .ft *, .ft *::before, .ft *::after { box-sizing: border-box; }
+.ft .nw { white-space: nowrap; }
+.ft :where(h2, p, ul, address) { margin: 0; }
+.ft :where(ul) { padding: 0; list-style: none; }
+.ft-in { position: relative; max-width: calc(var(--size-content-max) + 2 * var(--space-gutter)); margin: 0 auto; padding: var(--space-section) var(--space-gutter) 40px; }   
+.ft a:not(.btn) { color: inherit; text-decoration: none; }
+.ft-list a, .ft-addr a, .ft-legal a, .ft-facts a { background: linear-gradient(currentColor 0 0) 0 100% / 0 1px no-repeat; transition: background-size var(--duration-light) var(--ease-light); }
+@media (hover: hover) { .ft-list a:hover, .ft-addr a:hover, .ft-legal a:hover, .ft-facts a:hover { background-size: 100% 1px; } }
+.ft a:not(.btn):focus-visible { outline: 2px solid var(--color-focus-ring); outline-offset: 6px; border-radius: 8px; }
+.ft-label, .ft-eyebrow { font: var(--weight-semibold) var(--text-sm)/var(--leading-label) var(--font-sans); letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--color-text-muted); }
+.ft-eyebrow { color: var(--color-accent); }
+.ft-call { display: grid; gap: var(--space-6); padding-bottom: var(--ft-gap); margin-bottom: var(--ft-gap); border-bottom: 1px solid var(--color-border); }
+.ft-call > div { display: grid; gap: var(--space-4); justify-items: start; }
+.ft-call .btn { width: 100%; justify-content: center; }
+.ft-phone { display: block; font: var(--weight-regular) var(--text-heading-2)/var(--leading-heading) var(--font-serif); letter-spacing: var(--tracking-heading); font-variant-numeric: lining-nums; }
+.ft-sub { color: var(--color-text-muted); }
+.ft-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-7) var(--space-5); }
+.ft-visit { grid-column: 1 / -1; margin-bottom: calc(var(--ft-gap) - var(--space-7)); }
+.ft-visit .ft-label { margin-bottom: var(--space-5); }
+.ft-addr { font-style: normal; display: grid; gap: var(--space-4); }
+.ft-addr a { justify-self: start; overflow-wrap: anywhere; }
+.ft-social { display: flex; gap: var(--space-3); margin-top: var(--space-6); }
+.ft-social a { display: grid; place-items: center; width: var(--size-control); height: var(--size-control); border-radius: var(--radius-full); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .2); transition: background-color var(--duration-fast) var(--ease-standard); }
+@media (hover: hover) { .ft-social a:hover { background: var(--color-surface); } }   
+.ft .ft-social a:focus-visible { outline-offset: 2px; border-radius: var(--radius-full); }   
+.ft-social svg { width: 20px; height: 20px; }
+.ft-col .ft-label { margin-bottom: var(--space-4); }
+.ft-list { display: grid; justify-items: start; margin-block: -5px; }
+.ft-list a { display: inline-flex; align-items: center; min-height: 36px; background-position: 0 calc(100% - 7px); }
+.ft-areas { grid-column: 1 / -1; order: 3; }
+.ft-areas .ft-list { display: flex; flex-wrap: wrap; margin-block: 0; }   
+.ft-areas .ft-list a { min-height: 30px; white-space: nowrap; background-position: 0 calc(100% - 4px); }
+.ft-areas li:not(:last-child)::after { content: ","; margin-right: .3em; }
+.ft-proof { display: grid; gap: var(--space-8); margin-top: var(--ft-gap); padding-top: var(--space-8); border-top: 1px solid var(--color-border); }
+.ft-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-5); font-size: var(--text-sm); line-height: var(--leading-small); color: var(--color-text-muted); }
+.ft-facts a { display: inline-block; padding-block: var(--space-2); margin-block: calc(-1 * var(--space-2)); background-position: 0 calc(100% - var(--space-2)); }   
+.ft-facts b { display: block; margin-bottom: var(--space-2); font: var(--weight-regular) var(--text-xl)/var(--leading-label) var(--font-serif); color: var(--color-text); letter-spacing: var(--tracking-subheading); }
+.ft-badges .ft-label { margin-bottom: var(--space-5); }
+.ft-badges ul { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-6) var(--space-8); }
+.ft-badges img { display: block; }   
+.ft-legal { display: grid; gap: var(--space-5); justify-items: start; margin-top: var(--ft-gap); padding-top: var(--space-6); border-top: 1px solid var(--color-border); font-size: var(--text-sm); line-height: var(--leading-small); color: var(--color-text-muted); }
+.ft-legal ul { display: flex; gap: var(--space-6); }
+.ft-legal ul a { display: inline-block; padding-block: var(--space-3); margin-block: calc(-1 * var(--space-3)); background-position: 0 calc(100% - var(--space-3)); }   
+.ft-logo { display: block; padding-block: var(--space-3); margin-block: calc(-1 * var(--space-3)); }   
+.ft-logo .lockup { display: block; height: 20px; width: auto; fill: currentColor; color: var(--color-white); }
+@media (min-width: 768px) {
+  .ft { --ft-gap: var(--space-9); }
+  .ft-call { grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: var(--space-7); }
+  .ft-call .btn { width: auto; }
+  .ft-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--ft-gap) var(--space-7); }
+  .ft-visit { margin-bottom: 0; }
+  .ft-areas { grid-column: auto; order: 0; }
+  .ft-areas .ft-list { display: grid; margin-block: -5px; }
+  .ft-areas .ft-list a { min-height: 36px; background-position: 0 calc(100% - 7px); }
+  .ft-areas li:not(:last-child)::after { content: none; }
+  .ft-facts { column-gap: var(--space-7); }
+  .ft-legal { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+  .ft-logo { grid-column: 1 / -1; }
+}
+@media (min-width: 1024px) {
+  .ft-legal { display: flex; justify-content: space-between; }   
+}
+@media (min-width: 1280px) {
+  .ft-grid { grid-template-columns: 368px repeat(3, minmax(0, 1fr)); }   
+  .ft-visit { grid-column: auto; }
+  .ft-facts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

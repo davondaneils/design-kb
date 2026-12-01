@@ -1,0 +1,61 @@
+/* step-section: One step in depth: meter, eyebrow, heading, intro, hairline rows, fee line. */
+:is(.before, .design, .plan, .build) { padding-block: var(--space-section); background: var(--sec-bg, var(--color-bg)); color: var(--color-text); font: var(--weight-regular) var(--text-base)/var(--leading-body) var(--font-sans); }
+:is(.before, .design, .plan, .build), :is(.before, .design, .plan, .build) *, :is(.before, .design, .plan, .build) *::before, :is(.before, .design, .plan, .build) *::after { box-sizing: border-box; }
+:is(.before, .design, .plan, .build) .wrap { max-width: calc(var(--size-content-max) + 2 * var(--space-gutter)); margin-inline: auto; padding-inline: var(--space-gutter); }
+:is(.before, .design, .plan, .build) :where(h2, h3, p, ol, ul) { margin: 0; }
+:is(.before, .design, .plan, .build) :where(ol, ul) { padding: 0; list-style: none; }
+:is(.before, .design, .plan, .build) .st-meter { margin-bottom: var(--space-8); }
+:is(.before, .design, .plan, .build) .st-meter ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3); }
+:is(.before, .design, .plan, .build) .st-meter a { display: grid; align-content: start; gap: var(--space-3); min-height: var(--size-control); padding-bottom: var(--space-2); color: var(--color-text-muted); text-decoration: none; transition: color var(--duration-fast) var(--ease-standard); }
+:is(.before, .design, .plan, .build) .st-meter a:focus-visible { outline: 2px solid var(--color-focus-ring); outline-offset: 2px; border-radius: var(--radius-sm); }
+:is(.before, .design, .plan, .build) .st-bar { display: block; height: 4px; border-radius: var(--radius-full); background: var(--color-border); }
+:is(.before, .design, .plan, .build) .done .st-bar { background: var(--color-feature-soft); }
+:is(.before, .design, .plan, .build) .on .st-bar { background: var(--color-feature); }
+:is(.before, .design, .plan, .build) .st-lbl { font: var(--weight-semibold) var(--text-sm)/var(--leading-label) var(--font-sans); }
+:is(.before, .design, .plan, .build) .st-lbl b { font-weight: inherit; font-variant-numeric: tabular-nums; }
+:is(.before, .design, .plan, .build) .on a { color: var(--color-feature); }
+:is(.before, .design, .plan, .build) .st-head { display: grid; gap: var(--space-stack-heading); margin-bottom: var(--space-block); }
+:is(.before, .design, .plan, .build) .st-eye { margin-bottom: calc(var(--space-stack-eyebrow) - var(--space-stack-heading)); font: var(--weight-semibold) var(--text-sm)/var(--leading-label) var(--font-sans); letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--color-feature); }
+:is(.before, .design, .plan, .build) .st-head h2 { font: var(--weight-regular) var(--text-section)/var(--leading-section) var(--font-serif); letter-spacing: var(--tracking-heading); text-wrap: balance; }
+:is(.before, .design, .plan, .build) .st-head h2 em { font-style: italic; color: var(--color-accent); }
+:is(.before, .design, .plan, .build) .st-intro { max-width: var(--size-measure); font-size: var(--text-lg); line-height: var(--leading-body); color: var(--color-text-muted); text-wrap: pretty; }
+:is(.before, .design, .plan, .build) .st-rows > li { display: grid; gap: var(--space-3); padding-block: var(--space-6); border-top: 1px solid var(--color-control-line); }
+:is(.before, .design, .plan, .build) .st-rows > li:last-child { border-bottom: 1px solid var(--color-control-line); }
+:is(.before, .design, .plan, .build) .st-t { font: var(--weight-semibold) var(--text-lg)/var(--leading-title) var(--font-sans); letter-spacing: var(--tracking-subheading); text-wrap: balance; }
+:is(.before, .design, .plan, .build) .st-nb { white-space: nowrap; }
+:is(.before, .design, .plan, .build) .st-b { max-width: var(--size-measure); color: var(--color-text-muted); text-wrap: pretty; }
+:is(.before, .design, .plan, .build) .st-fee { display: flex; gap: var(--space-3); margin-top: var(--space-6); max-width: var(--size-measure); font-size: var(--text-sm); line-height: var(--leading-small); color: var(--color-text-muted); }
+:is(.before, .design, .plan, .build) .st-fee svg { flex: none; width: 16px; height: 16px; margin-top: 2.5px; fill: none; stroke: currentColor; stroke-width: 1.25px; stroke-linecap: round; stroke-linejoin: round; }
+:is(.before, .design, .plan, .build) .st-next { margin-top: var(--space-block); }
+:is(.before, .design, .plan, .build) .st-next a { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-5); max-width: var(--size-measure); min-height: var(--size-control); color: var(--color-link); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; font-size: var(--text-base); line-height: var(--leading-body); }
+:is(.before, .design, .plan, .build) .st-next a b { font-weight: var(--weight-semibold); }
+:is(.before, .design, .plan, .build) .st-next a:focus-visible { outline: 2px solid var(--color-focus-ring); outline-offset: 2px; border-radius: var(--radius-sm); }
+:is(.before, .design, .plan, .build) .st-ic { flex: none; width: 24px; height: 24px; margin-top: 1px; fill: none; stroke: currentColor; stroke-width: var(--icon-stroke); stroke-linecap: round; stroke-linejoin: round; transition: transform var(--duration-fast) var(--ease-standard); }
+@media (hover: hover) {
+  :is(.before, .design, .plan, .build) .st-meter a:hover { color: var(--color-text); }
+  :is(.before, .design, .plan, .build) .st-next a:hover { text-decoration-thickness: 2px; }
+  :is(.before, .design, .plan, .build) .st-next a:hover .st-ic { transform: translateX(var(--space-1)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.before, .design, .plan, .build) :is(.st-meter a, .st-ic) { transition-duration: 0s; }
+}
+@media (min-width: 768px) {
+  :is(.before, .design, .plan, .build) .st-main { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--space-column-gap); }
+  :is(.before, .design, .plan, .build) .st-rows { grid-column: 1 / -1; }
+  :is(.before, .design, .plan, .build) .st-rows > li { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--space-column-gap); align-items: baseline; padding-block: var(--space-7); }
+  :is(.before, .design, .plan, .build) :is(.st-fee, .st-next) { grid-column: 2; }
+}
+@media (min-width: 1024px) {
+  :is(.before, .design, .plan, .build) .st-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--space-column-gap); align-items: start; }
+  :is(.before, .design, .plan, .build) .st-side { grid-column: 1 / span 5; }
+  :is(.before, .design, .plan, .build) .st-main { grid-column: 7 / -1; display: block; }
+  :is(.before, .design, .plan, .build) .st-head { margin-bottom: 0; }
+  :is(.before, .design, .plan, .build) .st-next a { justify-content: flex-start; }                 
+  :is(.before, .design, .plan, .build) .st-rows > li { grid-template-columns: none; padding-block: var(--space-6); }
+}
+@media (min-width: 1280px) {
+  :is(.before, .design, .plan, .build) .st-side { grid-column: 1 / span 6; }
+  :is(.before, .design, .plan, .build) .st-main { grid-column: 8 / -1; }
+  :is(.before, .design, .plan, .build) .st-rows > li { padding-block: var(--space-7); padding-right: var(--space-6); }   
+}
+.design { background: var(--sec-bg, var(--color-surface)); }

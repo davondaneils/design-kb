@@ -1,0 +1,7 @@
+{
+  "name": "long-text",
+  "group": "Long text",
+  "what": "Legal or long text: contents list, sticky from 1024, parts at 52ch.",
+  "id": "pp-02",
+  "script": true
+}

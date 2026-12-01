@@ -38,5 +38,8 @@ Work moves through `kb/` folders in that order: briefs, research, drafts, review
 
 Paths: briefs, research and drafts use the domain slug (`kb/briefs/color/`); reviews and tests use the skill name (`kb/reviews/design-color.md`). Subtopic files share one name across stages (`01-fundamentals.md` in briefs, research and drafts).
 
+## Studio kit
+`studio/` is the starting material for client website builds: `site-blueprint.md` (default sitemap, sections per page, copy each section needs) and `library/` (every locked section from the first build, without the brand, on shared tokens and a neutral theme). Public: no client names, facts, copy, photos or themes here; those live in the private clients repository.
+
 ## Status
 Each domain keeps its status in `kb/status/<domain>.md`; `kb/TOPIC_MAP.md` is the librarian's rollup of those files. Index of shipped skills lives in `kb/INDEX.md`.

@@ -1,0 +1,98 @@
+/* Library tokens that every theme shares: type, space, radius, sizes, shadows, motion, and how surfaces switch roles.
+   A theme (themes/*.css) sets the colour roles, --shadow-rgb and the two font families. Values follow kb/FOUNDATIONS.md. */
+:root {
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-2xl: 1.9375rem;
+  --text-3xl: 2.4375rem;
+  --text-4xl: 3.0625rem;
+  --text-5xl: 3.8125rem;
+  --text-section: clamp(2.4375rem, 6.2vw, 5.5625rem);
+  --text-display: clamp(3.0625rem, 11vw, 7.375rem);
+  /* Headings, desktop / tablet / mobile: H1 67 / 49 / 39, H2 50 / 39 / 31, H3 38 / 25 / 25, H4 28 / 20 / 20. Desktop steps on 1.333. */
+  --text-heading-1: 2.4375rem;
+  --text-heading-2: 1.9375rem;
+  --text-heading-3: 1.5625rem;
+  --text-heading-4: 1.25rem;
+  --leading-display: 1;
+  --leading-heading: 1.1;
+  --leading-body: 1.6;
+  /* Per-style values used by the Figma text styles */
+  --leading-section: 1.05;
+  --leading-subheading: 1.15; /* H3 */
+  --leading-title: 1.25; /* H4, quote */
+  --leading-small: 1.5;
+  --leading-label: 1.2;
+  --leading-caption: 1.4;
+  --tracking-display: -0.035em;
+  --tracking-heading: -0.02em;
+  --tracking-label: 0.08em;
+  --tracking-subheading: -0.01em; /* H3, H4, quote */
+  --tracking-caption: 0.01em;
+  --space-1: 2px;
+  --space-2: 4px;
+  --space-3: 8px;
+  --space-4: 12px;
+  --space-5: 16px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 48px;
+  --space-9: 64px;
+  --space-10: 96px;
+  --space-11: 128px;
+  --icon-stroke: 1.5px; /* follows the text beside it: 1.25px next to 14px text, 1.75px in .btn and standalone links, 2px in mobile menu rows. Use vector-effect: non-scaling-stroke on icon paths. */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-full: 999px;
+  --size-control: 44px;
+  --size-control-lg: 56px;
+  --size-content-max: 1312px;
+  --size-measure: 52ch;
+  --size-gutter-phone: 20px;
+  --size-gutter-tablet: 32px;
+  --size-gutter-laptop: 40px;
+  --size-gutter-desktop: 64px;
+  /* Elevation shadows (24 Nov 2026): two layers in the shadow tint each, a tight contact layer and a soft one, no spread (so Figma matches),
+     light from straight above, the same on every surface. Higher = bigger and softer, never darker.
+     card: resting on the page. media: photos and film. float: the pill, menus, things that move over content. */
+  --shadow-card: 0 1.5px 2.5px rgb(var(--shadow-rgb) / .09), 0 5.5px 10px rgb(var(--shadow-rgb) / .095);
+  --shadow-media: 0 1.5px 3px rgb(var(--shadow-rgb) / .135), 0 9.5px 15px rgb(var(--shadow-rgb) / .14);
+  --shadow-float: 0 2.5px 4px rgb(var(--shadow-rgb) / .12), 0 17.5px 31.5px rgb(var(--shadow-rgb) / .115);
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-slow: 300ms;
+  --duration-reveal: 700ms;
+  --duration-marquee: 48s;
+  /* Primary button shadow, two layers (contact 0 1 1.5, far 0 9.5 22.5), the same on every surface (24 Nov 2026) */
+  --shadow-button-contact: rgb(var(--shadow-rgb) / .12); --shadow-button-far: rgb(var(--shadow-rgb) / .095);
+  --duration-light: 1000ms; /* the house move: the wall light crossing a surface (button hover first, then cards and photos) */
+  --ease-standard: cubic-bezier(0.2,0,0,1);
+  --ease-reveal: cubic-bezier(0.22,1,0.36,1);
+  --ease-light: cubic-bezier(0,0.55,0.45,1); /* easeOutCirc, the house move: one of the three main curves. Use for anything that travels across a surface on hover or focus: light sweeps, highlights, underlines drawing in. reveal = arriving, standard = state changes */
+}
+/* Surfaces. Put data-surface on a section and every role inside it switches, the same as the Paper / Field / Navy modes in Figma.
+   Paper is the default (no attribute needed). No forms on Field. */
+[data-surface] { background-color: var(--color-bg); color: var(--color-text); }
+[data-surface="field"] {
+  --color-bg: var(--color-feature); --color-surface: var(--color-feature-strong);
+  --color-text: var(--color-white); --color-text-muted: var(--color-surface-sunken);
+  --color-accent: var(--color-highlight-on-feature); --color-link: var(--color-white);
+  --color-border: var(--color-feature-mid);
+  --color-focus-ring: var(--color-white);
+  /* No forms on Field: control-line and error are not remapped here. */
+}
+[data-surface="navy"] {
+  --color-bg: var(--color-inverse-bg); --color-surface: var(--color-inverse-surface);
+  --color-text: var(--color-white); --color-text-muted: var(--color-inverse-muted);
+  --color-accent: var(--color-highlight-on-feature); --color-link: var(--color-feature-soft);
+  --color-border: var(--color-inverse-surface); --color-control-line: var(--color-inverse-muted);
+  --color-focus-ring: var(--color-white); --color-error: var(--color-error-on-inverse);
+}
