@@ -1,0 +1,7 @@
+{
+  "name": "included-list",
+  "group": "Explaining the offer",
+  "what": "Numbered rows of what is included; the heading stays in view while the list scrolls.",
+  "id": "sv-03",
+  "script": false
+}

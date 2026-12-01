@@ -1,0 +1,7 @@
+{
+  "name": "project-gallery",
+  "group": "Showing the work",
+  "what": "One project: 16:9 media, caption, thumbnails.",
+  "id": "pj-01",
+  "script": true
+}

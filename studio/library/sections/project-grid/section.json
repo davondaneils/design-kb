@@ -1,0 +1,7 @@
+{
+  "name": "project-grid",
+  "group": "Showing the work",
+  "what": "Filter by type and area, count line, cards, show more.",
+  "id": "wk-01",
+  "script": true
+}
