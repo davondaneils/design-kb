@@ -1,167 +1,287 @@
 <!doctype html>
-<html lang="en" data-btn-demo-motion>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Button library</title>
+<title>Button lab</title>
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://claude.ai/artifact/5y6QXnDDWikBkdZLMBgKpY">
-<meta property="og:title" content="Button library">
-<meta property="og:description" content="Pick a shape, finish, secondary style, hover and press for a client's buttons, in their colours and fonts.">
+<meta property="og:title" content="Button lab">
+<meta property="og:description" content="A button broken into nine layers, each set on its own, with presets and a catalogue measured from real sites.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://claude.ai/artifact/5y6QXnDDWikBkdZLMBgKpY">
-<meta name="description" content="Pick a shape, finish, secondary style, hover and press for a client's buttons, in their colours and fonts.">
+<meta name="description" content="A button broken into nine layers, each set on its own, with presets and a catalogue measured from real sites.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Figtree:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
 <!--INLINE-CSS:../../tokens/base.css-->
 <!--INLINE-CSS:../../themes/neutral.css-->
 <!--INLINE-CSS:buttons.css-->
 <style>
-/* Page chrome. Its own tokens, so the client theme only touches the buttons. */
-:root { --ui-bg:#f4f3f0; --ui-card:#fff; --ui-ink:#17171a; --ui-muted:#5b5b63; --ui-rule:#dddcd6; --ui-sel:#17171a; --ui-on-sel:#fff; --ui-tag:#ecebe6; color-scheme:light; }
-@media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) { --ui-bg:#141416; --ui-card:#1e1e21; --ui-ink:#f2f2f0; --ui-muted:#a8a8b0; --ui-rule:#34343a; --ui-sel:#f2f2f0; --ui-on-sel:#141416; --ui-tag:#2a2a2f; color-scheme:dark; } }
-:root[data-theme="dark"] { --ui-bg:#141416; --ui-card:#1e1e21; --ui-ink:#f2f2f0; --ui-muted:#a8a8b0; --ui-rule:#34343a; --ui-sel:#f2f2f0; --ui-on-sel:#141416; --ui-tag:#2a2a2f; color-scheme:dark; }
+/* Page chrome: its own tokens, so the client theme only ever touches the buttons. */
+:root { --ui-bg:#f4f3f0; --ui-card:#fff; --ui-ink:#17171a; --ui-muted:#5b5b63; --ui-rule:#dddcd6; --ui-sel:#17171a; --ui-on-sel:#fff; --ui-tag:#ecebe6; --ui-bad:#b3261e; color-scheme:light; }
+@media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) { --ui-bg:#141416; --ui-card:#1e1e21; --ui-ink:#f2f2f0; --ui-muted:#a8a8b0; --ui-rule:#34343a; --ui-sel:#f2f2f0; --ui-on-sel:#141416; --ui-tag:#2a2a2f; --ui-bad:#ff8a7a; color-scheme:dark; } }
+:root[data-theme="dark"] { --ui-bg:#141416; --ui-card:#1e1e21; --ui-ink:#f2f2f0; --ui-muted:#a8a8b0; --ui-rule:#34343a; --ui-sel:#f2f2f0; --ui-on-sel:#141416; --ui-tag:#2a2a2f; --ui-bad:#ff8a7a; color-scheme:dark; }
 * { box-sizing:border-box; }
 html { -webkit-text-size-adjust:100%; }
 body { margin:0; background:var(--ui-bg); color:var(--ui-ink); font:400 16px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x:clip; }
 .wrap { max-width:1312px; margin:0 auto; padding-inline:16px; }
 @media (min-width:768px) { .wrap { padding-inline:32px; } }
 @media (min-width:1280px) { .wrap { padding-inline:64px; } }
-header.top { padding-block:48px 24px; }
-.kicker { font:600 12px/1.2 ui-monospace, Menlo, monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--ui-muted); margin:0 0 12px; }
-h1 { font:400 clamp(2.4375rem, 6vw, 3.8125rem)/1.05 Georgia, serif; letter-spacing:-.02em; margin:0 0 16px; text-wrap:balance; }
-.lede { margin:0; max-width:56ch; color:var(--ui-muted); font-size:20px; text-wrap:pretty; }
-.tools { position:relative; top:0; }
-@media (min-width:768px) { .tools { position:sticky; } html { scroll-padding-top:200px; } }
-.tools { z-index:10; background:color-mix(in srgb, var(--ui-bg) 92%, transparent); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--ui-rule); }
-.tools .wrap { display:flex; flex-wrap:wrap; gap:8px 24px; align-items:center; padding-block:8px; }
-.tools .wrap + .wrap { padding-block-start:0; }
-.grp { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
-.grp > span { font:500 14px/1 inherit; color:var(--ui-muted); }
-.seg { display:inline-flex; flex-wrap:wrap; gap:2px; padding:4px; border-radius:999px; background:var(--ui-card); box-shadow:inset 0 0 0 1px var(--ui-rule); }
-.seg button, .pick button { font:500 14px/1 ui-sans-serif, system-ui, sans-serif; border:0; background:transparent; color:var(--ui-ink); min-height:44px; padding:0 16px; border-radius:999px; cursor:pointer; }
-.seg button[aria-pressed="true"], .pick button[aria-pressed="true"] { background:var(--ui-sel); color:var(--ui-on-sel); }
-.seg button:focus-visible, .pick button:focus-visible, .use:focus-visible, .copy:focus-visible, select:focus-visible, input:focus-visible { outline:2px solid var(--ui-ink); outline-offset:2px; }
-.tools .custom { display:none; gap:12px 24px; flex-wrap:wrap; align-items:center; padding-block:0 12px; }
-.tools .custom.on { display:flex; }
-.custom label { display:inline-flex; align-items:center; gap:8px; font-size:14px; color:var(--ui-muted); min-height:44px; }
-.custom input[type=color] { width:44px; height:44px; padding:0; border:1px solid var(--ui-rule); border-radius:8px; background:none; }
-.custom select { font:inherit; font-size:14px; min-height:44px; border-radius:8px; border:1px solid var(--ui-rule); background:var(--ui-card); color:var(--ui-ink); padding:0 8px; }
-.ratio { font:500 12px/1.4 ui-monospace, Menlo, monospace; color:var(--ui-muted); }
-.ratio b { color:var(--ui-ink); }
-h2.g { font:600 12px/1.2 ui-monospace, Menlo, monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--ui-muted); margin:64px 0 8px; }
-p.gl { margin:0 0 16px; color:var(--ui-muted); max-width:56ch; }
-.mine { margin-top:24px; background:var(--ui-card); border-radius:16px; box-shadow:0 0 0 1px var(--ui-rule); overflow:hidden; display:grid; }
-@media (min-width:1024px) { .mine { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); } }
-.mine .stage { min-height:280px; }
-.mine .side { padding:24px; display:grid; gap:16px; align-content:start; }
-.row { display:grid; gap:8px; }
-.row > span { font:600 13px/1.2 inherit; color:var(--ui-muted); }
-.pick { display:flex; flex-wrap:wrap; gap:4px; }
-.pick button { box-shadow:inset 0 0 0 1px var(--ui-rule); }
-pre { margin:0; padding:16px; border-radius:8px; background:var(--ui-tag); font:12px/1.6 ui-monospace, Menlo, monospace; white-space:pre-wrap; word-break:break-word; color:var(--ui-ink); }
-.copy, .use { font:500 14px/1 ui-sans-serif, system-ui, sans-serif; min-height:44px; padding:0 16px; border-radius:999px; border:0; cursor:pointer; background:transparent; color:var(--ui-ink); box-shadow:inset 0 0 0 1px var(--ui-rule); justify-self:start; }
-.use[aria-pressed="true"] { background:var(--ui-sel); color:var(--ui-on-sel); box-shadow:none; }
-.grid { display:grid; grid-template-columns:minmax(0,1fr); gap:16px; }
-@media (min-width:768px) { .grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; } }
-.card .stage { flex-direction:column; flex-wrap:nowrap; }
-.card { background:var(--ui-card); border-radius:16px; box-shadow:0 0 0 1px var(--ui-rule); overflow:hidden; display:flex; flex-direction:column; }
-.card.chosen { box-shadow:0 0 0 2px var(--ui-sel); }
-.card .hd { padding:24px 24px 16px; display:grid; gap:8px; }
-.card .n { display:flex; gap:8px; align-items:center; font:600 12px/1 ui-monospace, Menlo, monospace; color:var(--ui-muted); }
-.tag { font:500 12px/1 ui-sans-serif, system-ui, sans-serif; padding:4px 8px; border-radius:999px; background:var(--ui-tag); color:var(--ui-muted); }
-.tag.lk { background:var(--ui-sel); color:var(--ui-on-sel); }
-.card h3 { font:600 20px/1.25 ui-sans-serif, system-ui, sans-serif; margin:0; letter-spacing:-.01em; }
-.card p { margin:0; color:var(--ui-muted); font-size:16px; text-wrap:pretty; }
-.card .spec { font:500 14px/1.45 ui-sans-serif, system-ui, sans-serif; color:var(--ui-ink); font-variant-numeric:tabular-nums; }
-.card .ft { padding:12px 24px; border-top:1px solid var(--ui-rule); display:flex; justify-content:space-between; align-items:center; gap:12px; }
-.stage { flex:1; background:var(--color-bg); color:var(--color-text); font-family:var(--font-sans); padding:32px 24px; display:flex; flex-wrap:wrap; gap:16px; align-items:center; align-content:center; justify-content:center; min-height:160px; transition:background-color 200ms var(--ease-standard); }
-.stage .sample { flex-basis:100%; text-align:center; margin:0 0 4px; font:400 clamp(1.5625rem,3.4vw,2.4375rem)/1.1 var(--font-serif); letter-spacing:-.01em; }
-.stage .sample em { color:var(--color-accent); }
-.demo-focus { outline:2px solid var(--color-focus-ring); outline-offset:2px; }
-.taps { flex-basis:100%; text-align:center; margin:0; min-height:20px; font-size:14px; color:var(--color-text-muted); }
-.notes { padding-block:64px 96px; display:grid; gap:8px; max-width:56ch; }
-.notes h2 { font:600 20px/1.3 ui-sans-serif, system-ui, sans-serif; margin:16px 0 0; }
-.notes p, .notes li { margin:0; font-size:16px; color:var(--ui-muted); }
-@media (forced-colors: active) { .seg button, .pick button, .use { border:2px solid transparent; } .seg button[aria-pressed="true"], .pick button[aria-pressed="true"], .use[aria-pressed="true"] { border-color:Highlight; } .card.chosen { outline:2px solid Highlight; } }
 .skip { position:absolute; left:16px; top:-64px; z-index:20; padding:12px 16px; border-radius:8px; background:var(--ui-sel); color:var(--ui-on-sel); }
 .skip:focus { top:16px; outline:2px solid var(--ui-ink); outline-offset:2px; }
-.notes code { font:14px/1 ui-monospace, Menlo, monospace; overflow-wrap:anywhere; }
+header.top { padding-block:48px 24px; }
+.kicker, h2.g { font:600 12px/1.2 ui-monospace, Menlo, monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--ui-muted); margin:0 0 12px; }
+h1 { font:400 clamp(2.4375rem, 6vw, 3.8125rem)/1.05 Georgia, serif; letter-spacing:-.02em; margin:0 0 16px; text-wrap:balance; }
+.lede { margin:0; max-width:54ch; color:var(--ui-muted); font-size:20px; text-wrap:pretty; }
+h2.g { margin:64px 0 8px; }
+p.gl { margin:0 0 24px; color:var(--ui-muted); max-width:56ch; text-wrap:pretty; }
+a { color:inherit; text-underline-offset:3px; }
+:is(button, input, select, a):focus-visible { outline:2px solid var(--ui-ink); outline-offset:2px; }
+:is(.stage, .cmp, .pre) .btn:focus-visible { outline-color:var(--color-focus-ring); }
+
+/* chips: native radios and buttons styled as pills */
+.chips { display:flex; flex-wrap:wrap; gap:4px; }
+.chips label, .chips button { position:relative; display:inline-flex; align-items:center; min-height:44px; padding:0 16px; border-radius:999px; font:500 14px/1 ui-sans-serif, system-ui, sans-serif;
+  box-shadow:inset 0 0 0 1px var(--ui-rule); background:var(--ui-card); color:var(--ui-ink); cursor:pointer; border:0; }
+.chips input { position:absolute; opacity:0; inset:0; margin:0; cursor:pointer; }
+.chips label:has(input:checked), .chips button[aria-pressed="true"] { background:var(--ui-sel); color:var(--ui-on-sel); box-shadow:none; }
+.chips label:has(input:focus-visible) { outline:2px solid var(--ui-ink); outline-offset:2px; }
+
+/* lab */
+.lab { display:grid; gap:24px; margin-top:8px; }
+@media (min-width:1024px) { .lab { grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); align-items:start; } .view { position:sticky; top:16px; } }
+.view { display:grid; gap:12px; }
+.panel { background:var(--ui-card); border-radius:16px; box-shadow:0 0 0 1px var(--ui-rule); overflow:hidden; }
+.stage { --b-gap:var(--color-bg); background:var(--color-bg); color:var(--color-text); font-family:var(--font-sans); min-height:240px; padding:48px 24px; display:flex; gap:16px; flex-wrap:wrap; align-items:center; justify-content:center; transition:background-color 200ms; }
+[data-surface="card"]    { --b-gap:#fff; }
+[data-surface="dark"]    { --b-gap:var(--color-inverse-bg); --color-focus-ring:#fff; --color-surface-sunken:#3a3f3c; --color-ink-muted:#c4c9c6; --color-bg:var(--color-inverse-bg); }
+[data-surface="feature"] { --b-gap:var(--color-feature); --color-focus-ring:#fff; --color-surface-sunken:#4b5751; --color-ink-muted:#d8ddda; --color-bg:var(--color-feature); }
+[data-surface="photo"]   { --b-gap:#6d6153; --color-focus-ring:#fff; --color-bg:#6d6153; }
+.stage[data-surface="card"] { background:#fff; }
+.stage:is([data-surface="dark"], [data-surface="feature"]) { background:var(--color-bg); color:#fff; }
+.stage[data-surface="photo"], .cmp [data-surface="photo"] > div { color:#fff;
+  background: radial-gradient(60% 80% at 78% 18%, #f1d9b0 0, #c79d6b 30%, transparent 60%), radial-gradient(90% 70% at 10% 100%, #3b2f25 0, transparent 70%),
+              linear-gradient(160deg, #a58867 0%, #6d6153 45%, #2f2924 100%); }
+.bar { display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:space-between; padding:12px 16px; border-top:1px solid var(--ui-rule); }
+.bar .read { margin:0; font:500 12px/1.5 ui-monospace, Menlo, monospace; color:var(--ui-muted); }
+.bar .read b { color:var(--ui-ink); font-weight:600; }
+.bar .read .bad { color:var(--ui-bad); }
+.cmp-h { display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:4px 12px; padding:16px 16px 0; }
+.cmp-h h3 { margin:0; font:600 16px/1.3 ui-sans-serif, system-ui, sans-serif; }
+.cmp-h span { font-size:14px; color:var(--ui-muted); }
+.cmp { display:grid; grid-template-columns:repeat(auto-fill, minmax(168px, 1fr)); gap:1px; background:var(--ui-rule); margin-top:12px; border-top:1px solid var(--ui-rule); }
+.cmp figure { margin:0; display:grid; grid-template-rows:1fr auto; min-height:136px; cursor:pointer; background:var(--ui-card); }
+.cmp figure > div { display:grid; place-items:center; padding:24px 12px; background:var(--color-bg); color:var(--color-text); font-family:var(--font-sans); }
+.cmp figcaption { padding:8px 12px; font:500 12px/1.3 ui-monospace, Menlo, monospace; color:var(--ui-muted); display:flex; justify-content:space-between; gap:8px; }
+.cmp figure.on figcaption { color:var(--ui-ink); font-weight:700; }
+.cmp figure[data-surface="card"] > div { background:#fff; }
+.cmp figure:is([data-surface="dark"], [data-surface="feature"]) > div { color:#fff; }
+.cmp figure .btn { --b-h:44px; --b-px:16px; --b-pi:12px; }
+
+.ctl { display:grid; }
+.layer { padding:16px; border-top:1px solid var(--ui-rule); display:grid; gap:8px; }
+#layers > .layer:first-child { border-top:1px solid var(--ui-rule); }
+.ctl > .layer:first-child { border-top:0; }
+.layer legend, .layer .lh { padding:0; display:flex; gap:8px; align-items:baseline; justify-content:space-between; width:100%; }
+.layer legend { float:left; }
+.layer legend + * { clear:both; }
+.layer legend b, .layer .lh b { font:600 16px/1.3 ui-sans-serif, system-ui, sans-serif; }
+.layer legend span, .layer .lh span { font:500 12px/1.3 ui-monospace, Menlo, monospace; color:var(--ui-muted); }
+.layer p { margin:0; max-width:52ch; font-size:14px; line-height:1.5; color:var(--ui-muted); text-wrap:pretty; }
+fieldset.layer { border:0; border-top:1px solid var(--ui-rule); margin:0; min-width:0; }
+.layer .cmpbtn { justify-self:start; font:500 14px/1 ui-sans-serif, system-ui, sans-serif; min-height:44px; padding:0 14px; border-radius:999px; border:0; background:var(--ui-tag); color:var(--ui-ink); cursor:pointer; }
+.layer .cmpbtn[aria-pressed="true"] { background:var(--ui-sel); color:var(--ui-on-sel); }
+.layer.now { background:color-mix(in srgb, var(--ui-tag) 55%, transparent); }
+.text input { font:inherit; font-size:16px; min-height:44px; border-radius:8px; border:1px solid var(--ui-rule); background:var(--ui-card); color:var(--ui-ink); padding:0 12px; width:100%; max-width:320px; }
+.cust { display:none; flex-wrap:wrap; gap:8px 16px; align-items:center; }
+.cust.on { display:flex; }
+.cust label { display:inline-flex; gap:8px; align-items:center; font-size:14px; color:var(--ui-muted); min-height:44px; }
+.cust input[type=color] { width:44px; height:44px; padding:0; border:1px solid var(--ui-rule); border-radius:8px; background:none; }
+.cust select { font:inherit; font-size:14px; min-height:44px; border-radius:8px; border:1px solid var(--ui-rule); background:var(--ui-card); color:var(--ui-ink); padding:0 8px; }
+pre { margin:0; padding:16px; border-radius:8px; background:var(--ui-tag); font:12px/1.6 ui-monospace, Menlo, monospace; white-space:pre-wrap; word-break:break-word; color:var(--ui-ink); }
+.copy, .use { font:500 14px/1 ui-sans-serif, system-ui, sans-serif; min-height:44px; padding:0 16px; border-radius:999px; border:0; cursor:pointer; justify-self:start; }
+.copy { background:var(--ui-sel); color:var(--ui-on-sel); }
+.use { background:transparent; color:var(--ui-ink); box-shadow:inset 0 0 0 1px var(--ui-rule); }
+
+/* presets */
+.pres { display:grid; grid-template-columns:repeat(auto-fill, minmax(320px, 1fr)); gap:16px; }
+.pre { background:var(--ui-card); border-radius:16px; box-shadow:0 0 0 1px var(--ui-rule); overflow:hidden; display:grid; grid-template-rows:auto 1fr auto; }
+.pre .sw { background:var(--color-bg); color:var(--color-text); font-family:var(--font-sans); min-height:128px; display:grid; place-items:center; padding:24px 16px; }
+.pre .sw[data-surface="dark"] { background:var(--color-bg); color:#fff; }
+.pre .tx { padding:16px; display:grid; gap:6px; align-content:start; }
+.pre h3 { margin:0; font:600 16px/1.3 ui-sans-serif, system-ui, sans-serif; }
+.pre p { margin:0; font-size:14px; line-height:1.5; color:var(--ui-muted); text-wrap:pretty; }
+.pre .ft { padding:12px 16px; border-top:1px solid var(--ui-rule); display:flex; gap:8px; align-items:center; justify-content:space-between; }
+.pre .ft a { font-size:14px; color:var(--ui-muted); min-height:44px; display:inline-flex; align-items:center; }
+
+/* catalogue */
+.tally { display:grid; grid-template-columns:repeat(auto-fill, minmax(232px, 1fr)); gap:16px; margin-bottom:24px; }
+.tally > div { background:var(--ui-card); border-radius:12px; box-shadow:0 0 0 1px var(--ui-rule); padding:16px; }
+.tally h3 { margin:0 0 8px; font:600 14px/1.3 ui-sans-serif, system-ui, sans-serif; }
+.tally ol { margin:0; padding:0; list-style:none; display:grid; gap:8px; font:500 12px/1.4 ui-monospace, Menlo, monospace; color:var(--ui-muted); }
+.tally li { display:grid; grid-template-columns:1fr auto; gap:2px 8px; align-items:center; }
+.tally li i { display:block; height:4px; border-radius:2px; background:var(--ui-ink); grid-column:1 / -1; }
+.cat { display:grid; grid-template-columns:repeat(auto-fill, minmax(288px, 1fr)); gap:16px; }
+.it { background:var(--ui-card); border-radius:12px; box-shadow:0 0 0 1px var(--ui-rule); overflow:hidden; display:grid; grid-template-rows:auto 1fr; }
+.it .shots { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--ui-rule); }
+.it .shots figure { margin:0; background:#fff; display:grid; place-items:center; min-height:88px; padding:22px 8px 8px; position:relative; }
+.it .shots img { max-width:100%; height:auto; display:block; }
+.it .shots figcaption { position:absolute; left:6px; top:5px; font:600 12px/1 ui-monospace, Menlo, monospace; letter-spacing:.06em; text-transform:uppercase; color:#5b5b63; }
+.it .tx { padding:12px 14px 14px; display:grid; gap:8px; align-content:start; }
+.it h3 { margin:0; font:600 16px/1.3 ui-sans-serif, system-ui, sans-serif; display:flex; flex-wrap:wrap; justify-content:space-between; gap:2px 8px; }
+.it .lbl, .tally .lbl { color:var(--ui-muted); font-weight:500; font-size:14px; }
+.it h3 a { display:inline-block; padding-block:4px; }
+.tags { display:flex; flex-wrap:wrap; gap:4px; margin:0; padding:0; list-style:none; }
+.tags li { font:500 12px/1 ui-monospace, Menlo, monospace; padding:4px 8px; border-radius:4px; background:var(--ui-tag); color:var(--ui-muted); }
+.tags li b { color:var(--ui-ink); font-weight:600; }
+.filters { margin-bottom:16px; }
+.notes { padding-block:64px 96px; display:grid; gap:8px; max-width:52ch; }
+.notes h2 { font:600 20px/1.3 ui-sans-serif, system-ui, sans-serif; margin:16px 0 0; }
+.notes ul { margin:0; padding-left:20px; display:grid; gap:6px; }
+.notes p, .notes li { margin:0; font-size:16px; color:var(--ui-muted); text-wrap:pretty; }
+.notes code { font:14px/1.4 ui-monospace, Menlo, monospace; overflow-wrap:anywhere; }
+@media (forced-colors: active) { .chips label:has(input:checked), .chips button[aria-pressed="true"], .layer .cmpbtn[aria-pressed="true"] { outline:2px solid Highlight; } }
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to the buttons</a>
+<a class="skip" href="#lab">Skip to the lab</a>
 <header class="top wrap">
   <p class="kicker">Studio library · Components</p>
-  <h1>Buttons</h1>
-  <p class="lede">Every button choice from the first build plus a few new ones, in whatever colours and fonts the client has. Pick one of each at the top. Every card below shows that choice with your other picks, so you see the whole button, not one setting.</p>
+  <h1>Button lab</h1>
+  <p class="lede">A button is nine separate decisions. Each layer below is set on its own and works with every other, in whatever colours and fonts the client has. Start from a preset measured off a real site, or press “Compare” on any layer to see all of its options side by side.</p>
 </header>
 
-<div class="tools">
-  <div class="wrap">
-    <div class="grp"><span>Theme</span><div class="seg" id="theme"></div></div>
-    <div class="grp"><span>Behind</span><div class="seg" id="surf">
-      <button type="button" data-v="paper" aria-pressed="true">Page</button><button type="button" data-v="field" aria-pressed="false">Feature colour</button><button type="button" data-v="navy" aria-pressed="false">Dark</button></div></div>
-    <div class="grp"><span>Speed</span><div class="seg" id="speed">
-      <button type="button" data-v="1" aria-pressed="true">Real</button><button type="button" data-v="4" aria-pressed="false">4× slower</button></div></div>
-  </div>
-  <div class="wrap custom" id="custom">
-    <label>Main button <input type="color" id="c-primary" value="#d8c48f"></label>
-    <label>Feature <input type="color" id="c-feature" value="#2d3a33"></label>
-    <label>Text <input type="color" id="c-ink" value="#161513"></label>
-    <label>Fonts <select id="c-font"></select></label>
-  </div>
-  <div class="wrap" style="padding-block:0 8px"><span class="ratio" id="ratio"></span></div>
-</div>
-
-<main class="wrap" id="main" tabindex="-1">
-  <section class="mine" aria-label="Your pick">
-    <div class="stage" id="mine-stage">
-      <p class="sample">Your kitchen, <em>done right</em>.</p>
-      <a class="btn" href="#quote">Get a quote <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn2" href="#work">See our work <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn sm" href="tel:+10000000000">Call us <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+<main class="wrap" id="main">
+  <section class="lab" id="lab" tabindex="-1" aria-label="Lab">
+    <div class="view">
+      <div class="panel">
+        <div class="stage" id="stage" data-surface="page"></div>
+        <div class="bar">
+          <div class="chips" id="surf" role="group" aria-label="Background"></div>
+          <p class="read" id="read" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="cmp-h"><h3 id="cmp-t">Compare</h3><span id="cmp-n"></span></div>
+        <div class="cmp" id="cmp"></div>
+      </div>
     </div>
-    <div class="side" id="side"></div>
+    <div class="panel ctl" id="ctl">
+      <div class="layer">
+        <div class="lh"><b>Theme</b><span>colours, fonts, label</span></div>
+        <div class="chips" id="theme" role="group" aria-label="Theme"></div>
+        <div class="cust" id="cust">
+          <label>Main <input type="color" id="c-primary" value="#d8c48f"></label>
+          <label>Feature <input type="color" id="c-feature" value="#2d3a33"></label>
+          <label>Text <input type="color" id="c-ink" value="#161513"></label>
+          <label>Fonts <select id="c-font"></select></label>
+        </div>
+        <label class="text"><input type="text" id="label" value="Get a quote" aria-label="Button label"></label>
+      </div>
+      <div id="layers"></div>
+      <div class="layer">
+        <div class="lh"><b>For the build</b><span>paste into a section</span></div>
+        <pre id="code"></pre>
+        <button type="button" class="copy" id="copy">Copy</button>
+      </div>
+    </div>
   </section>
 
-  <div id="cats"></div>
+  <h2 class="g" id="presets">Presets · from real sites</h2>
+  <p class="gl">Each preset is one real button, measured in the browser and rebuilt from the nine layers, then shown in this theme’s colours, not the brand’s. “Use” loads it into the lab so you can change one layer at a time.</p>
+  <div class="pres" id="pres"></div>
 
-  <h2 class="g" id="ax-states">States · every option</h2>
-  <p class="gl">The parts people rarely see until something goes wrong. These follow your picks above. Tab to a button to see the focus ring; press Send to watch it lock, show progress and confirm.</p>
-  <div class="grid states">
-    <article class="card"><div class="hd"><h3>Sending and sent</h3><p>The first press locks the button so a form can never send twice, shows "Sending…" with a spinner, then "Sent" with a tick. Same colour and width throughout.</p><p class="spec">GOV.UK and NHS prevent double clicks · NN/g loading state · each step is announced to screen readers</p></div>
-      <form class="stage" id="send-demo" data-surface="paper" onsubmit="return false"><button type="submit" class="btn" data-btn-send>Send my request <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><p class="taps" role="status" id="send-status"></p></form></article>
-    <article class="card"><div class="hd"><h3>Unavailable</h3><p>Use rarely: research favours leaving it enabled and saying what is missing on press. When needed it stays focusable so a screen reader can find it, and does nothing on press.</p><p class="spec">aria-disabled, not disabled (USWDS 2023, Adrian Roselli 2024)</p></div>
-      <div class="stage" data-surface="paper"><button type="button" class="btn" aria-disabled="true">Get a quote</button><button type="button" class="btn2" aria-disabled="true">See our work</button></div></article>
-    <article class="card"><div class="hd"><h3>Keyboard focus</h3><p>A 2 px ring 2 px outside the button in the focus colour, only for keyboard users (not after a mouse click). In Windows high contrast mode every button gets a real border.</p><p class="spec">WCAG 2.4.7, 1.4.11 and 2.4.13 · forced-colors</p></div>
-      <div class="stage" data-surface="paper"><a class="btn demo-focus" href="#quote">Get a quote</a><a class="btn2 demo-focus" href="#work">See our work</a></div></article>
-  </div>
+  <h2 class="g" id="catalogue">Catalogue · what real buttons are made of</h2>
+  <p class="gl" id="cat-lede">The main call to action on each site, measured at 1440 px wide: computed radius, fill, stroke, shadow, type and icon, at rest and on hover.</p>
+  <div class="tally" id="tally"></div>
+  <div class="chips filters" id="cat-f" role="group" aria-label="Filter the catalogue"></div>
+  <div class="cat" id="cat"></div>
 
-  <section class="notes">
-    <h2>How a build uses this</h2>
-    <p>Load <code>components/buttons/buttons.css</code> and <code>buttons.js</code> after the tokens and the client theme, then put the five picks on <code>&lt;html&gt;</code> (the box above writes it for you). Every section's buttons follow. One area can differ by putting an attribute on its wrapper.</p>
-    <h2>What every option keeps</h2>
-    <p>56 px tall (44 px small; WCAG asks for 24). Button text picked by contrast against the main colour. A press shows within 100 ms and for at least 90 ms, so a quick phone tap still reads; sliding a finger off lifts it and cancels, sliding back presses again. Space and Enter press a button, Enter a link. Hover only on mouse and trackpad. With reduce motion on, the live site gets a plain press and no light; this page plays everything so you can judge it.</p>
-    <h2>Button or link</h2>
-    <p>Going to another page (Get a quote, See our work) is a link, <code>&lt;a class="btn"&gt;</code>. Doing something here (send a form, open a menu) is a <code>&lt;button&gt;</code>. They look the same; screen readers and keyboards treat them differently. One main button per screen.</p>
-    <h2>Where this comes from</h2>
-    <p>Every rule and number on this page is traced to its source in <code>components/buttons/RESEARCH.md</code>, with the places sources disagree.</p>
+  <section class="notes" aria-labelledby="n-h">
+    <h2 id="n-h">Guardrails (apply to every mix)</h2>
+    <ul>
+      <li>Label contrast at least 4.5:1 at the lightest and darkest point of the fill (WCAG 2.2 SC 1.4.3). The readout under the button checks it.</li>
+      <li>An edge against the background is not required when the label shows the button is there (WCAG 1.4.11, Understanding, Figure 1). The readout flags when the fill nearly vanishes, so you can add a stroke.</li>
+      <li>Height at least 44 px on touch; compact is 40 px with a mouse and grows to 44 px on touch screens (the WCAG 2.5.8 floor is 24 px).</li>
+      <li>Focus: a 2 px ring 2 px out, keyboard only. With the offset or double stroke it moves out to 8 px so it never sits on a stroke.</li>
+      <li>Hover only with a mouse or trackpad; a press shows within 100 ms and holds 90 ms; sliding off cancels (WCAG 2.5.2).</li>
+      <li>Windows high contrast: shadows and gradients drop out, so every button gets a real border. Reduced motion: colour changes stay, movement goes.</li>
+    </ul>
+    <h2>Where it comes from</h2>
+    <p>The catalogue, the counts per layer and every rule's source are in <code>studio/library/components/buttons/RESEARCH.md</code>.</p>
   </section>
 </main>
 
 <!--INLINE-JS:buttons.js-->
+<!--INLINE-JS:catalogue.js-->
 <script>
 (() => {
-  const arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  const $ = s => document.querySelector(s);
+  const root = document.documentElement;
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+
+  /* ---------- Layers: what each one is for, and its options ---------- */
+  const LAYERS = [
+    { key:'shape', title:'Shape', why:'The outline says “one object you can press”. Rounder reads softer and more clickable; sharper reads formal. Match the logo and the card corners.', opts:[
+      ['square','Square','0 px'], ['sharp','Sharp','4 px'], ['soft','Soft','8 px'], ['round','Round','12 px'], ['pill','Pill','fully round'],
+      ['squircle','Squircle','superellipse, Chrome 139+'], ['cut','Cut','bevelled corners, Chrome 139+'], ['tab','Tab','one tight corner'] ] },
+    { key:'fill', title:'Fill', why:'The face carries the colour that marks the main action. Light or texture on top must keep the label readable at its lightest point.', opts:[
+      ['solid','Solid','one colour'], ['tone','Tone','lighter at the top'], ['radial','Radial','light from above'], ['spot','Spot','light in one corner'],
+      ['duo','Duo','two hues, diagonal'], ['mesh','Mesh','two soft hue blobs'], ['conic','Conic','light swings round'], ['shapes','Shapes','two hard circles'],
+      ['lines','Lines','fine diagonal hatch'], ['dots','Dots','dot grid'], ['grain','Grain','noise over a tone'],
+      ['ink','Ink','the text colour, not the brand'], ['tint','Tint','10% of the text colour'], ['glass','Glass','tint plus blur'], ['ghost','Ghost','no fill'] ] },
+    { key:'stroke', title:'Stroke', why:'The edge separates the face from what is behind it. Needed when the fill is close to the background; layered lines read as a lit edge.', opts:[
+      ['none','None','no edge'], ['hair','Hairline','1 px inside, faint'], ['line','Line','1.5 px inside, full'], ['edge','Edge','1 px darker, outside'],
+      ['bevel','Bevel','light top, dark bottom, rim'], ['inner','Inner','rim plus a light line inside'], ['gradient','Gradient','light rim fading down'],
+      ['double','Double','ring with a gap'], ['offset','Offset','second outline 5 px out'], ['dashed','Dashed','1.5 px dashes'] ] },
+    { key:'depth', title:'Depth', why:'A shadow says it sits above the page and can be pushed: 3-D is one of the strongest press cues (NN/g).', opts:[
+      ['flat','Flat','none'], ['soft','Soft','contact shadow'], ['layered','Layered','five stacked layers'], ['lifted','Lifted','long, low shadow'],
+      ['glow','Glow','shadow in the button colour'], ['ledge','Ledge','4 px solid base'], ['hard','Hard','4 px offset, no blur'] ] },
+    { key:'type', title:'Type', why:'The label is the promise. Weight and case set the voice before anyone reads the words.', opts:[
+      ['medium','Medium','500'], ['semibold','Semibold','600'], ['bold','Bold','700'], ['caps','Caps','600, 13 px, +8% tracking'], ['mono','Mono','system mono 500'], ['serif','Serif italic','theme serif'] ] },
+    { key:'size', title:'Size', why:'Height sets importance and how easy it is to hit; side room follows the height.', opts:[
+      ['compact','Compact','40 px (44 on touch)'], ['regular','Regular','48 px'], ['large','Large','56 px'], ['wide','Wide','56 px, extra side room'] ] },
+    { key:'icon', title:'Icon', why:'An arrow says “this goes somewhere”; a leading icon says what kind of action. The icon side gets less padding so it looks even.', opts:[
+      ['none','None','label only'], ['arrow','Arrow right','after the label'], ['upright','Arrow up-right','leaves for somewhere'], ['lead','Leading','phone icon before'],
+      ['chip','Chip','arrow in its own shape'], ['split','Split','arrow in its own segment'] ] },
+    { key:'hover', title:'Hover', why:'Mouse only. It confirms the pointer is on target before the click. Every hover except "none" also lays a 9% state layer.', opts:[
+      ['state','State layer','9% of the label colour'], ['lift','Lift','up 2 px, shadow grows'], ['glow','Glow','soft ring in its colour'], ['nudge','Nudge','icon moves 3 px'],
+      ['edge','Edge','a line appears'], ['wipe','Wipe','label colour fills up'], ['roll','Roll','label rolls up'], ['none','None','cursor only'] ] },
+    { key:'press', title:'Press', why:'It confirms the press landed, within 100 ms. Every press also lays a 15% state layer.', opts:[
+      ['state','State layer','20%'], ['scale','Scale','to 97%'], ['sink','Sink','down 1 px, shadow off'], ['ledge','Ledge','drops onto its base'], ['deboss','Deboss','inner shadow'] ] }
+  ];
+  const DEFAULT = { shape:'pill', fill:'solid', stroke:'none', depth:'soft', type:'semibold', size:'regular', icon:'arrow', hover:'state', press:'scale' };
+  const pick = { ...DEFAULT };
+  let surface = 'page', comparing = 'fill', label = 'Get a quote';
+
+  /* ---------- Icons ---------- */
+  const ICON = {
+    arrow:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+    upright:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>',
+    phone:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>'
+  };
+  const inner = (p, text) => {
+    const lbl = p.hover === 'roll' ? `<span class="btn-lbl"><span>${esc(text)}</span><span aria-hidden="true">${esc(text)}</span></span>` : `<span>${esc(text)}</span>`;
+    switch (p.icon) {
+      case 'arrow': return lbl + ICON.arrow;
+      case 'upright': return lbl + ICON.upright;
+      case 'lead': return ICON.phone + lbl;
+      case 'chip': return lbl + `<span class="btn-chip" aria-hidden="true">${ICON.arrow}</span>`;
+      case 'split': return lbl + `<span class="btn-split" aria-hidden="true">${ICON.arrow}</span>`;
+      default: return lbl;
+    }
+  };
+  const attrs = p => LAYERS.filter(l => l.key !== 'icon').map(l => `data-${l.key}="${p[l.key]}"`).join(' ');
+  const btn = (p, text = label, extra = '') => `<a class="btn" href="#lab" ${attrs(p)}${extra}>${inner(p, text)}</a>`;
+
+  /* ---------- Theme (sample themes are made up, not any client's) ---------- */
   const FONTS = {
-    system:  { name:'System', sans:'ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif', serif:'Georgia, "Times New Roman", serif' },
+    system:  { name:'System', sans:'ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif', serif:'Georgia, serif' },
     figtree: { name:'Figtree + Newsreader', sans:'"Figtree", ui-sans-serif, system-ui, sans-serif', serif:'"Newsreader", Georgia, serif' },
     dm:      { name:'DM Sans + Fraunces', sans:'"DM Sans", ui-sans-serif, system-ui, sans-serif', serif:'"Fraunces", Georgia, serif' },
     inter:   { name:'Inter Tight + Instrument Serif', sans:'"Inter Tight", ui-sans-serif, system-ui, sans-serif', serif:'"Instrument Serif", Georgia, serif' }
   };
-  /* Sample themes: made up for the preview, not any client's. */
   const THEMES = {
     neutral: { name:'Neutral', primary:'#d8c48f', feature:'#2d3a33', ink:'#161513', font:'system' },
     harbour: { name:'Harbour', primary:'#f2b33d', feature:'#1f4e79', ink:'#0f1720', font:'figtree' },
@@ -169,122 +289,152 @@ pre { margin:0; padding:16px; border-radius:8px; background:var(--ui-tag); font:
     slate:   { name:'Slate',   primary:'#16181d', feature:'#3d4a5c', ink:'#16181d', font:'inter' },
     custom:  { name:'Custom' }
   };
-  const AXES = [
-    { key:'shape', title:'Shape', blurb:'The corner. It sets the tone more than any other single choice, so pick it with the client\'s logo in view.', opts:[
-      { id:'pill', name:'Pill', src:'lk', what:'Fully round ends. Friendly and the most clickable-looking.', spec:'Radius 999 px' },
-      { id:'rounded', name:'Rounded', src:'new', what:'Soft corners that sit well beside cards and photos with the same radius.', spec:'Radius 12 px' },
-      { id:'square', name:'Square', src:'new', what:'Nearly square. Reads architectural and premium, works with serif headings.', spec:'Radius 4 px' } ] },
-    { key:'finish', title:'Main button', blurb:'The surface of the main call to action. The colour comes from the theme.', opts:[
-      { id:'lit', name:'Lit', src:'lk', what:'A slight top-down gradient, a bright top edge and a soft two-layer shadow, so it looks lit from above.', spec:'Gradient +16% white to main · edge ring · two-layer shadow' },
-      { id:'flat', name:'Flat', src:'new', what:'Solid colour and a hairline contact shadow. Quiet and modern; lets photos lead.', spec:'Solid main · 1 px contact shadow' },
-      { id:'raised', name:'Raised', src:'new', what:'A solid ledge underneath in a darker shade of the main colour. Feels like a real key; the press drops onto the ledge.', spec:'4 px ledge, 3 px drop on press' } ] },
-    { key:'second', title:'Secondary button', blurb:'The second choice beside the main button. It takes the text colour of whatever it sits on.', opts:[
-      { id:'outline', name:'Outline', src:'lk', what:'A 1.5 px line in the text colour, drawn in front of the light.', spec:'1.5 px inset line' },
-      { id:'tint', name:'Tint', src:'new', what:'A faint fill of the text colour instead of a line. Softer, still clearly a button.', spec:'9% text colour fill' },
-      { id:'link', name:'Arrow link', src:'lk2', what:'Underlined text and an arrow, 44 px tall to tap. The lightest second choice.', spec:'Underline 5 px offset · 44 px hit area' } ] },
-    { key:'hover', title:'Hover', blurb:'Desktop only. Phones never see a hover, so the press below matters more.', opts:[
-      { id:'light', name:'Wall light', src:'lk', what:'A soft band of light crosses once and always finishes, like sun across a wall. The arrow nudges 3 px.', spec:'1000 ms · easeOutCirc (0, .55, .45, 1)' },
-      { id:'nudge', name:'Lift', src:'new', what:'Rises 1 px and the shadow grows. The arrow nudges 3 px.', spec:'100 ms standard ease' },
-      { id:'shift', name:'Darken', src:'new', what:'The colour shifts one step: darker on a light main colour, lighter on a dark one. The arrow nudges 3 px. The most common hover on the web.', spec:'200 ms · the theme\'s main hover colour' },
-      { id:'none', name:'None', src:'new', what:'No hover change at all. Only the pointer cursor.', spec:'Nothing moves' } ] },
-    { key:'press', title:'Press', blurb:'What happens under the finger or the click. Hold a button to feel the held state; slide off to cancel.', opts:[
-      { id:'sink', name:'Sink', src:'lk', what:'Sinks 1 pixel and the shadow presses flat.', spec:'Press 100 ms, release 100 ms' },
-      { id:'squish', name:'Soft squish', src:'opt', what:'Shrinks to 96% under the finger, then springs back with a tiny overshoot.', spec:'Press 120 ms, release 380 ms spring' },
-      { id:'deep', name:'Deep press', src:'opt', what:'Pushes 2 pixels in, loses its lift and goes a shade darker, like a real key.', spec:'Press 70 ms, release 180 ms' },
-      { id:'finger', name:'Light from the finger', src:'opt', what:'Hold: a pool of light opens where your finger is. Let go: it spreads across and fades.', spec:'Open 260 ms decelerate · spread 340 ms accelerate' },
-      { id:'sweep', name:'Wall light on tap', src:'opt', what:'Hold: the light glides in and rests in the middle. Let go: it carries on out the right.', spec:'In 260 ms · out 340 ms' },
-      { id:'pop', name:'Spring pop', src:'opt', what:'Squeezes to 94%, pops past full size and settles. The most playful.', spec:'Release 450 ms, 94% to 104% to 100%' },
-      { id:'halo', name:'Halo', src:'opt', what:'On release a soft ring in the button\'s colour spreads out and fades.', spec:'1 px drop · ring 22 px over 650 ms' },
-      { id:'arrow', name:'Arrow go', src:'opt', what:'The arrow pulls back while held, shoots out the right and slides back in from the left.', spec:'98% press · arrow out and back 560 ms' } ] }
-  ];
-  const SRC = { lk:['Locked in build 1','lk'], lk2:['Build 1 (text link)',''], opt:['Build 1 option',''], new:['New',''] };
-  const pick = { shape:'pill', finish:'lit', second:'outline', hover:'light', press:'sink' };
-  try { Object.assign(pick, JSON.parse(localStorage.getItem('btnlib-pick') || '{}')); } catch (e) {}
-  const root = document.documentElement;
+  let theme = THEMES.timber;
 
-  /* ---------- Theme ---------- */
-  const hex = h => { h = h.replace('#',''); return [0,2,4].map(i => parseInt(h.slice(i,i+2),16)/255); };
-  const lum = h => { const [r,g,b] = hex(h).map(c => c <= .03928 ? c/12.92 : ((c+.055)/1.055)**2.4); return .2126*r + .7152*g + .0722*b; };
+  /* Colour maths: sRGB, WCAG luminance, OKLCH, to predict the gradient stops the CSS mixes. */
+  const hex2 = h => { h = h.replace('#',''); return [0,2,4].map(i => parseInt(h.slice(i,i+2),16)/255); };
+  const lin = c => c <= .04045 ? c/12.92 : ((c+.055)/1.055)**2.4;
+  const gam = c => c <= .0031308 ? 12.92*c : 1.055*c**(1/2.4)-.055;
+  const lum = rgb => { const [r,g,b] = rgb.map(lin); return .2126*r + .7152*g + .0722*b; };
   const cr = (a,b) => { const [x,y] = [lum(a),lum(b)].sort((p,q) => q-p); return (x+.05)/(y+.05); };
-  let surface = 'paper', themeKey = 'neutral';
+  const toLab = rgb => { const [r,g,b] = rgb.map(lin);
+    const l = Math.cbrt(.4122214708*r+.5363325363*g+.0514459929*b), m = Math.cbrt(.2119034982*r+.6806995451*g+.1073969566*b), s = Math.cbrt(.0883024619*r+.2817188376*g+.6299787005*b);
+    return [.2104542553*l+.793617785*m-.0040720468*s, 1.9779984951*l-2.428592205*m+.4505937099*s, .0259040371*l+.7827717662*m-.808675766*s]; };
+  const fromLab = ([L,A,B]) => { const l = (L+.3963377774*A+.2158037573*B)**3, m = (L-.1055613458*A-.0638541728*B)**3, s = (L-.0894841775*A-1.291485548*B)**3;
+    return [4.0767416621*l-3.3077115913*m+.2309699292*s, -1.2684380046*l+2.6097574011*m-.3413193965*s, -.0041960863*l-.7034186147*m+1.707614701*s].map(c => Math.min(1, Math.max(0, gam(c)))); };
+  const toLch = rgb => { const [L,A,B] = toLab(rgb); return [L, Math.hypot(A,B), Math.atan2(B,A)]; };
+  const fromLch = ([L,C,h]) => fromLab([L, C*Math.cos(h), C*Math.sin(h)]);
+  const toward = (rgb, L2, k) => { const [L,C,h] = toLch(rgb); return fromLch([L*(1-k)+L2*k, C*(1-k), h]); };
+  const turn = (rgb, dL, dh) => { const [L,C,h] = toLch(rgb); return fromLch([L+dL, C, h + dh*Math.PI/180]); };
+  const mixA = (fg, bg, a) => fg.map((c,i) => c*a + bg[i]*(1-a));
+
   const applyTheme = t => {
-    const s = root.style, ink = t.ink, onP = cr(t.primary, ink) >= cr(t.primary, '#ffffff') ? ink : '#ffffff';
-    const dark = onP === '#ffffff';
-    /* A dark main colour gets lighter on hover and press; a light one darker (FOUNDATIONS: hover and pressed differ). */
-    const toward = dark ? '#ffffff' : ink;
-    s.setProperty('--color-primary', t.primary);
-    s.setProperty('--color-primary-hover', `color-mix(in oklch, ${t.primary}, ${toward} ${dark ? 12 : 8}%)`);
-    s.setProperty('--color-primary-active', `color-mix(in oklch, ${t.primary}, ${toward} ${dark ? 20 : 14}%)`);
-    s.setProperty('--color-primary-soft', `color-mix(in srgb, ${t.primary}, #fff 16%)`);
-    s.setProperty('--color-on-primary', onP); s.setProperty('--btn-light-k', dark ? '.35' : '1');
-    s.setProperty('--btn-lit-lift', dark ? '6%' : '16%');
-    s.setProperty('--color-feature', t.feature); s.setProperty('--color-feature-strong', `color-mix(in srgb, ${t.feature}, #000 30%)`);
-    s.setProperty('--color-feature-mid', `color-mix(in srgb, ${t.feature}, #fff 18%)`);
-    s.setProperty('--color-highlight-on-feature', `color-mix(in srgb, ${t.primary}, #fff 45%)`);
-    s.setProperty('--color-inverse-bg', `color-mix(in srgb, ${ink}, ${t.feature} 18%)`);
-    s.setProperty('--color-ink', ink);
+    theme = t; const s = root.style, P = hex2(t.primary), I = hex2(t.ink);
+    const onP = cr(P, I) >= cr(P, [1,1,1]) ? t.ink : '#ffffff';
+    s.setProperty('--color-primary', t.primary); s.setProperty('--color-on-primary', onP);
+    s.setProperty('--color-feature', t.feature); s.setProperty('--color-ink', t.ink);
+    s.setProperty('--color-inverse-bg', `color-mix(in srgb, ${t.ink}, ${t.feature} 18%)`);
+    s.setProperty('--color-focus-ring', `color-mix(in srgb, ${t.feature}, #000 30%)`);
     const f = FONTS[t.font]; s.setProperty('--font-sans', f.sans); s.setProperty('--font-serif', f.serif);
-    /* Text is checked on the lightest part of the button: the top of the Lit wash. */
-    const mixHex = (a, b, k) => '#' + hex(a).map((c, i) => Math.round((c * (1 - k) + hex(b)[i] * k) * 255).toString(16).padStart(2, '0')).join('');
-    const top = pick.finish === 'lit' ? mixHex(t.primary, '#ffffff', dark ? .06 : .16) : t.primary;
-    const r = Math.min(cr(t.primary, onP), cr(top, onP));
-    const bgs = { Page: '#f6f5f2', 'Feature colour': t.feature, Dark: mixHex(ink, t.feature, .18) };
-    const edge = Object.entries(bgs).map(([n, c]) => { const v = cr(t.primary, c); return `${n} ${v.toFixed(1)}:1${v < 1.5 ? ' (button nearly vanishes here: use the secondary style or another main colour on this background)' : ''}`; }).join(' · ');
-    document.getElementById('ratio').innerHTML = `Button text, lightest point <b>${r.toFixed(1)}:1</b> ${r >= 4.5 ? '(passes AA)' : '(fails AA: pick a darker or lighter main colour)'} · main colour against ${edge}`;
+    theme.onP = onP;
+    /* Contrast-locked light: the most the gradient may lighten (or darken) the face before the label drops under 4.6:1. */
+    const O = hex2(onP), most = f => { let k = 0; for (let t = 0; t <= .24; t += .01) { if (cr(f(t), O) >= 4.6) k = t; else break; } return k; };
+    const P2 = P, hiK = most(t => toward(P2, 1, t)), loK = most(t => toward(P, 0, t));
+    let meshL = 0; for (let d = 0; d <= .08; d += .01) { if (cr(turn(P, d, 50), O) >= 4.6 && cr(turn(P, -d, -40), O) >= 4.6) meshL = d; else break; }
+    theme.hiK = hiK; theme.loK = loK; theme.meshL = meshL;
+    s.setProperty('--b-hi-k', Math.round(hiK * 100) + '%'); s.setProperty('--b-lo-k', Math.round(loK * 100) + '%');
+    s.setProperty('--b-mesh-l', meshL.toFixed(2)); s.setProperty('--b-mesh-d', meshL.toFixed(2));
   };
-  const custom = () => ({ primary:document.getElementById('c-primary').value, feature:document.getElementById('c-feature').value, ink:document.getElementById('c-ink').value, font:document.getElementById('c-font').value });
-  const setTheme = k => { themeKey = k; document.getElementById('custom').classList.toggle('on', k === 'custom'); applyTheme(k === 'custom' ? custom() : THEMES[k]); };
-  document.getElementById('theme').innerHTML = Object.entries(THEMES).map(([k,t]) => `<button type="button" data-v="${k}" aria-pressed="${k === 'neutral'}">${t.name}</button>`).join('');
-  document.getElementById('c-font').innerHTML = Object.entries(FONTS).map(([k,f]) => `<option value="${k}">${f.name}</option>`).join('');
-  ['c-primary','c-feature','c-ink','c-font'].forEach(id => document.getElementById(id).addEventListener('input', () => setTheme('custom')));
 
-  /* ---------- Cards ---------- */
-  const btns = '<a class="btn" href="#quote">Get a quote ' + arrow + '</a><a class="btn2" href="#work">See our work ' + arrow + '</a>';
-  document.getElementById('cats').innerHTML = AXES.map(a => `
-    <h2 class="g" id="ax-${a.key}">${a.title} · ${a.opts.length}</h2><p class="gl">${a.blurb}</p>
-    <div class="grid">${a.opts.map((o,i) => `
-      <article class="card" data-axis="${a.key}" data-id="${o.id}">
-        <div class="hd"><span class="n">${i+1} <span class="tag ${SRC[o.src][1]}">${SRC[o.src][0]}</span></span><h3>${o.name}</h3><p>${o.what}</p><p class="spec">${o.spec}</p></div>
-        <div class="stage" data-fix="${a.key}:${o.id}">${btns}</div>
-        <div class="ft"><span class="ratio">${a.title}</span><button type="button" class="use" data-axis="${a.key}" data-id="${o.id}">Use this</button></div>
-      </article>`).join('')}</div>`).join('');
-  document.getElementById('side').innerHTML = AXES.map(a => `
-    <div class="row"><span>${a.title}</span><div class="pick" data-axis="${a.key}">${a.opts.map(o => `<button type="button" data-id="${o.id}">${o.name}</button>`).join('')}</div></div>`).join('')
-    + '<div class="row"><span>For the build</span><pre id="code"></pre><button type="button" class="copy" id="copy">Copy</button></div>';
+  /* ---------- Surfaces ---------- */
+  const SURF = [['page','Page'],['card','White card'],['dark','Dark'],['feature','Feature colour'],['photo','Photo']];
+  const surfInk = k => (k === 'page' || k === 'card') ? hex2(theme.ink) : [1,1,1];
+  const surfRGB = k => ({ page:hex2('#f6f5f2'), card:[1,1,1], dark:mixA(hex2(theme.feature), hex2(theme.ink), .18), feature:hex2(theme.feature), photo:hex2('#6d6153') })[k];
 
+  /* ---------- Guardrail readout ---------- */
+  const ONSURF = ['tint','ghost','glass'];
+  const readout = () => {
+    const P = hex2(theme.primary), O = hex2(theme.onP), S = surfRGB(surface);
+    let stops, ink = O, note = '';
+    const hi = toward(P, 1, theme.hiK), lo = toward(P, 0, theme.loK);
+    switch (pick.fill) {
+      case 'tone': case 'radial': stops = [hi, P, toward(P, 0, theme.loK / 2)]; break;
+      case 'grain': stops = [P, toward(P, 0, theme.loK / 2)]; break;
+      case 'spot': stops = [mixA(hi, P, .85), P]; break;
+      case 'conic': case 'shapes': stops = [hi, P, lo]; break;
+      case 'duo': stops = [P, turn(P, 0, 48)]; break;
+      case 'mesh': stops = [turn(P, theme.meshL, 50), P, turn(P, -theme.meshL, -40)]; break;
+      case 'ink': stops = [hex2(theme.ink)]; ink = [1,1,1]; break;
+      case 'tint': case 'glass': ink = surfInk(surface); stops = [mixA(ink, S, pick.fill === 'tint' ? .10 : .14)]; if (surface === 'photo') note = ' (photo: check the brightest part by eye)'; break;
+      case 'ghost': ink = surfInk(surface); stops = [S]; if (surface === 'photo') note = ' (photo: check the brightest part by eye)'; break;
+      default: stops = [P];
+    }
+    const worst = Math.min(...stops.map(c => cr(c, ink)));
+    const face = ONSURF.includes(pick.fill) ? null : (pick.fill === 'ink' ? hex2(theme.ink) : P);
+    const edgeR = face ? cr(face, S) : null;
+    const edged = !['none','hair'].includes(pick.stroke) || ['hard','ledge','glow','lifted'].includes(pick.depth);
+    const h = { compact:40, regular:48, large:56, wide:56 }[pick.size];
+    const weak = edgeR !== null && edgeR < 1.5 && !edged;
+    $('#read').innerHTML = [
+      `Label <b class="${worst < 4.5 ? 'bad' : ''}">${worst.toFixed(1)}:1</b> ${worst < 4.5 ? 'fails AA at its weakest point' : 'at its weakest point'}${note}`,
+      edgeR === null ? 'Edge: takes the surface colour' : `Edge <b class="${weak ? 'bad' : ''}">${edgeR.toFixed(1)}:1</b>${weak ? ', nearly vanishes here: add a stroke' : ''}`,
+      `Height <b>${h} px</b>${h < 44 ? ', 44 on touch' : ''}`
+    ].join(' · ');
+  };
+
+  /* ---------- Render ---------- */
   const render = () => {
-    Object.entries(pick).forEach(([k,v]) => root.setAttribute('data-btn-' + k, v));
-    document.querySelectorAll('.stage').forEach(s => {
-      Object.entries(pick).forEach(([k,v]) => s.setAttribute('data-btn-' + k, v));
-      if (s.dataset.fix) { const [k,v] = s.dataset.fix.split(':'); s.setAttribute('data-btn-' + k, v); }
-      s.setAttribute('data-surface', surface);
-    });
-    document.querySelectorAll('.pick').forEach(p => p.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(pick[p.dataset.axis] === b.dataset.id))));
-    document.querySelectorAll('.card[data-axis]').forEach(c => { const on = pick[c.dataset.axis] === c.dataset.id; c.classList.toggle('chosen', on); const u = c.querySelector('.use'); u.setAttribute('aria-pressed', String(on)); u.textContent = on ? 'Chosen' : 'Use this'; });
-    document.getElementById('code').textContent = `<html data-btn-shape="${pick.shape}" data-btn-finish="${pick.finish}"\n      data-btn-second="${pick.second}" data-btn-hover="${pick.hover}"\n      data-btn-press="${pick.press}">`;
-    try { localStorage.setItem('btnlib-pick', JSON.stringify(pick)); } catch (e) {}
-    setTheme(themeKey);
+    const st = $('#stage'); st.dataset.surface = surface;
+    st.innerHTML = btn(pick) + btn({ ...pick, fill:'ghost', stroke:'line', depth:'flat', icon:'none' }, 'See our work');
+    const L = LAYERS.find(l => l.key === comparing);
+    $('#cmp-t').textContent = 'Compare: ' + L.title;
+    $('#cmp-n').textContent = `${L.opts.length} options, the other eight layers held. Tap one to choose it.`;
+    $('#cmp').innerHTML = L.opts.map(([id, name]) => `<figure class="${pick[comparing] === id ? 'on' : ''}" data-surface="${surface}">
+      <div>${btn({ ...pick, [comparing]: id }, label, ' tabindex="-1" aria-hidden="true"')}</div><figcaption><span>${esc(name)}</span><span>${pick[comparing] === id ? 'chosen' : ''}</span></figcaption></figure>`).join('');
+    document.querySelectorAll('.layer[data-key]').forEach(el => el.classList.toggle('now', el.dataset.key === comparing));
+    document.querySelectorAll('.cmpbtn').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.key === comparing)));
+    LAYERS.forEach(l => { const r = document.querySelector(`input[name="${l.key}"][value="${pick[l.key]}"]`); if (r) r.checked = true; });
+    $('#code').textContent = btn(pick).replace('href="#lab"', 'href="/quote"').replace(/ data-/g, '\n   data-').replace('"><', '">\n  <');
+    readout();
+    try { localStorage.setItem('btnlab', JSON.stringify(pick)); } catch (e) {}
   };
-  document.addEventListener('click', e => {
-    const t = e.target.closest('.pick button, .use');
-    if (t) { const ax = t.dataset.axis || t.closest('.pick').dataset.axis; pick[ax] = t.dataset.id; render(); return; }
-    if (e.target.closest('.stage a')) e.preventDefault();
-  });
-  const seg = (id, fn) => document.getElementById(id).addEventListener('click', e => {
-    const t = e.target.closest('button'); if (!t) return;
-    t.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === t))); fn(t.dataset.v);
-  });
-  seg('theme', setTheme);
-  seg('surf', v => { surface = v; render(); });
-  seg('speed', v => root.style.setProperty('--slow', v));
-  document.getElementById('copy').addEventListener('click', e => { navigator.clipboard && navigator.clipboard.writeText(document.getElementById('code').textContent).then(() => { e.target.textContent = 'Copied'; setTimeout(() => e.target.textContent = 'Copy', 1500); }, () => {}); });
-  const sf = document.getElementById('send-demo'), st = document.getElementById('send-status');
-  sf.addEventListener('submit', () => {
-    const b = sf.querySelector('.btn'); if (b._demo) return; b._demo = true;
-    setTimeout(() => { btnSent(b); st.textContent = 'Thanks, we have your details.'; }, 1400 * (parseFloat(getComputedStyle(root).getPropertyValue('--slow')) || 1));
-    setTimeout(() => { btnReset(b); st.textContent = ''; b._demo = false; }, 3400 * (parseFloat(getComputedStyle(root).getPropertyValue('--slow')) || 1));
-  });
-  render();
+
+  /* ---------- Controls ---------- */
+  $('#layers').innerHTML = LAYERS.map(l => `<fieldset class="layer" data-key="${l.key}">
+      <legend><b>${l.title}</b><span>${l.opts.length} options</span></legend>
+      <p>${l.why}</p>
+      <div class="chips">${l.opts.map(([id, name, spec]) => `<label title="${esc(spec)}"><input type="radio" name="${l.key}" value="${id}">${esc(name)}</label>`).join('')}</div>
+      <button type="button" class="cmpbtn" data-key="${l.key}" aria-pressed="false">Compare all ${l.opts.length}</button>
+    </fieldset>`).join('');
+  $('#layers').addEventListener('change', e => { if (e.target.name) { pick[e.target.name] = e.target.value; comparing = e.target.name; render(); } });
+  $('#layers').addEventListener('click', e => { const b = e.target.closest('.cmpbtn'); if (b) { comparing = b.dataset.key; render(); if (innerWidth < 1024) $('#cmp').scrollIntoView({ block:'nearest' }); } });
+  $('#cmp').addEventListener('click', e => { e.preventDefault(); const f = e.target.closest('figure'); if (!f) return;
+    const i = [...f.parentNode.children].indexOf(f); pick[comparing] = LAYERS.find(l => l.key === comparing).opts[i][0]; render(); });
+  $('#stage').addEventListener('click', e => { if (e.target.closest('.btn')) e.preventDefault(); });
+
+  $('#surf').innerHTML = SURF.map(([k, n]) => `<button type="button" data-v="${k}" aria-pressed="${k === surface}">${n}</button>`).join('');
+  $('#surf').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; surface = b.dataset.v;
+    $('#surf').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); render(); });
+
+  $('#theme').innerHTML = Object.entries(THEMES).map(([k, t]) => `<button type="button" data-v="${k}" aria-pressed="${k === 'timber'}">${t.name}</button>`).join('');
+  $('#c-font').innerHTML = Object.entries(FONTS).map(([k, f]) => `<option value="${k}">${f.name}</option>`).join('');
+  const custom = () => ({ name:'Custom', primary:$('#c-primary').value, feature:$('#c-feature').value, ink:$('#c-ink').value, font:$('#c-font').value });
+  $('#theme').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+    $('#theme').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    $('#cust').classList.toggle('on', b.dataset.v === 'custom'); applyTheme(b.dataset.v === 'custom' ? custom() : THEMES[b.dataset.v]); render(); });
+  ['c-primary','c-feature','c-ink','c-font'].forEach(id => document.getElementById(id).addEventListener('input', () => { applyTheme(custom()); render(); }));
+  $('#label').addEventListener('input', e => { label = e.target.value.trim() || 'Get a quote'; render(); });
+  $('#copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText($('#code').textContent); $('#copy').textContent = 'Copied'; setTimeout(() => { $('#copy').textContent = 'Copy'; }, 1400); } catch (e) {} });
+
+  /* ---------- Presets and catalogue (data in catalogue.js) ---------- */
+  const CAT = window.BTN_CATALOGUE || { presets:[], items:[], tally:{} };
+  $('#pres').innerHTML = CAT.presets.map((p, i) => `<article class="pre">
+      <div class="sw" data-surface="${p.dark ? 'dark' : 'page'}">${btn({ ...DEFAULT, ...p.layers }, p.label || 'Get a quote', ' tabindex="-1" aria-hidden="true"')}</div>
+      <div class="tx"><h3>${esc(p.name)}</h3><p>${esc(p.why)}</p></div>
+      <div class="ft"><a href="${esc(p.url)}" rel="noopener" target="_blank">From ${esc(p.from)}</a><button type="button" class="use" data-i="${i}">Use</button></div>
+    </article>`).join('');
+  $('#pres').addEventListener('click', e => { if (e.target.closest('.sw .btn')) e.preventDefault(); const b = e.target.closest('.use'); if (!b) return;
+    const p = CAT.presets[b.dataset.i]; Object.assign(pick, DEFAULT, p.layers); surface = p.dark ? 'dark' : 'page';
+    $('#surf').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.v === surface)));
+    render(); $('#lab').scrollIntoView({ behavior:'smooth', block:'start' }); $('#lab').focus({ preventScroll:true }); });
+
+  $('#tally').innerHTML = Object.entries(CAT.tally || {}).map(([k, rows]) => { const n = rows.reduce((a, r) => a + r[1], 0);
+    return `<div><h3>${esc(k)} <span class="lbl">${n} buttons</span></h3><ol>${rows.map(([name, c]) => `<li><span>${esc(name)}</span><span>${c}</span><i style="width:${Math.round(100*c/n)}%"></i></li>`).join('')}</ol></div>`; }).join('');
+  const drawCat = f => {
+    const IM = window.BTN_IMGS || {};   /* crops are added to the published preview only; the repository keeps links and measurements */
+    $('#cat').innerHTML = CAT.items.filter(it => !f || it.tags.some(t => t[1].split(' ')[0] === f || t[1] === f)).map(it => `<article class="it">
+      ${IM[it.id] ? `<div class="shots"><figure><img src="${IM[it.id][0]}" alt="${esc(it.from)} button at rest" loading="lazy"><figcaption>Rest</figcaption></figure><figure><img src="${IM[it.id][1]}" alt="${esc(it.from)} button on hover" loading="lazy"><figcaption>Hover</figcaption></figure></div>` : ''}
+      <div class="tx"><h3><a href="${esc(it.url)}" rel="noopener" target="_blank">${esc(it.from)}</a><span class="lbl">“${esc(it.text)}”</span></h3>
+      <ul class="tags">${it.tags.map(([k, v]) => `<li>${esc(k)} <b>${esc(v)}</b></li>`).join('')}</ul></div></article>`).join('');
+  };
+  const FILTERS = ['all', ...(CAT.filters || [])];
+  $('#cat-f').innerHTML = FILTERS.map(v => `<button type="button" data-v="${esc(v)}" aria-pressed="${v === 'all'}">${v === 'all' ? 'All' : esc(v)}</button>`).join('');
+  $('#cat-f').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; $('#cat-f').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); drawCat(b.dataset.v === 'all' ? null : b.dataset.v); });
+  if (CAT.lede) $('#cat-lede').textContent = CAT.lede;
+  drawCat(null);
+
+  try { const saved = JSON.parse(localStorage.getItem('btnlab') || '{}'); LAYERS.forEach(l => { if (saved[l.key] && l.opts.some(o => o[0] === saved[l.key])) pick[l.key] = saved[l.key]; }); } catch (e) {}
+  applyTheme(THEMES.timber); render();
 })();
 </script>
 </body>
