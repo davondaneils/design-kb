@@ -11,9 +11,10 @@
   const ms = n => n * slow();
   const opt = (b, name, dflt) => (b.closest(`[data-btn-${name}]`) || root).getAttribute(`data-btn-${name}`) || dflt;
   const MIN_HOLD = 90;
+  const blocked = b => b.disabled || b.getAttribute('aria-disabled') === 'true' || b.getAttribute('aria-busy') === 'true' || b.classList.contains('is-sent');
 
   /* Hover light: plays once per hover or keyboard focus and always finishes. */
-  const play = b => { if (!still() && opt(b, 'hover', 'light') === 'light' && !b.classList.contains('play')) b.classList.add('play'); };
+  const play = b => { if (!blocked(b) && !still() && opt(b, 'hover', 'light') === 'light' && !b.classList.contains('play')) b.classList.add('play'); };
   document.addEventListener('pointerover', e => {
     const b = e.target.closest && e.target.closest(SEL);
     if (b && e.pointerType !== 'touch' && !b.contains(e.relatedTarget)) play(b);
@@ -76,29 +77,74 @@
   };
 
   const down = (b, x, y) => {
-    if (b.disabled || b.getAttribute('aria-disabled') === 'true') return;
+    if (blocked(b)) return;
     b._fx = still() ? 'sink' : opt(b, 'press', 'sink');
-    b._t = performance.now(); b._active = true; b.classList.add('down');
+    b._t = performance.now(); b._active = true; b._out = false; b.classList.add('down');
     if (b._fx === 'sweep') lightIn(b);
     if (b._fx === 'finger') ripple(b, x, y);
   };
-  const up = cancel => document.querySelectorAll('.btn.down, .btn2.down').forEach(b => {
+  const up = cancel => document.querySelectorAll('.btn, .btn2').forEach(b => {
     if (!b._active) return; b._active = false;
+    const off = cancel || b._out;
     setTimeout(() => {
       b.classList.remove('down');
-      if (b._fx === 'sweep') lightOut(b, cancel);
-      if (b._fx === 'finger') rippleOut(b, cancel);
-      if (!cancel && !still()) release(b);
-      b.dispatchEvent(new CustomEvent('btn:pressed', { bubbles: true, detail: { cancel } }));
+      if (b._fx === 'sweep') lightOut(b, off);
+      if (b._fx === 'finger') rippleOut(b, off);
+      if (!off && !still()) release(b);
     }, Math.max(0, ms(MIN_HOLD) - (performance.now() - b._t)));
   });
+  /* Slide-off: touch keeps the pointer captured, so :active and pointerout cannot tell when a finger leaves.
+     Hit-test on every move instead; leaving shows the button up (the click is cancelled by the browser),
+     coming back shows it pressed again (React Aria, Building a Button part 1; WCAG 2.5.2 Pointer Cancellation). */
+  document.addEventListener('pointermove', e => {
+    document.querySelectorAll('.btn.down, .btn2.down, .btn.off, .btn2.off').forEach(b => {
+      if (!b._active) return;
+      const r = b.getBoundingClientRect(), inside = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+      if (inside === !b._out) return;
+      b._out = !inside; b.classList.toggle('down', inside); b.classList.toggle('off', !inside);
+      if (b._fx === 'sweep') inside ? lightIn(b) : lightOut(b, true);
+      if (b._fx === 'finger' && !inside) rippleOut(b, true);
+    });
+  }, { passive: true });
   document.addEventListener('pointerdown', e => { const b = e.target.closest && e.target.closest(SEL); if (b && e.button <= 0) down(b, e.clientX, e.clientY); });
-  document.addEventListener('pointerup', () => up(false));
+  document.addEventListener('pointerup', () => { up(false); document.querySelectorAll('.btn.off, .btn2.off').forEach(b => b.classList.remove('off')); });
   document.addEventListener('pointercancel', () => up(true));
-  document.addEventListener('pointerout', e => { const b = e.target.closest && e.target.closest('.btn.down, .btn2.down'); if (b && !b.contains(e.relatedTarget) && e.pointerType !== 'touch') up(true); });
+  /* Keyboard: buttons answer Space and Enter, links only Enter (WAI-ARIA APG). A held key repeats: ignore it. */
+  const keys = b => b.matches('a:not([role="button"])') ? ['Enter'] : [' ', 'Enter'];
   document.addEventListener('keydown', e => {
     const b = e.target.closest && e.target.closest(SEL);
-    if (b && (e.key === ' ' || e.key === 'Enter') && !e.repeat) { const r = b.getBoundingClientRect(); down(b, r.left + r.width / 2, r.top + r.height / 2); }
+    if (b && keys(b).includes(e.key) && !e.repeat) { const r = b.getBoundingClientRect(); down(b, r.left + r.width / 2, r.top + r.height / 2); }
   });
   document.addEventListener('keyup', e => { if (e.key === ' ' || e.key === 'Enter') up(false); });
+
+  /* Unavailable (aria-disabled) and busy buttons stay focusable so screen readers can find them and say why,
+     but a click does nothing (USWDS disabled-states research 2023; Smashing Magazine 2021). */
+  document.addEventListener('click', e => { const b = e.target.closest && e.target.closest(SEL); if (b && blocked(b)) { e.preventDefault(); e.stopImmediatePropagation(); } }, true);
+
+  /* Sending and sent. Add data-btn-send to a form's submit button: the first submit locks it (no double sends,
+     GOV.UK and NHS preventDoubleClick), shows "Sending..." with a spinner, then the page calls
+     btnSent(button) or btnReset(button). The width is held so nothing jumps. */
+  const SPIN = '<svg class="spin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/></svg>';
+  const CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  /* Screen readers do not announce a button's label changing, so each step is also said in a polite status
+     region: the form's own [role="status"] if it has one, else a visually hidden one made beside the button. */
+  const say = (b, text) => {
+    let r = (b.form || b.parentElement).querySelector('[role="status"]');
+    if (!r) { r = document.createElement('span'); r.setAttribute('role', 'status'); r.className = 'btn-sr'; b.after(r); }
+    r.textContent = text;
+  };
+  window.btnBusy = (b, text = 'Sending\u2026') => {
+    b._orig = b._orig || { html: b.innerHTML, w: b.style.minWidth };
+    b.style.minWidth = b.getBoundingClientRect().width + 'px';
+    b.setAttribute('aria-busy', 'true'); b.classList.remove('is-sent');
+    b.innerHTML = `<span class="lbl">${text}</span>${SPIN}`; say(b, text);
+  };
+  window.btnSent = (b, text = 'Sent') => { b.removeAttribute('aria-busy'); b.classList.add('is-sent'); b.innerHTML = `<span class="lbl">${text}</span>${CHECK}`; say(b, text); };
+  window.btnReset = b => { if (!b._orig) return; b.innerHTML = b._orig.html; b.style.minWidth = b._orig.w; b.removeAttribute('aria-busy'); b.classList.remove('is-sent'); b._orig = null; };
+  document.addEventListener('submit', e => {
+    const b = e.submitter && e.submitter.matches('[data-btn-send]') ? e.submitter : e.target.querySelector('[data-btn-send]');
+    if (!b) return;
+    if (blocked(b)) { e.preventDefault(); return; }
+    window.btnBusy(b);
+  }, true);
 })();

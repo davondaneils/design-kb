@@ -10,10 +10,24 @@
    Load after tokens/base.css and a theme. Pair with buttons.js (hover light and press feel). */
 
 :root { --btn-radius: var(--radius-full); --btn-drop: 1px; --slow: 1; --btn-light-k: 1; } /* set --btn-light-k to about .35 when the main colour is dark, so the light never washes out the label */
+/* Hover fills as role tokens. A theme may set --color-primary-hover itself; otherwise it is mixed. */
+:root {
+  /* FOUNDATIONS state layers (8% hover, 10% pressed, in oklch); kept if the page already defines them. */
+  --btn-state-hover: var(--state-hover, color-mix(in oklch, currentColor 8%, transparent));
+  --btn-state-pressed: var(--state-pressed, color-mix(in oklch, currentColor 10%, transparent));
+  --btn-tint: color-mix(in oklch, currentColor 9%, transparent);
+  /* Filled controls use --color-primary-hover and --color-primary-active (FOUNDATIONS). A dark main colour
+     should set them lighter in its theme; the fallback darkens toward the ink. */
+  --btn-lit-lift: 16%;
+}
+.btn {
+  --btn-hover-bg: var(--color-primary-hover, color-mix(in oklch, var(--color-primary), var(--color-ink) 8%));
+  --btn-active-bg: var(--color-primary-active, color-mix(in oklch, var(--color-primary), var(--color-ink) 14%));
+}
 /* Shadow recipes are declared on the button itself, so they pick up the surface it sits on. */
 .btn, .btn2 {
-  --btn-edge: color-mix(in srgb, var(--color-primary), #000 45%);            /* dark edge of the main colour */
-  --btn-glint: color-mix(in srgb, var(--color-primary), #fff 80%);           /* light band and finger light */
+  --btn-edge: color-mix(in srgb, var(--color-primary), var(--color-ink) 45%);            /* dark edge of the main colour */
+  --btn-glint: color-mix(in srgb, var(--color-primary), var(--color-white) 80%);           /* light band and finger light */
   --btn-rest-lit: inset 0 1px 0 rgb(255 255 255 / .45), inset 0 -1px 0 color-mix(in srgb, var(--btn-edge) 22%, transparent),
     0 0 0 1px color-mix(in srgb, var(--btn-edge) 26%, transparent), 0 1px 1.5px var(--shadow-button-contact), 0 9.5px 22.5px var(--shadow-button-far);
   --btn-sunk-lit: inset 0 1px 2px color-mix(in srgb, var(--btn-edge) 30%, transparent), 0 0 0 1px color-mix(in srgb, var(--btn-edge) 30%, transparent), 0 1px 2px var(--shadow-button-contact);
@@ -24,8 +38,8 @@
   --btn-rest: var(--btn-rest-lit);
   --btn-sunk: var(--btn-sunk-lit);
 }
-[data-btn-shape="rounded"] { --btn-radius: var(--radius-md); }
-[data-btn-shape="square"]  { --btn-radius: 6px; }
+[data-btn-shape="rounded"] { --btn-radius: 12px; }  /* FOUNDATIONS radius-lg */
+[data-btn-shape="square"]  { --btn-radius: 4px; }   /* FOUNDATIONS radius-sm */
 [data-btn-finish="flat"] .btn   { --btn-rest: var(--btn-rest-flat);   --btn-sunk: var(--btn-sunk-flat); }
 [data-btn-finish="raised"] .btn { --btn-rest: var(--btn-rest-raised); --btn-sunk: var(--btn-sunk-raised); --btn-drop: 3px; }
 /* On dark surfaces a tinted shadow vanishes: go black and deeper, with a faint glow in the main colour (a lit object on a dark wall). */
@@ -39,9 +53,9 @@
 /* ---------- Shared frame ---------- */
 .btn, .btn2 {
   position: relative; isolation: isolate; overflow: hidden;
-  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
-  min-height: var(--size-control-lg); padding: 0 24px; margin: 0; border: 0; border-radius: var(--btn-radius);
-  font: 600 16px/1 var(--font-sans); text-decoration: none; white-space: nowrap; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-4);
+  min-height: var(--size-control-lg); padding: 0 var(--space-6); margin: 0; border: 0; border-radius: var(--btn-radius);
+  font: 600 var(--text-base)/1 var(--font-sans); text-decoration: none; white-space: nowrap; cursor: pointer;
   touch-action: manipulation; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none;
   --t-in: calc(var(--slow) * 100ms); --t-out: calc(var(--slow) * 100ms);
   transition: transform var(--t-out) var(--ease-standard), box-shadow var(--t-out) var(--ease-standard),
@@ -51,42 +65,44 @@
 .btn svg, .btn2 svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75px; stroke-linecap: round; stroke-linejoin: round;
   transition: transform var(--duration-base) var(--ease-reveal); }
 .btn svg path, .btn2 svg path { vector-effect: non-scaling-stroke; }
-.btn.sm, .btn2.sm { min-height: var(--size-control); padding: 0 16px; gap: 8px; font-size: 15px; }
+.btn.sm, .btn2.sm { min-height: var(--size-control); padding: 0 var(--space-5); gap: var(--space-3); }
 .btn.sm svg, .btn2.sm svg { width: 16px; height: 16px; }
 .btn:focus-visible, .btn2:focus-visible { outline: 2px solid var(--color-focus-ring); outline-offset: 2px; }
 
 /* ---------- Main button finishes ---------- */
-.btn { color: var(--color-on-primary); background: var(--color-primary); box-shadow: var(--btn-rest); }
+/* The colour sits in background-color; Lit adds a see-through white wash on top, so hover and press colours
+   still show through it and change smoothly. */
+.btn { color: var(--color-on-primary); background-color: var(--color-primary); background-image: none; box-shadow: var(--btn-rest); }
 [data-btn-finish="lit"] .btn, .btn[data-finish="lit"] {
-  background: linear-gradient(180deg, color-mix(in srgb, var(--color-primary), #fff 16%), var(--color-primary)); }
-.btn[disabled], .btn[aria-disabled="true"] { background: var(--color-surface-sunken); color: var(--color-ink-muted); box-shadow: none; cursor: not-allowed; }
+  background-image: linear-gradient(180deg, color-mix(in oklch, var(--color-white) var(--btn-lit-lift), transparent), transparent); }
+.btn.down { background-color: var(--btn-active-bg); }
+.btn2.down { background-image: linear-gradient(var(--btn-state-pressed), var(--btn-state-pressed)); }
 
 /* ---------- Secondary styles ---------- */
 .btn2 { color: var(--color-text); background: transparent; }
 .btn2::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; box-shadow: inset 0 0 0 1.5px currentColor; pointer-events: none; }
-[data-btn-second="tint"] .btn2 { background: color-mix(in srgb, currentColor 9%, transparent); }
+[data-btn-second="tint"] .btn2 { background-color: var(--btn-tint); }
 [data-btn-second="tint"] .btn2::after { box-shadow: none; }
-[data-btn-second="link"] .btn2 { min-height: 44px; padding: 0 4px; gap: 8px; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+[data-btn-second="link"] .btn2 { min-height: var(--size-control); padding: 0 var(--space-2); gap: var(--space-3); text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
 [data-btn-second="link"] .btn2::after { box-shadow: none; }
 [data-btn-second="link"] .btn2 svg { width: 16px; height: 16px; }
 
 /* ---------- Hover ---------- */
 /* light: a soft band of light crosses once and always finishes (build 1, locked). Played by buttons.js adding .play. */
 .btn::before, .btn2::before {
-  content: ""; position: absolute; z-index: -1; pointer-events: none; top: -30%; bottom: -30%; left: -82%; width: 70%; opacity: 0;
+  content: ""; position: absolute; z-index: -1; pointer-events: none; top: -30%; bottom: -30%; inset-inline-start: -82%; width: 70%; opacity: 0;
   transform: skewX(-24deg); filter: blur(3px); mix-blend-mode: screen;
   background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--btn-glint) calc(44% * var(--btn-light-k, 1)), transparent) 16%,
-    color-mix(in srgb, #fff calc(55% * var(--btn-light-k, 1)), transparent) 34%, color-mix(in srgb, #fff calc(55% * var(--btn-light-k, 1)), transparent) 66%, color-mix(in srgb, var(--btn-glint) calc(44% * var(--btn-light-k, 1)), transparent) 84%, transparent); }
+    color-mix(in srgb, var(--color-white) calc(55% * var(--btn-light-k, 1)), transparent) 34%, color-mix(in srgb, var(--color-white) calc(55% * var(--btn-light-k, 1)), transparent) 66%, color-mix(in srgb, var(--btn-glint) calc(44% * var(--btn-light-k, 1)), transparent) 84%, transparent); }
 .btn2::before { mix-blend-mode: normal;
   background: linear-gradient(90deg, transparent, color-mix(in srgb, currentColor 14%, transparent) 30%, color-mix(in srgb, currentColor 14%, transparent) 70%, transparent); }
 [data-btn-hover="light"] .btn.play::before, [data-btn-hover="light"] .btn2.play::before { animation: lib-wall-light calc(var(--slow) * var(--duration-light)) var(--ease-light) both; }
 @keyframes lib-wall-light { 0% { opacity: 0; transform: skewX(-24deg) translateX(0); } 20% { opacity: 1; } 100% { opacity: 1; transform: skewX(-24deg) translateX(262%); } }
 @media (hover: hover) and (pointer: fine) {
-  [data-btn-hover="light"] :is(.btn, .btn2):hover svg, [data-btn-hover="nudge"] :is(.btn, .btn2):hover svg, [data-btn-hover="shift"] :is(.btn, .btn2):hover svg { transform: translateX(3px); }
-  [data-btn-hover="nudge"] .btn:hover { transform: translateY(-1px); box-shadow: var(--btn-rest), 0 6px 14px var(--shadow-button-far); }
-  [data-btn-hover="shift"] .btn:hover { background: color-mix(in srgb, var(--color-primary), #000 8%); }
-  [data-btn-hover="shift"] .btn2:hover { background: color-mix(in srgb, currentColor 9%, transparent); }
-  [data-btn-hover="shift"][data-btn-second="tint"] .btn2:hover, [data-btn-second="tint"] [data-btn-hover="shift"] .btn2:hover { background: color-mix(in srgb, currentColor 16%, transparent); }
+  [data-btn-hover="light"] :is(.btn, .btn2):not([aria-disabled="true"], :disabled, [aria-busy="true"], .is-sent):hover svg, [data-btn-hover="nudge"] :is(.btn, .btn2):not([aria-disabled="true"], :disabled, [aria-busy="true"], .is-sent):hover svg, [data-btn-hover="shift"] :is(.btn, .btn2):not([aria-disabled="true"], :disabled, [aria-busy="true"], .is-sent):hover svg { transform: translateX(3px); }
+  [data-btn-hover="nudge"] .btn:not([aria-disabled="true"], :disabled, [aria-busy="true"], .is-sent):hover { transform: translateY(-1px); box-shadow: var(--btn-rest), 0 6px 14px var(--shadow-button-far); }
+  [data-btn-hover="shift"] .btn:not([aria-disabled="true"], :disabled, [aria-busy="true"], .is-sent):not(.down):hover { background-color: var(--btn-hover-bg); }
+  [data-btn-hover="shift"] .btn2:not([aria-disabled="true"], :disabled, [aria-busy="true"], .is-sent):not(.down):hover { background-image: linear-gradient(var(--btn-state-hover), var(--btn-state-hover)); }
 }
 
 /* ---------- Press ---------- */
@@ -110,11 +126,11 @@
 [data-btn-press="arrow"] :is(.btn, .btn2).down svg { transform: translateX(-2px); transition: transform calc(var(--slow) * 100ms) var(--ease-standard); }
 /* Light pieces made by buttons.js */
 .btn .ripple, .btn2 .ripple { position: absolute; z-index: -1; pointer-events: none; border-radius: 50%; transform: translate(-50%,-50%) scale(0); filter: blur(6px); mix-blend-mode: screen;
-  background: radial-gradient(circle closest-side, color-mix(in srgb, #fff calc(90% * var(--btn-light-k, 1)), transparent), color-mix(in srgb, var(--btn-glint) calc(72% * var(--btn-light-k, 1)), transparent) 55%, transparent); }
-.btn .light, .btn2 .light { position: absolute; z-index: -1; pointer-events: none; top: -30%; bottom: -30%; left: -52%; width: 40%; opacity: 0;
+  background: radial-gradient(circle closest-side, color-mix(in srgb, var(--color-white) calc(90% * var(--btn-light-k, 1)), transparent), color-mix(in srgb, var(--btn-glint) calc(72% * var(--btn-light-k, 1)), transparent) 55%, transparent); }
+.btn .light, .btn2 .light { position: absolute; z-index: -1; pointer-events: none; top: -30%; bottom: -30%; inset-inline-start: -52%; width: 40%; opacity: 0;
   transform: skewX(-24deg); filter: blur(6px); mix-blend-mode: screen;
-  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--btn-glint) calc(72% * var(--btn-light-k, 1)), transparent) 16%, color-mix(in srgb, #fff calc(90% * var(--btn-light-k, 1)), transparent) 34%,
-    color-mix(in srgb, #fff calc(90% * var(--btn-light-k, 1)), transparent) 66%, color-mix(in srgb, var(--btn-glint) calc(72% * var(--btn-light-k, 1)), transparent) 84%, transparent); }
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--btn-glint) calc(72% * var(--btn-light-k, 1)), transparent) 16%, color-mix(in srgb, var(--color-white) calc(90% * var(--btn-light-k, 1)), transparent) 34%,
+    color-mix(in srgb, var(--color-white) calc(90% * var(--btn-light-k, 1)), transparent) 66%, color-mix(in srgb, var(--btn-glint) calc(72% * var(--btn-light-k, 1)), transparent) 84%, transparent); }
 .btn2 .ripple, .btn2 .light { mix-blend-mode: normal; filter: blur(6px); background: radial-gradient(circle closest-side, color-mix(in srgb, currentColor 16%, transparent), transparent); }
 .btn2 .light { background: linear-gradient(90deg, transparent, color-mix(in srgb, currentColor 14%, transparent) 30%, color-mix(in srgb, currentColor 14%, transparent) 70%, transparent); }
 
@@ -125,3 +141,39 @@
   :root:not([data-btn-demo-motion]) :is(.btn, .btn2).play::before { animation: none; }
   :root:not([data-btn-demo-motion]) :is(.btn, .btn2) svg { transition: none; transform: none !important; }
 }
+
+/* ---------- States: sending, sent, unavailable ---------- */
+/* Busy and sent keep the same colour and width: nothing jumps (build 1 form rule). */
+:is(.btn, .btn2)[aria-busy="true"] { cursor: progress; }
+:is(.btn, .btn2).is-sent { cursor: default; }
+:is(.btn, .btn2) .spin { animation: lib-spin 800ms linear infinite; }
+@keyframes lib-spin { to { transform: rotate(360deg); } }
+/* A spinner is essential motion: with reduce motion it keeps turning, slower, so people know it is working. */
+@media (prefers-reduced-motion: reduce) { :is(.btn, .btn2) .spin { animation-duration: 1600ms; } }
+/* Unavailable: aria-disabled keeps it focusable and announced (USWDS 2023). Prefer leaving it enabled and
+   explaining on press (GOV.UK: "avoid them if possible"). Muted, but the label stays readable. */
+.btn[aria-disabled="true"], .btn:disabled {
+  background-color: var(--color-surface-sunken); background-image: none; color: var(--color-ink-muted); box-shadow: none; filter: none; cursor: not-allowed; }
+.btn2[aria-disabled="true"], .btn2:disabled { color: var(--color-text-muted); background-image: none; cursor: not-allowed; }
+.btn2[aria-disabled="true"]::after, .btn2:disabled::after { box-shadow: inset 0 0 0 1.5px currentColor; opacity: .5; }
+[data-btn-second="link"] .btn2[aria-disabled="true"], [data-btn-second="link"] .btn2:disabled { background: transparent; }
+:is(.btn, .btn2)[aria-disabled="true"]::before, :is(.btn, .btn2):disabled::before { display: none; }
+
+/* iOS: a long press must not open the link menu or select the label (React Aria, Building a Button part 1). */
+.btn, .btn2 { -webkit-touch-callout: none; }
+
+/* Phones: one main action per screen can run full width (NHS service manual). Opt in with .full. */
+@media (max-width: 767px) { :is(.btn, .btn2).full { display: flex; width: 100%; } }
+
+/* ---------- Windows high contrast (forced colours) ---------- */
+/* Shadows and gradients are removed in this mode, so a button drawn only with them loses its edge
+   (Smashing Magazine, Guide to Windows High Contrast Mode, 2022; Firefox HCM checklist). Give every
+   button a real border in system colours, drop the decorative light, keep the outline focus ring. */
+@media (forced-colors: active) {
+  .btn, .btn2 { border: 2px solid ButtonText; background: ButtonFace; color: ButtonText; }
+  .btn2::after, .btn::before, .btn2::before, .btn .light, .btn2 .light, .btn .ripple, .btn2 .ripple { display: none; }
+  [data-btn-second="link"] .btn2 { border-width: 0; }
+  :is(.btn, .btn2):focus-visible { outline: 2px solid Highlight; }
+  :is(.btn, .btn2)[aria-disabled="true"], :is(.btn, .btn2):disabled { border-color: GrayText; color: GrayText; }
+}
+.btn-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

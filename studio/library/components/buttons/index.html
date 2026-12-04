@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Button library</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://claude.ai/artifact/5y6QXnDDWikBkdZLMBgKpY">
+<meta property="og:title" content="Button library">
+<meta property="og:description" content="Pick a shape, finish, secondary style, hover and press for a client's buttons, in their colours and fonts.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://claude.ai/artifact/5y6QXnDDWikBkdZLMBgKpY">
 <meta name="description" content="Pick a shape, finish, secondary style, hover and press for a client's buttons, in their colours and fonts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,27 +29,29 @@ body { margin:0; background:var(--ui-bg); color:var(--ui-ink); font:400 16px/1.5
 @media (min-width:768px) { .wrap { padding-inline:32px; } }
 @media (min-width:1280px) { .wrap { padding-inline:64px; } }
 header.top { padding-block:48px 24px; }
-@media (min-width:768px) { .tools { position:sticky; } }
-.kicker { font:600 13px/1.2 ui-monospace, Menlo, monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--ui-muted); margin:0 0 12px; }
-h1 { font:400 clamp(2.25rem, 6vw, 3.75rem)/1.05 Georgia, serif; letter-spacing:-.02em; margin:0 0 16px; text-wrap:balance; }
-.lede { margin:0; max-width:60ch; color:var(--ui-muted); font-size:18px; text-wrap:pretty; }
-.tools { position:relative; top:0; z-index:10; background:color-mix(in srgb, var(--ui-bg) 92%, transparent); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--ui-rule); }
-.tools .wrap { display:flex; flex-wrap:wrap; gap:8px 24px; align-items:center; padding-block:10px; }
+.kicker { font:600 12px/1.2 ui-monospace, Menlo, monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--ui-muted); margin:0 0 12px; }
+h1 { font:400 clamp(2.4375rem, 6vw, 3.8125rem)/1.05 Georgia, serif; letter-spacing:-.02em; margin:0 0 16px; text-wrap:balance; }
+.lede { margin:0; max-width:56ch; color:var(--ui-muted); font-size:20px; text-wrap:pretty; }
+.tools { position:relative; top:0; }
+@media (min-width:768px) { .tools { position:sticky; } html { scroll-padding-top:200px; } }
+.tools { z-index:10; background:color-mix(in srgb, var(--ui-bg) 92%, transparent); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--ui-rule); }
+.tools .wrap { display:flex; flex-wrap:wrap; gap:8px 24px; align-items:center; padding-block:8px; }
+.tools .wrap + .wrap { padding-block-start:0; }
 .grp { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
 .grp > span { font:500 14px/1 inherit; color:var(--ui-muted); }
-.seg { display:inline-flex; flex-wrap:wrap; gap:2px; padding:3px; border-radius:999px; background:var(--ui-card); box-shadow:inset 0 0 0 1px var(--ui-rule); }
-.seg button, .pick button { font:500 14px/1 ui-sans-serif, system-ui, sans-serif; border:0; background:transparent; color:var(--ui-ink); min-height:36px; padding:0 14px; border-radius:999px; cursor:pointer; }
+.seg { display:inline-flex; flex-wrap:wrap; gap:2px; padding:4px; border-radius:999px; background:var(--ui-card); box-shadow:inset 0 0 0 1px var(--ui-rule); }
+.seg button, .pick button { font:500 14px/1 ui-sans-serif, system-ui, sans-serif; border:0; background:transparent; color:var(--ui-ink); min-height:44px; padding:0 16px; border-radius:999px; cursor:pointer; }
 .seg button[aria-pressed="true"], .pick button[aria-pressed="true"] { background:var(--ui-sel); color:var(--ui-on-sel); }
 .seg button:focus-visible, .pick button:focus-visible, .use:focus-visible, .copy:focus-visible, select:focus-visible, input:focus-visible { outline:2px solid var(--ui-ink); outline-offset:2px; }
 .tools .custom { display:none; gap:12px 24px; flex-wrap:wrap; align-items:center; padding-block:0 12px; }
 .tools .custom.on { display:flex; }
 .custom label { display:inline-flex; align-items:center; gap:8px; font-size:14px; color:var(--ui-muted); min-height:44px; }
-.custom input[type=color] { width:44px; height:36px; padding:0; border:1px solid var(--ui-rule); border-radius:8px; background:none; }
-.custom select { font:inherit; font-size:14px; min-height:36px; border-radius:8px; border:1px solid var(--ui-rule); background:var(--ui-card); color:var(--ui-ink); padding:0 8px; }
-.ratio { font:500 13px/1.3 ui-monospace, Menlo, monospace; color:var(--ui-muted); }
+.custom input[type=color] { width:44px; height:44px; padding:0; border:1px solid var(--ui-rule); border-radius:8px; background:none; }
+.custom select { font:inherit; font-size:14px; min-height:44px; border-radius:8px; border:1px solid var(--ui-rule); background:var(--ui-card); color:var(--ui-ink); padding:0 8px; }
+.ratio { font:500 12px/1.4 ui-monospace, Menlo, monospace; color:var(--ui-muted); }
 .ratio b { color:var(--ui-ink); }
-h2.g { font:600 13px/1.2 ui-monospace, Menlo, monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--ui-muted); margin:56px 0 8px; }
-p.gl { margin:0 0 16px; color:var(--ui-muted); max-width:64ch; }
+h2.g { font:600 12px/1.2 ui-monospace, Menlo, monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--ui-muted); margin:64px 0 8px; }
+p.gl { margin:0 0 16px; color:var(--ui-muted); max-width:56ch; }
 .mine { margin-top:24px; background:var(--ui-card); border-radius:16px; box-shadow:0 0 0 1px var(--ui-rule); overflow:hidden; display:grid; }
 @media (min-width:1024px) { .mine { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); } }
 .mine .stage { min-height:280px; }
@@ -52,32 +60,38 @@ p.gl { margin:0 0 16px; color:var(--ui-muted); max-width:64ch; }
 .row > span { font:600 13px/1.2 inherit; color:var(--ui-muted); }
 .pick { display:flex; flex-wrap:wrap; gap:4px; }
 .pick button { box-shadow:inset 0 0 0 1px var(--ui-rule); }
-pre { margin:0; padding:16px; border-radius:10px; background:var(--ui-tag); font:12.5px/1.6 ui-monospace, Menlo, monospace; white-space:pre-wrap; word-break:break-word; color:var(--ui-ink); }
+pre { margin:0; padding:16px; border-radius:8px; background:var(--ui-tag); font:12px/1.6 ui-monospace, Menlo, monospace; white-space:pre-wrap; word-break:break-word; color:var(--ui-ink); }
 .copy, .use { font:500 14px/1 ui-sans-serif, system-ui, sans-serif; min-height:44px; padding:0 16px; border-radius:999px; border:0; cursor:pointer; background:transparent; color:var(--ui-ink); box-shadow:inset 0 0 0 1px var(--ui-rule); justify-self:start; }
 .use[aria-pressed="true"] { background:var(--ui-sel); color:var(--ui-on-sel); box-shadow:none; }
 .grid { display:grid; grid-template-columns:minmax(0,1fr); gap:16px; }
 @media (min-width:768px) { .grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; } }
-@media (min-width:1280px) { .grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
-.card { background:var(--ui-card); border-radius:14px; box-shadow:0 0 0 1px var(--ui-rule); overflow:hidden; display:flex; flex-direction:column; }
+.card .stage { flex-direction:column; flex-wrap:nowrap; }
+.card { background:var(--ui-card); border-radius:16px; box-shadow:0 0 0 1px var(--ui-rule); overflow:hidden; display:flex; flex-direction:column; }
 .card.chosen { box-shadow:0 0 0 2px var(--ui-sel); }
-.card .hd { padding:20px 20px 16px; display:grid; gap:6px; }
-.card .n { display:flex; gap:8px; align-items:center; font:600 13px/1 ui-monospace, Menlo, monospace; color:var(--ui-muted); }
-.tag { font:500 12px/1 ui-sans-serif, system-ui, sans-serif; padding:5px 8px; border-radius:999px; background:var(--ui-tag); color:var(--ui-muted); }
+.card .hd { padding:24px 24px 16px; display:grid; gap:8px; }
+.card .n { display:flex; gap:8px; align-items:center; font:600 12px/1 ui-monospace, Menlo, monospace; color:var(--ui-muted); }
+.tag { font:500 12px/1 ui-sans-serif, system-ui, sans-serif; padding:4px 8px; border-radius:999px; background:var(--ui-tag); color:var(--ui-muted); }
 .tag.lk { background:var(--ui-sel); color:var(--ui-on-sel); }
 .card h3 { font:600 20px/1.25 ui-sans-serif, system-ui, sans-serif; margin:0; letter-spacing:-.01em; }
-.card p { margin:0; color:var(--ui-muted); font-size:15px; text-wrap:pretty; }
-.card .spec { font:500 13px/1.45 ui-sans-serif, system-ui, sans-serif; color:var(--ui-ink); font-variant-numeric:tabular-nums; }
-.card .ft { padding:12px 20px; border-top:1px solid var(--ui-rule); display:flex; justify-content:space-between; align-items:center; gap:12px; }
-.stage { flex:1; background:var(--color-bg); color:var(--color-text); font-family:var(--font-sans); padding:32px 20px; display:flex; flex-wrap:wrap; gap:16px; align-items:center; align-content:center; justify-content:center; min-height:160px; transition:background-color 200ms var(--ease-standard); }
-.stage .sample { flex-basis:100%; text-align:center; margin:0 0 4px; font:400 clamp(1.5rem,3.4vw,2.25rem)/1.1 var(--font-serif); letter-spacing:-.01em; }
+.card p { margin:0; color:var(--ui-muted); font-size:16px; text-wrap:pretty; }
+.card .spec { font:500 14px/1.45 ui-sans-serif, system-ui, sans-serif; color:var(--ui-ink); font-variant-numeric:tabular-nums; }
+.card .ft { padding:12px 24px; border-top:1px solid var(--ui-rule); display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.stage { flex:1; background:var(--color-bg); color:var(--color-text); font-family:var(--font-sans); padding:32px 24px; display:flex; flex-wrap:wrap; gap:16px; align-items:center; align-content:center; justify-content:center; min-height:160px; transition:background-color 200ms var(--ease-standard); }
+.stage .sample { flex-basis:100%; text-align:center; margin:0 0 4px; font:400 clamp(1.5625rem,3.4vw,2.4375rem)/1.1 var(--font-serif); letter-spacing:-.01em; }
 .stage .sample em { color:var(--color-accent); }
-.notes { padding-block:56px 72px; display:grid; gap:8px; max-width:68ch; }
-.notes h2 { font:600 18px/1.3 inherit; margin:16px 0 0; }
-.notes p, .notes li { margin:0; font-size:15px; color:var(--ui-muted); }
-.notes code { font:13px/1 ui-monospace, Menlo, monospace; }
+.demo-focus { outline:2px solid var(--color-focus-ring); outline-offset:2px; }
+.taps { flex-basis:100%; text-align:center; margin:0; min-height:20px; font-size:14px; color:var(--color-text-muted); }
+.notes { padding-block:64px 96px; display:grid; gap:8px; max-width:56ch; }
+.notes h2 { font:600 20px/1.3 ui-sans-serif, system-ui, sans-serif; margin:16px 0 0; }
+.notes p, .notes li { margin:0; font-size:16px; color:var(--ui-muted); }
+@media (forced-colors: active) { .seg button, .pick button, .use { border:2px solid transparent; } .seg button[aria-pressed="true"], .pick button[aria-pressed="true"], .use[aria-pressed="true"] { border-color:Highlight; } .card.chosen { outline:2px solid Highlight; } }
+.skip { position:absolute; left:16px; top:-64px; z-index:20; padding:12px 16px; border-radius:8px; background:var(--ui-sel); color:var(--ui-on-sel); }
+.skip:focus { top:16px; outline:2px solid var(--ui-ink); outline-offset:2px; }
+.notes code { font:14px/1 ui-monospace, Menlo, monospace; overflow-wrap:anywhere; }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to the buttons</a>
 <header class="top wrap">
   <p class="kicker">Studio library · Components</p>
   <h1>Buttons</h1>
@@ -98,27 +112,42 @@ pre { margin:0; padding:16px; border-radius:10px; background:var(--ui-tag); font
     <label>Text <input type="color" id="c-ink" value="#161513"></label>
     <label>Fonts <select id="c-font"></select></label>
   </div>
-  <div class="wrap" style="padding-block:0 10px"><span class="ratio" id="ratio"></span></div>
+  <div class="wrap" style="padding-block:0 8px"><span class="ratio" id="ratio"></span></div>
 </div>
 
-<main class="wrap">
+<main class="wrap" id="main" tabindex="-1">
   <section class="mine" aria-label="Your pick">
     <div class="stage" id="mine-stage">
       <p class="sample">Your kitchen, <em>done right</em>.</p>
-      <a class="btn" href="#" role="button">Get a quote <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn2" href="#" role="button">See our work <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn sm" href="#" role="button">Call us <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+      <a class="btn" href="#quote">Get a quote <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn2" href="#work">See our work <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn sm" href="tel:+10000000000">Call us <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
     </div>
     <div class="side" id="side"></div>
   </section>
 
   <div id="cats"></div>
 
+  <h2 class="g" id="ax-states">States · every option</h2>
+  <p class="gl">The parts people rarely see until something goes wrong. These follow your picks above. Tab to a button to see the focus ring; press Send to watch it lock, show progress and confirm.</p>
+  <div class="grid states">
+    <article class="card"><div class="hd"><h3>Sending and sent</h3><p>The first press locks the button so a form can never send twice, shows "Sending…" with a spinner, then "Sent" with a tick. Same colour and width throughout.</p><p class="spec">GOV.UK and NHS prevent double clicks · NN/g loading state · each step is announced to screen readers</p></div>
+      <form class="stage" id="send-demo" data-surface="paper" onsubmit="return false"><button type="submit" class="btn" data-btn-send>Send my request <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><p class="taps" role="status" id="send-status"></p></form></article>
+    <article class="card"><div class="hd"><h3>Unavailable</h3><p>Use rarely: research favours leaving it enabled and saying what is missing on press. When needed it stays focusable so a screen reader can find it, and does nothing on press.</p><p class="spec">aria-disabled, not disabled (USWDS 2023, Adrian Roselli 2024)</p></div>
+      <div class="stage" data-surface="paper"><button type="button" class="btn" aria-disabled="true">Get a quote</button><button type="button" class="btn2" aria-disabled="true">See our work</button></div></article>
+    <article class="card"><div class="hd"><h3>Keyboard focus</h3><p>A 2 px ring 2 px outside the button in the focus colour, only for keyboard users (not after a mouse click). In Windows high contrast mode every button gets a real border.</p><p class="spec">WCAG 2.4.7, 1.4.11 and 2.4.13 · forced-colors</p></div>
+      <div class="stage" data-surface="paper"><a class="btn demo-focus" href="#quote">Get a quote</a><a class="btn2 demo-focus" href="#work">See our work</a></div></article>
+  </div>
+
   <section class="notes">
     <h2>How a build uses this</h2>
     <p>Load <code>components/buttons/buttons.css</code> and <code>buttons.js</code> after the tokens and the client theme, then put the five picks on <code>&lt;html&gt;</code> (the box above writes it for you). Every section's buttons follow. One area can differ by putting an attribute on its wrapper.</p>
     <h2>What every option keeps</h2>
-    <p>56 px tall (44 px small), 2 px focus ring 2 px out, text colour picked by contrast against the main colour. Each press shows for at least 90 ms so a quick phone tap still reads, holding keeps it down, sliding off cancels. With reduce motion on, the live site gets a plain press and no light. This page plays everything so you can judge it.</p>
+    <p>56 px tall (44 px small; WCAG asks for 24). Button text picked by contrast against the main colour. A press shows within 100 ms and for at least 90 ms, so a quick phone tap still reads; sliding a finger off lifts it and cancels, sliding back presses again. Space and Enter press a button, Enter a link. Hover only on mouse and trackpad. With reduce motion on, the live site gets a plain press and no light; this page plays everything so you can judge it.</p>
+    <h2>Button or link</h2>
+    <p>Going to another page (Get a quote, See our work) is a link, <code>&lt;a class="btn"&gt;</code>. Doing something here (send a form, open a menu) is a <code>&lt;button&gt;</code>. They look the same; screen readers and keyboards treat them differently. One main button per screen.</p>
+    <h2>Where this comes from</h2>
+    <p>Every rule and number on this page is traced to its source in <code>components/buttons/RESEARCH.md</code>, with the places sources disagree.</p>
   </section>
 </main>
 
@@ -143,8 +172,8 @@ pre { margin:0; padding:16px; border-radius:10px; background:var(--ui-tag); font
   const AXES = [
     { key:'shape', title:'Shape', blurb:'The corner. It sets the tone more than any other single choice, so pick it with the client\'s logo in view.', opts:[
       { id:'pill', name:'Pill', src:'lk', what:'Fully round ends. Friendly and the most clickable-looking.', spec:'Radius 999 px' },
-      { id:'rounded', name:'Rounded', src:'new', what:'Soft corners that sit well beside cards and photos with the same radius.', spec:'Radius 12 px (radius-md)' },
-      { id:'square', name:'Square', src:'new', what:'Nearly square. Reads architectural and premium, works with serif headings.', spec:'Radius 6 px' } ] },
+      { id:'rounded', name:'Rounded', src:'new', what:'Soft corners that sit well beside cards and photos with the same radius.', spec:'Radius 12 px' },
+      { id:'square', name:'Square', src:'new', what:'Nearly square. Reads architectural and premium, works with serif headings.', spec:'Radius 4 px' } ] },
     { key:'finish', title:'Main button', blurb:'The surface of the main call to action. The colour comes from the theme.', opts:[
       { id:'lit', name:'Lit', src:'lk', what:'A slight top-down gradient, a bright top edge and a soft two-layer shadow, so it looks lit from above.', spec:'Gradient +16% white to main · edge ring · two-layer shadow' },
       { id:'flat', name:'Flat', src:'new', what:'Solid colour and a hairline contact shadow. Quiet and modern; lets photos lead.', spec:'Solid main · 1 px contact shadow' },
@@ -155,8 +184,8 @@ pre { margin:0; padding:16px; border-radius:10px; background:var(--ui-tag); font
       { id:'link', name:'Arrow link', src:'lk2', what:'Underlined text and an arrow, 44 px tall to tap. The lightest second choice.', spec:'Underline 5 px offset · 44 px hit area' } ] },
     { key:'hover', title:'Hover', blurb:'Desktop only. Phones never see a hover, so the press below matters more.', opts:[
       { id:'light', name:'Wall light', src:'lk', what:'A soft band of light crosses once and always finishes, like sun across a wall. The arrow nudges 3 px.', spec:'1000 ms · easeOutCirc (0, .55, .45, 1)' },
-      { id:'nudge', name:'Lift', src:'new', what:'Rises 1 px and the shadow grows. The arrow nudges 3 px.', spec:'200 ms standard ease' },
-      { id:'shift', name:'Darken', src:'new', what:'The colour goes 8% darker. The arrow nudges 3 px. The most common hover on the web.', spec:'200 ms · main mixed 8% black' },
+      { id:'nudge', name:'Lift', src:'new', what:'Rises 1 px and the shadow grows. The arrow nudges 3 px.', spec:'100 ms standard ease' },
+      { id:'shift', name:'Darken', src:'new', what:'The colour shifts one step: darker on a light main colour, lighter on a dark one. The arrow nudges 3 px. The most common hover on the web.', spec:'200 ms · the theme\'s main hover colour' },
       { id:'none', name:'None', src:'new', what:'No hover change at all. Only the pointer cursor.', spec:'Nothing moves' } ] },
     { key:'press', title:'Press', blurb:'What happens under the finger or the click. Hold a button to feel the held state; slide off to cancel.', opts:[
       { id:'sink', name:'Sink', src:'lk', what:'Sinks 1 pixel and the shadow presses flat.', spec:'Press 100 ms, release 100 ms' },
@@ -180,16 +209,28 @@ pre { margin:0; padding:16px; border-radius:10px; background:var(--ui-tag); font
   let surface = 'paper', themeKey = 'neutral';
   const applyTheme = t => {
     const s = root.style, ink = t.ink, onP = cr(t.primary, ink) >= cr(t.primary, '#ffffff') ? ink : '#ffffff';
-    s.setProperty('--color-primary', t.primary); s.setProperty('--color-primary-soft', `color-mix(in srgb, ${t.primary}, #fff 16%)`);
-    s.setProperty('--color-on-primary', onP); s.setProperty('--btn-light-k', onP === '#ffffff' ? '.35' : '1');
+    const dark = onP === '#ffffff';
+    /* A dark main colour gets lighter on hover and press; a light one darker (FOUNDATIONS: hover and pressed differ). */
+    const toward = dark ? '#ffffff' : ink;
+    s.setProperty('--color-primary', t.primary);
+    s.setProperty('--color-primary-hover', `color-mix(in oklch, ${t.primary}, ${toward} ${dark ? 12 : 8}%)`);
+    s.setProperty('--color-primary-active', `color-mix(in oklch, ${t.primary}, ${toward} ${dark ? 20 : 14}%)`);
+    s.setProperty('--color-primary-soft', `color-mix(in srgb, ${t.primary}, #fff 16%)`);
+    s.setProperty('--color-on-primary', onP); s.setProperty('--btn-light-k', dark ? '.35' : '1');
+    s.setProperty('--btn-lit-lift', dark ? '6%' : '16%');
     s.setProperty('--color-feature', t.feature); s.setProperty('--color-feature-strong', `color-mix(in srgb, ${t.feature}, #000 30%)`);
     s.setProperty('--color-feature-mid', `color-mix(in srgb, ${t.feature}, #fff 18%)`);
     s.setProperty('--color-highlight-on-feature', `color-mix(in srgb, ${t.primary}, #fff 45%)`);
     s.setProperty('--color-inverse-bg', `color-mix(in srgb, ${ink}, ${t.feature} 18%)`);
     s.setProperty('--color-ink', ink);
     const f = FONTS[t.font]; s.setProperty('--font-sans', f.sans); s.setProperty('--font-serif', f.serif);
-    const r = cr(t.primary, onP), pageR = cr(t.primary, '#f6f5f2');
-    document.getElementById('ratio').innerHTML = `Button text on main colour <b>${r.toFixed(1)}:1</b> ${r >= 4.5 ? '(passes AA)' : '(fails AA: pick a darker or lighter main colour)'} · main colour against the page ${pageR.toFixed(1)}:1${pageR < 3 && pick.finish === 'flat' ? ' (under 3:1: Flat needs the Lit edge or Raised ledge to hold its shape)' : ''}`;
+    /* Text is checked on the lightest part of the button: the top of the Lit wash. */
+    const mixHex = (a, b, k) => '#' + hex(a).map((c, i) => Math.round((c * (1 - k) + hex(b)[i] * k) * 255).toString(16).padStart(2, '0')).join('');
+    const top = pick.finish === 'lit' ? mixHex(t.primary, '#ffffff', dark ? .06 : .16) : t.primary;
+    const r = Math.min(cr(t.primary, onP), cr(top, onP));
+    const bgs = { Page: '#f6f5f2', 'Feature colour': t.feature, Dark: mixHex(ink, t.feature, .18) };
+    const edge = Object.entries(bgs).map(([n, c]) => { const v = cr(t.primary, c); return `${n} ${v.toFixed(1)}:1${v < 1.5 ? ' (button nearly vanishes here: use the secondary style or another main colour on this background)' : ''}`; }).join(' · ');
+    document.getElementById('ratio').innerHTML = `Button text, lightest point <b>${r.toFixed(1)}:1</b> ${r >= 4.5 ? '(passes AA)' : '(fails AA: pick a darker or lighter main colour)'} · main colour against ${edge}`;
   };
   const custom = () => ({ primary:document.getElementById('c-primary').value, feature:document.getElementById('c-feature').value, ink:document.getElementById('c-ink').value, font:document.getElementById('c-font').value });
   const setTheme = k => { themeKey = k; document.getElementById('custom').classList.toggle('on', k === 'custom'); applyTheme(k === 'custom' ? custom() : THEMES[k]); };
@@ -198,7 +239,7 @@ pre { margin:0; padding:16px; border-radius:10px; background:var(--ui-tag); font
   ['c-primary','c-feature','c-ink','c-font'].forEach(id => document.getElementById(id).addEventListener('input', () => setTheme('custom')));
 
   /* ---------- Cards ---------- */
-  const btns = '<a class="btn" href="#" role="button">Get a quote ' + arrow + '</a><a class="btn2" href="#" role="button">See our work ' + arrow + '</a>';
+  const btns = '<a class="btn" href="#quote">Get a quote ' + arrow + '</a><a class="btn2" href="#work">See our work ' + arrow + '</a>';
   document.getElementById('cats').innerHTML = AXES.map(a => `
     <h2 class="g" id="ax-${a.key}">${a.title} · ${a.opts.length}</h2><p class="gl">${a.blurb}</p>
     <div class="grid">${a.opts.map((o,i) => `
@@ -219,7 +260,7 @@ pre { margin:0; padding:16px; border-radius:10px; background:var(--ui-tag); font
       s.setAttribute('data-surface', surface);
     });
     document.querySelectorAll('.pick').forEach(p => p.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(pick[p.dataset.axis] === b.dataset.id))));
-    document.querySelectorAll('.card').forEach(c => { const on = pick[c.dataset.axis] === c.dataset.id; c.classList.toggle('chosen', on); const u = c.querySelector('.use'); u.setAttribute('aria-pressed', String(on)); u.textContent = on ? 'Chosen' : 'Use this'; });
+    document.querySelectorAll('.card[data-axis]').forEach(c => { const on = pick[c.dataset.axis] === c.dataset.id; c.classList.toggle('chosen', on); const u = c.querySelector('.use'); u.setAttribute('aria-pressed', String(on)); u.textContent = on ? 'Chosen' : 'Use this'; });
     document.getElementById('code').textContent = `<html data-btn-shape="${pick.shape}" data-btn-finish="${pick.finish}"\n      data-btn-second="${pick.second}" data-btn-hover="${pick.hover}"\n      data-btn-press="${pick.press}">`;
     try { localStorage.setItem('btnlib-pick', JSON.stringify(pick)); } catch (e) {}
     setTheme(themeKey);
@@ -237,6 +278,12 @@ pre { margin:0; padding:16px; border-radius:10px; background:var(--ui-tag); font
   seg('surf', v => { surface = v; render(); });
   seg('speed', v => root.style.setProperty('--slow', v));
   document.getElementById('copy').addEventListener('click', e => { navigator.clipboard && navigator.clipboard.writeText(document.getElementById('code').textContent).then(() => { e.target.textContent = 'Copied'; setTimeout(() => e.target.textContent = 'Copy', 1500); }, () => {}); });
+  const sf = document.getElementById('send-demo'), st = document.getElementById('send-status');
+  sf.addEventListener('submit', () => {
+    const b = sf.querySelector('.btn'); if (b._demo) return; b._demo = true;
+    setTimeout(() => { btnSent(b); st.textContent = 'Thanks, we have your details.'; }, 1400 * (parseFloat(getComputedStyle(root).getPropertyValue('--slow')) || 1));
+    setTimeout(() => { btnReset(b); st.textContent = ''; b._demo = false; }, 3400 * (parseFloat(getComputedStyle(root).getPropertyValue('--slow')) || 1));
+  });
   render();
 })();
 </script>
