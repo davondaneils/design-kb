@@ -1,0 +1,46 @@
+/* Theme: clay. A second filled-in example, deliberately far from neutral, to prove one library can wear two brands.
+   Cream page, near-black ink, forest feature colour, a clay orange main button. Not a client.
+   skin: shape=square stroke=line depth=hard fill=solid type=caps density=regular motion=crisp focus=thick */
+:root {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --color-white: #ffffff;
+  --color-surface-subtle: #f3eee5;
+  --color-surface-sunken: #e6dfd2;
+  --color-border: #d6cdbd;
+  --color-control-line: #80786d;           /* 3.8:1 on the page, 4.4:1 on white */
+  --color-ink: #1c1917;                    /* 15:1 on the page */
+  --color-ink-muted: #58514a;              /* 6.8:1 on the page, 5.9:1 on sunken */
+  --shadow-rgb: 28 25 23;
+  --color-feature: #2f4a3a;                /* white on it 9.7:1 */
+  --color-feature-strong: #1f3328;
+  --color-feature-mid: #4a6656;
+  --color-feature-soft: #b7cbbd;
+  --color-feature-subtle: #eaf0ec;
+  --color-highlight-on-feature: #f2c46d;   /* 6:1 on the feature colour */
+  --color-primary: #ef6a3a;
+  --color-primary-soft: #f48a62;
+  --color-primary-hover: #e05a2a;
+  --color-on-primary: var(--color-ink);    /* 5.7:1 */
+  --b-hi-k: 18%; --b-lo-k: 12%;
+  --color-selected: var(--color-ink);      /* clay is only 3.1:1 on white: chosen states go ink */
+  --color-on-selected: var(--color-white);
+  --color-inverse-bg: #1c1917;
+  --color-inverse-surface: #2b2724;
+  --color-inverse-muted: #b6ada1;          /* 7.9:1 */
+  --color-inverse-text: var(--color-white);
+  --color-inverse-accent: var(--color-feature-soft);
+  --color-error: #b3261e;
+  --color-error-on-inverse: #ff8a7a;
+  --color-danger: var(--color-error);
+  --color-bg: var(--color-surface-subtle);
+  --color-surface: var(--color-white);
+  --color-text: var(--color-ink);
+  --color-text-muted: var(--color-ink-muted);
+  --color-accent: var(--color-feature-mid);
+  --color-link: var(--color-feature-strong);
+  --color-focus-ring: var(--color-feature-strong);
+  --color-field: var(--color-feature);
+  --color-on-field: var(--color-white);
+  --color-on-field-accent: var(--color-highlight-on-feature);
+}

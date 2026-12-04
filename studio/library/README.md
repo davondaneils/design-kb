@@ -9,16 +9,25 @@ See every section: `python3 tools/demo.py`, then open `preview/index.html`. Each
 | Path | What it is |
 |---|---|
 | `tokens/base.css` | Type, space, radius, sizes, shadows, motion, and how `data-surface="field"` and `"navy"` switch the colour roles. Shared by every theme. |
-| `themes/neutral.css` | The starting theme: system fonts, warm greys, a deep green-grey feature colour, a sand main button. A placeholder that passes contrast, not a design. A client theme is a copy with new values. |
+| `themes/template.css` | The blank theme to copy for a new client: every colour role and font with what it is for and the contrast it must pass, plus the one `skin:` line. Same names as the Figma template's variables. |
+| `themes/neutral.css`, `themes/example-clay.css` | Two filled-in examples, deliberately far apart (round, hairline, soft shadow; square, black line, hard shadow, caps). Placeholders that pass contrast, not designs. |
 | `core.css`, `core.js` | Base styles, the main button and its light, links and focus, the nav, review parts, the current-year script. Every page loads them. |
 | `sections/<name>/` | `section.html`, `section.css`, `section.js` (when it has behaviour), `section.json` (name, group, what it is, id). |
 | `sections.json` | All sections in order, the same fields. |
 | `assets/` | Neutral placeholders: `photo.svg` (any ratio, crops to fill), `portrait.svg` (4:5), `face.svg`, `logo.svg`, `cover.svg`. |
 | `components/<name>/` | Building blocks every section uses, each with several versions to pick from: `<name>.css`, `<name>.js`, and `index.html`, a picker page that shows every version in any theme. First one: `buttons`, nine independent layers (shape, fill, stroke, depth, type, size, icon, hover, press) with presets and a catalogue measured from real sites (`catalogue.js`, `RESEARCH.md`). Then `skin`: the eight layers every part shares (shape, stroke, depth, fill, type, density, motion, focus), set once on a wrapper with `data-skin`; buttons follow it through `skin.js` (`data-role="primary"` or `"secondary"`), and the plain field, select, slider, checkbox, radio, switch, tabs, chips, badge and card read it from `skin.css`. Load order: tokens, theme, `buttons.css`, `skin.css`, `buttons.js`, `skin.js`. Then `fields`: a form field's own eight layers on top of the skin (style, label, required, error, checking, tick, focus, width), set once on the form with `data-f-*`, with real checking and an error summary in `fields.js`, presets and a catalogue of 38 real forms. |
 | `tools/build_component.py` | Builds a component's picker page as one file: `python3 tools/build_component.py buttons` writes `preview/components/buttons.html`. |
-| `tools/demo.py` | Builds `preview/` (not committed). `--theme path/to/theme.css` previews the library in a client's theme. |
+| `components/skin/library.css` | Connects the sections to the skin: inside `data-skin`, `--radius-md`, `--radius-sm`, `--radius-control` and the card, photo and float shadows point at the skin, and tabs, filter pills, form fields and the nav pill take its edges, type and fill. |
+| `tools/demo.py` | Builds `preview/` (not committed). `--theme path/to/theme.css` previews the library in a client's theme; the skin comes from the theme's `skin:` line, `--skin "shape=pill depth=hard"` overrides layers. |
 
-Load order on a page: `tokens/base.css`, the theme, `core.css`, then each section's CSS. Scripts: `core.js`, then each section's JS.
+## A new client in two files
+
+1. Copy `themes/template.css` to the client's folder and fill it: colours, fonts, and the `skin:` line (try layers in `components/skin/index.html`).
+2. Put the skin line on `<body>` as attributes: `<body data-skin data-shape="round" data-stroke="hair" data-depth="soft" data-fill="solid" data-type="semibold" data-density="regular" data-motion="smooth" data-focus="ring">`.
+
+Every section then wears the brand and the feel; nothing in a section changes. Mark buttons with `data-role="primary"` or `"secondary"` and the skin styles them.
+
+Load order on a page: `tokens/base.css`, the theme, `core.css`, `components/skin/skin.css`, `components/buttons/buttons.css`, `components/skin/library.css`, then each section's CSS. Scripts: `core.js`, `components/buttons/buttons.js`, `components/skin/skin.js`, then each section's JS.
 
 ## The sections
 

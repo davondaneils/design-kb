@@ -52,6 +52,7 @@
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-full: 999px;
+  --radius-control: var(--radius-full);   /* tabs, filter pills, nav pills; a skin sets it */
   --size-control: 44px;
   --size-control-lg: 56px;
   --size-content-max: 1312px;

@@ -1,19 +1,5 @@
-/* Library core: current year, button light, nav. */
+/* Library core: current year, nav. */
 document.querySelectorAll('[data-year]').forEach(e => { e.textContent = new Date().getFullYear(); });
-(() => {
-  const play = b => { if (!b.classList.contains('play')) b.classList.add('play'); };
-  document.addEventListener('pointerover', e => {
-    const b = e.target.closest && e.target.closest('.btn:not(.line):not(.ghost), [data-wall-light]');
-    if (b && e.pointerType !== 'touch' && !b.contains(e.relatedTarget)) play(b);
-  });
-  document.addEventListener('focusin', e => {
-    const b = e.target.closest && e.target.closest('.btn:not(.line):not(.ghost), [data-wall-light]');
-    if (b && b.matches(':focus-visible')) play(b);
-  });
-  document.addEventListener('animationend', e => {
-    if (e.animationName === 'lib-wall-light') e.target.classList.remove('play');
-  });
-})();
 (() => {
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;

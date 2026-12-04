@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the library's preview pages.
 
-  python3 studio/library/tools/demo.py [--theme PATH_TO_THEME.css] [--out DIR]
+  python3 studio/library/tools/demo.py [--theme PATH_TO_THEME.css] [--skin "shape=pill depth=hard ..."] [--out DIR]
 
 Writes, under DIR (default studio/library/preview/):
   sections/<name>.html  one real page per section: nav, the section, footer, with the theme, core and that section's CSS and JS
@@ -9,6 +9,8 @@ Writes, under DIR (default studio/library/preview/):
   index.html            every section in order, each in a frame that sizes itself to its page.
 Images point at ../assets/ (the library's placeholders), so keep preview/ beside assets/.
 --theme swaps the neutral theme for a client's theme file, to see the library in that brand.
+The skin comes from the theme's "skin:" line (see themes/template.css) and goes on <body> as attributes;
+--skin overrides any of its layers.
 """
 import json, re, sys, pathlib, shutil
 
@@ -24,12 +26,19 @@ by = {s['name']: s for s in index}
 order = [s for s in index if s['name'] not in ('nav', 'footer')]
 
 theme_css = read(theme)
+SKIN = dict(shape='round', stroke='hair', depth='soft', fill='solid', type='semibold', density='regular', motion='smooth', focus='ring')
+m = re.search(r'skin:\s*([^\n*]+)', theme_css)
+for src in ([m.group(1)] if m else []) + ([args[args.index('--skin') + 1]] if '--skin' in args else []):
+    SKIN.update(kv.split('=', 1) for kv in src.split() if '=' in kv)
+skin_attrs = 'data-skin ' + ' '.join(f'data-{k}="{v}"' for k, v in SKIN.items())
 imports = ''.join(re.findall(r'@import url\("[^"]*"\);\n?', theme_css))
 theme_css = re.sub(r'@import url\("[^"]*"\);\n?', '', theme_css)
-shared = [read(LIB / 'tokens/base.css'), theme_css, read(LIB / 'core.css'), read(LIB / 'sections/footer/section.css')]
+C = LIB / 'components'
+shared = [read(LIB / 'tokens/base.css'), theme_css, read(LIB / 'core.css'), read(C / 'skin/skin.css'), read(C / 'buttons/buttons.css'),
+          read(C / 'skin/library.css'), read(LIB / 'sections/footer/section.css')]
 nav = read(LIB / 'sections/nav/section.html').replace('src="assets/', 'src="../../assets/')
 footer = read(LIB / 'sections/footer/section.html').replace('src="assets/', 'src="../../assets/')
-core_js = read(LIB / 'core.js')
+core_js = read(LIB / 'core.js') + '\n' + read(C / 'buttons/buttons.js') + '\n' + read(C / 'skin/skin.js')
 
 # Each frame reports its height to the index page, so the index shows every section at full height.
 REPORT = '''(function(){if(parent===window)return;function send(){parent.postMessage({lib:location.pathname.split('/').pop(),h:document.documentElement.scrollHeight},'*')}
@@ -53,7 +62,7 @@ def page(s, framed):
 {imports}{chr(10).join(css)}
 </style>
 </head>
-<body>
+<body {skin_attrs}>
 {n}
 <main id="main">
 {html}
@@ -114,7 +123,7 @@ body{{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 ui-sans-s
 <body>
 <div class="top">
 <h1>Section library</h1>
-<p>{len(order)} sections, each on a real page with the nav and footer, in the neutral theme. Copy and photos are placeholders that say what goes there. Open any section on its own page to see its motion and scroll behaviour.</p>
+<p>{len(order)} sections, each on a real page with the nav and footer, in the {theme.stem} theme (skin: {' '.join(f"{k}={v}" for k, v in SKIN.items())}). Copy and photos are placeholders that say what goes there. Open any section on its own page to see its motion and scroll behaviour.</p>
 <ul class="toc">{toc}</ul>
 </div>
 {chr(10).join(rows)}

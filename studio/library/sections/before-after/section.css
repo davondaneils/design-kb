@@ -4,7 +4,7 @@
 .ba, .ba *, .ba *::before, .ba *::after { box-sizing: border-box; }
 .ba .wrap { max-width: calc(var(--size-content-max) + 2 * var(--space-gutter)); margin-inline: auto; padding-inline: var(--space-gutter); }
 .ba :where(h2, p) { margin: 0; }
-.ba :where(button) { margin: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.ba :where(button:not(.btn)) { margin: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .ba-head { display: grid; gap: var(--space-stack-heading); margin-bottom: var(--space-block); }
 .ba-head h2 { font: var(--weight-regular) var(--text-section)/var(--leading-section) var(--font-serif); letter-spacing: var(--tracking-heading); text-wrap: balance; }
 .ba-head h2 em { font-style: italic; color: var(--color-accent); }
