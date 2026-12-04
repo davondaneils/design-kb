@@ -11,7 +11,7 @@ document.querySelectorAll('[data-year]').forEach(e => { e.textContent = new Date
     if (b && b.matches(':focus-visible')) play(b);
   });
   document.addEventListener('animationend', e => {
-    if (e.animationName === 'the client-wall-light') e.target.classList.remove('play');
+    if (e.animationName === 'lib-wall-light') e.target.classList.remove('play');
   });
 })();
 (() => {

@@ -14,6 +14,8 @@ See every section: `python3 tools/demo.py`, then open `preview/index.html`. Each
 | `sections/<name>/` | `section.html`, `section.css`, `section.js` (when it has behaviour), `section.json` (name, group, what it is, id). |
 | `sections.json` | All sections in order, the same fields. |
 | `assets/` | Neutral placeholders: `photo.svg` (any ratio, crops to fill), `portrait.svg` (4:5), `face.svg`, `logo.svg`, `cover.svg`. |
+| `components/<name>/` | Building blocks every section uses, each with several versions to pick from: `<name>.css`, `<name>.js`, and `index.html`, a picker page that shows every version in any theme. First one: `buttons` (shape, main finish, secondary style, hover, press). |
+| `tools/build_component.py` | Builds a component's picker page as one file: `python3 tools/build_component.py buttons` writes `preview/components/buttons.html`. |
 | `tools/demo.py` | Builds `preview/` (not committed). `--theme path/to/theme.css` previews the library in a client's theme. |
 
 Load order on a page: `tokens/base.css`, the theme, `core.css`, then each section's CSS. Scripts: `core.js`, then each section's JS.

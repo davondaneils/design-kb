@@ -30,8 +30,8 @@
   transform:skewX(-24deg); filter:blur(3px); mix-blend-mode:screen;
   background:linear-gradient(90deg, transparent, rgb(255 232 178 / .44) 16%, rgb(255 246 222 / .55) 34%, rgb(255 246 222 / .55) 66%, rgb(255 232 178 / .44) 84%, transparent);
 }
-.btn.play::before { animation:the client-wall-light var(--duration-light) var(--ease-light) both; }
-@keyframes the client-wall-light {
+.btn.play::before { animation:lib-wall-light var(--duration-light) var(--ease-light) both; }
+@keyframes lib-wall-light {
   0% { opacity:0; transform:skewX(-24deg) translateX(0); }
   20% { opacity:1; }
   100% { opacity:1; transform:skewX(-24deg) translateX(262%); }
@@ -110,7 +110,7 @@ a:not(.btn):not(.link):focus-visible { outline:2px solid var(--color-focus-ring)
   mix-blend-mode: screen;
   background: linear-gradient(90deg, transparent, rgb(255 232 178 / .30) 16%, rgb(255 246 222 / .40) 34%, rgb(255 246 222 / .40) 66%, rgb(255 232 178 / .30) 84%, transparent);
 }
-.vnav-login.play::before { animation: the client-wall-light var(--duration-light) var(--ease-light) both; }
+.vnav-login.play::before { animation: lib-wall-light var(--duration-light) var(--ease-light) both; }
 .vnav-login:active { transform: translateY(1px); }
 @media (prefers-reduced-motion: reduce) { .vnav-login.play::before { animation: none; } .vnav-login:active { transform: none; } }
 .vnav-right { display: flex; align-items: center; justify-content: flex-end; gap: var(--space-4); }
