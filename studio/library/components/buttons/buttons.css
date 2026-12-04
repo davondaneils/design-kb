@@ -39,10 +39,10 @@
   min-height: var(--b-h); min-width: var(--b-h); padding: 0 var(--b-px);
   border: var(--b-bw, 0px) var(--b-bs, solid) var(--b-bc, transparent); border-radius: var(--b-r);
   background-color: var(--b-bg);
-  background-image: linear-gradient(var(--b-state), var(--b-state)), linear-gradient(var(--b-wipe), var(--b-wipe)), var(--b-fill);
-  background-size: 100% 100%, 100% var(--b-wipe-h), var(--b-fill-size);
+  background-image: var(--b-tex, linear-gradient(var(--b-state), var(--b-state))), linear-gradient(var(--b-wipe), var(--b-wipe)), var(--b-fill);
+  background-size: var(--b-tex-size, 100% 100%), 100% var(--b-wipe-h), var(--b-fill-size);
   background-position: 0 0, 0 100%, 0 0;
-  background-repeat: no-repeat, no-repeat, repeat;
+  background-repeat: repeat, no-repeat, repeat;
   box-shadow: var(--b-stroke-in), var(--b-stroke-out), var(--b-depth), var(--b-extra);
   color: var(--b-ink);
   font-family: var(--b-font, inherit); font-size: var(--b-fs); font-weight: var(--b-weight, 600); line-height: 1.2;
@@ -50,7 +50,7 @@
   text-decoration: none; white-space: nowrap; cursor: pointer;
   transform: translateY(calc(var(--b-hy) + var(--b-py))) scale(var(--b-ps));
   transition: background-color 150ms ease-out, background-size 280ms var(--b-ease), box-shadow 150ms ease-out,
-    color 150ms ease-out, transform 160ms var(--b-ease);
+    color 150ms ease-out, transform 160ms var(--b-ease), translate 160ms var(--b-ease);
   user-select: none; -webkit-user-select: none;
   -webkit-touch-callout: none;               /* no iOS link menu on a long press (React Aria, Building a Button part 1) */
   -webkit-tap-highlight-color: transparent;
@@ -136,6 +136,8 @@
 .btn[data-depth="lifted"]  { --b-depth: 0 2px 4px rgb(var(--sh) / .10), 0 12px 24px -6px rgb(var(--sh) / .34); }
 .btn[data-depth="hard"]    { --b-depth: 4px 4px 0 var(--color-ink); }
 .btn[data-depth="ledge"]   { --b-depth: 0 4px 0 var(--b-lo); }
+/* a soft grey block offset behind, no blur (DesignJoy sample work: Rodeo, beehiiv) */
+.btn[data-depth="block"]   { --b-depth: 6px 6px 0 color-mix(in oklch, var(--color-ink) 16%, transparent); }
 .btn[data-depth="glow"]    { --b-depth: 0 8px 24px -6px color-mix(in oklch, var(--b-bg) 80%, transparent), 0 2px 6px -2px color-mix(in oklch, var(--b-bg) 60%, transparent); }
 .btn[data-depth="hard"]:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]) { --b-depth: 4px 4px 0 currentColor; }
 .btn[data-depth="glow"]:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]) { --b-depth: 0 0 20px -4px color-mix(in oklch, currentColor 35%, transparent); }
@@ -145,6 +147,7 @@
 .btn[data-type="semibold"] { --b-weight: 600; }
 .btn[data-type="bold"]     { --b-weight: 700; }
 .btn[data-type="caps"]     { --b-weight: 600; --b-fs: .75rem; --b-tt: uppercase; --b-ls: .08em; }
+.btn[data-type="monocaps"] { --b-weight: 500; --b-fs: .75rem; --b-font: ui-monospace, "SF Mono", Menlo, Consolas, monospace; --b-tt: uppercase; --b-ls: .08em; }
 .btn[data-type="mono"]     { --b-weight: 500; --b-fs: .875rem; --b-font: ui-monospace, "SF Mono", Menlo, Consolas, monospace; --b-ls: -.01em; }
 .btn[data-type="serif"]    { --b-weight: 400; --b-fs: 1.25rem; --b-font: var(--font-serif); --b-style: italic; }
 
@@ -190,12 +193,23 @@
   .btn[data-hover="wipe"]:hover .btn-chip { background: var(--b-bg); color: var(--b-ink); }
   .btn[data-hover="roll"]:not([aria-disabled="true"]):hover .btn-lbl > span:first-child { transform: translateY(-110%); }
   .btn[data-hover="roll"]:not([aria-disabled="true"]):hover .btn-lbl > span + span { transform: translateY(0); }
+  /* stack: grows 2% and two offset layers in neighbouring hues appear behind (beehiiv, a DesignJoy client) */
+  .btn[data-hover="stack"]:not(.down, :active, [aria-disabled="true"], [aria-busy="true"], .is-sent):hover { --b-ps: 1.02; translate: -2px -2px;
+    --b-extra: 4px 4px 0 oklch(from var(--b-bg) max(l, .72) c calc(h + 40)), 8px 8px 0 oklch(from var(--b-bg) max(l, .6) c calc(h + 80)); }
+  .btn[data-hover="stack"]:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]):hover { --b-extra: 4px 4px 0 color-mix(in oklch, currentColor 30%, transparent), 8px 8px 0 color-mix(in oklch, currentColor 15%, transparent); }
+  /* pop: steps up and left off a hard shadow left where it was (Baseten, a basement.studio client) */
+  .btn[data-hover="pop"]:not(.down, :active, [aria-disabled="true"], [aria-busy="true"], .is-sent):hover { translate: -3px -3px; --b-extra: 3px 3px 0 var(--b-pop, var(--color-ink)); }
+  .btn[data-hover="pop"][data-fill="ink"]:hover { --b-pop: color-mix(in oklch, var(--color-ink) 35%, transparent); }
+  .btn[data-hover="pop"]:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]):hover { --b-pop: currentColor; }
+  /* dither: a fine dot texture appears over the fill; nothing moves (E2B, a basement.studio client) */
+  .btn[data-hover="dither"]:not([aria-disabled="true"], [aria-busy="true"], .is-sent):hover { --b-tex: radial-gradient(color-mix(in oklch, var(--b-ink) 24%, transparent) .8px, transparent 1.2px); --b-tex-size: 4px 4px; }
 }
 
 /* ---------- 9. Press: what answers the finger (shows within 100 ms, held at least 90 ms by buttons.js) ---------- */
 .btn:is(.down, :active):not([aria-disabled="true"], :disabled, [aria-busy="true"], .is-sent) {
   --b-state: color-mix(in oklch, var(--b-ink) 15%, transparent); --b-hy: 0px; --b-extra: 0 0 #0000; transition-duration: 70ms; }
 .btn.off { --b-state: transparent; }
+.btn:is(.down, :active) { translate: 0 0; }
 .btn[data-press="scale"]:is(.down, :active)  { --b-ps: .97; }
 .btn[data-press="sink"]:is(.down, :active)   { --b-py: 1px; --b-depth: 0 0 #0000; }
 .btn[data-press="ledge"]:is(.down, :active)  { --b-py: 4px; --b-depth: 0 0 0 var(--b-lo); }

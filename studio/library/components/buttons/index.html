@@ -237,9 +237,9 @@ pre { margin:0; padding:16px; border-radius:8px; background:var(--ui-tag); font:
       ['double','Double','ring with a gap'], ['offset','Offset','second outline 5 px out'], ['dashed','Dashed','1.5 px dashes'] ] },
     { key:'depth', title:'Depth', why:'A shadow says it sits above the page and can be pushed: 3-D is one of the strongest press cues (NN/g).', opts:[
       ['flat','Flat','none'], ['soft','Soft','contact shadow'], ['layered','Layered','five stacked layers'], ['lifted','Lifted','long, low shadow'],
-      ['glow','Glow','shadow in the button colour'], ['ledge','Ledge','4 px solid base'], ['hard','Hard','4 px offset, no blur'] ] },
+      ['glow','Glow','shadow in the button colour'], ['ledge','Ledge','4 px solid base'], ['hard','Hard','4 px offset, no blur'], ['block','Grey block','6 px soft grey offset'] ] },
     { key:'type', title:'Type', why:'The label is the promise. Weight and case set the voice before anyone reads the words.', opts:[
-      ['medium','Medium','500'], ['semibold','Semibold','600'], ['bold','Bold','700'], ['caps','Caps','600, 13 px, +8% tracking'], ['mono','Mono','system mono 500'], ['serif','Serif italic','theme serif'] ] },
+      ['medium','Medium','500'], ['semibold','Semibold','600'], ['bold','Bold','700'], ['caps','Caps','600, 12 px, +8% tracking'], ['mono','Mono','system mono 500'], ['monocaps','Mono caps','system mono, caps, +8%'], ['serif','Serif italic','theme serif'] ] },
     { key:'size', title:'Size', why:'Height sets importance and how easy it is to hit; side room follows the height.', opts:[
       ['compact','Compact','40 px (44 on touch)'], ['regular','Regular','48 px'], ['large','Large','56 px'], ['wide','Wide','56 px, extra side room'] ] },
     { key:'icon', title:'Icon', why:'An arrow says “this goes somewhere”; a leading icon says what kind of action. The icon side gets less padding so it looks even.', opts:[
@@ -247,7 +247,7 @@ pre { margin:0; padding:16px; border-radius:8px; background:var(--ui-tag); font:
       ['chip','Chip','arrow in its own shape'], ['split','Split','arrow in its own segment'] ] },
     { key:'hover', title:'Hover', why:'Mouse only. It confirms the pointer is on target before the click. Every hover except "none" also lays a 9% state layer.', opts:[
       ['state','State layer','9% of the label colour'], ['lift','Lift','up 2 px, shadow grows'], ['glow','Glow','soft ring in its colour'], ['nudge','Nudge','icon moves 3 px'],
-      ['edge','Edge','a line appears'], ['wipe','Wipe','label colour fills up'], ['roll','Roll','label rolls up'], ['none','None','cursor only'] ] },
+      ['edge','Edge','a line appears'], ['wipe','Wipe','label colour fills up'], ['roll','Roll','label rolls up'], ['stack','Stack','layers slide out behind'], ['pop','Pop','steps off a hard shadow'], ['dither','Dither','dot texture appears'], ['none','None','cursor only'] ] },
     { key:'press', title:'Press', why:'It confirms the press landed, within 100 ms. Every press also lays a 15% state layer.', opts:[
       ['state','State layer','20%'], ['scale','Scale','to 97%'], ['sink','Sink','down 1 px, shadow off'], ['ledge','Ledge','drops onto its base'], ['deboss','Deboss','inner shadow'] ] }
   ];
@@ -422,7 +422,7 @@ pre { margin:0; padding:16px; border-radius:8px; background:var(--ui-tag); font:
     return `<div><h3>${esc(k)} <span class="lbl">${n} buttons</span></h3><ol>${rows.map(([name, c]) => `<li><span>${esc(name)}</span><span>${c}</span><i style="width:${Math.round(100*c/n)}%"></i></li>`).join('')}</ol></div>`; }).join('');
   const drawCat = f => {
     const IM = window.BTN_IMGS || {};   /* crops are added to the published preview only; the repository keeps links and measurements */
-    $('#cat').innerHTML = CAT.items.filter(it => !f || it.tags.some(t => t[1].split(' ')[0] === f || t[1] === f)).map(it => `<article class="it">
+    $('#cat').innerHTML = CAT.items.filter(it => !f || it.by === f || it.tags.some(t => t[1].split(' ')[0] === f || t[1] === f)).map(it => `<article class="it">
       ${IM[it.id] ? `<div class="shots"><figure><img src="${IM[it.id][0]}" alt="${esc(it.from)} button at rest" loading="lazy"><figcaption>Rest</figcaption></figure><figure><img src="${IM[it.id][1]}" alt="${esc(it.from)} button on hover" loading="lazy"><figcaption>Hover</figcaption></figure></div>` : ''}
       <div class="tx"><h3><a href="${esc(it.url)}" rel="noopener" target="_blank">${esc(it.from)}</a><span class="lbl">“${esc(it.text)}”</span></h3>
       <ul class="tags">${it.tags.map(([k, v]) => `<li>${esc(k)} <b>${esc(v)}</b></li>`).join('')}</ul></div></article>`).join('');

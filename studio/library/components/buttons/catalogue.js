@@ -1,6 +1,6 @@
 /* Measured from live sites, Dec. 4, 2026 (see RESEARCH.md). Built by a scratch script; edit by hand if needed. */
 window.BTN_CATALOGUE = {
-"lede": "The main call to action on 47 live sites, measured in Chromium at 1440 px on Dec. 4, 2026: computed radius, fill, border, shadow, type and icon, at rest and on hover; plus seven component-gallery patterns. The tallies show what is common; the lab keeps the uncommon one click away.",
+"lede": "64 main buttons from 47 live sites, plus 20 from 19 client sites designed by DesignJoy and basement.studio (filter by either), measured in Chromium at 1440 px on Dec. 4, 2026: computed radius, fill, border, shadow, type and icon, at rest and on hover. Seven component-gallery patterns close the list. The tallies count the first group only.",
 "presets": [
 {
 "name": "Ink pill",
@@ -203,6 +203,96 @@ window.BTN_CATALOGUE = {
 "label": "How it works",
 "dark": false,
 "from": "Decimals"
+},
+{
+"name": "Stacked layers",
+"url": "https://www.beehiiv.com/",
+"why": "Measured: 6 px corners, a 1 px line in its own colour, no shadow at rest. On hover it grows 2% and two offset layers in other hues slide out behind it, like a stack of cards.",
+"layers": {
+"shape": "soft",
+"fill": "solid",
+"stroke": "edge",
+"depth": "flat",
+"type": "medium",
+"icon": "none",
+"hover": "stack",
+"press": "ledge"
+},
+"label": "Start a newsletter",
+"dark": false,
+"from": "beehiiv (DesignJoy client)"
+},
+{
+"name": "Grey block shadow",
+"url": "https://www.figma.com/proto/wbWTRa1jCey4uhInRAmH1r/Latest-Projects?page-id=0%3A1&type=design&node-id=906-2343&viewport=450%2C721%2C0.13&scaling=min-zoom&mode=design",
+"why": "From Brett's own portfolio: an ink pill with a soft grey block offset behind it, no blur. The playful cousin of the hard shadow, quiet enough for a service business.",
+"layers": {
+"shape": "pill",
+"fill": "ink",
+"stroke": "none",
+"depth": "block",
+"type": "medium",
+"icon": "arrow",
+"hover": "nudge",
+"press": "ledge"
+},
+"label": "Request a demo",
+"dark": false,
+"from": "DesignJoy sample work (Rodeo, beehiiv)"
+},
+{
+"name": "Dither on hover",
+"url": "https://e2b.dev/",
+"why": "Measured: square, Commit Mono caps, flat red. On hover a fine dither texture appears over the fill; nothing moves.",
+"layers": {
+"shape": "square",
+"fill": "solid",
+"stroke": "none",
+"depth": "flat",
+"type": "monocaps",
+"icon": "none",
+"hover": "dither",
+"press": "state"
+},
+"label": "Start building",
+"dark": false,
+"from": "E2B (basement.studio client)"
+},
+{
+"name": "Mono caps, lit",
+"url": "https://www.speakeasy.com/",
+"why": "Measured: 8 px corners, a #2a2a2e to #1f1f22 gradient, a 2 px light inset at the top, ABC Diatype Mono caps with 1.1 px tracking and a caret.",
+"layers": {
+"shape": "soft",
+"fill": "tone",
+"stroke": "bevel",
+"depth": "flat",
+"type": "monocaps",
+"icon": "arrow",
+"hover": "nudge",
+"press": "sink"
+},
+"label": "Deploy for free",
+"dark": false,
+"from": "Speakeasy (basement.studio client)"
+},
+{
+"name": "Pops off its shadow",
+"url": "https://www.baseten.co/",
+"why": "A square ink button that steps up and left on hover, leaving a hard shadow where it was, and presses back down onto it.",
+"layers": {
+"shape": "square",
+"fill": "ink",
+"stroke": "none",
+"depth": "flat",
+"type": "medium",
+"icon": "arrow",
+"hover": "pop",
+"press": "ledge"
+},
+"label": "Start building",
+"dark": false,
+"from": "Baseten (basement.studio client)"
 },
 {
 "name": "Hard shadow",
@@ -2786,6 +2876,826 @@ window.BTN_CATALOGUE = {
 ]
 },
 {
+"id": "w-vapor.laravel.com-2",
+"from": "Laravel Vapor (by DesignJoy)",
+"by": "DesignJoy",
+"url": "https://vapor.laravel.com/",
+"text": "Sign In",
+"tags": [
+[
+"shape",
+"soft"
+],
+[
+"fill",
+"brand colour"
+],
+[
+"stroke",
+"none"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"bold"
+],
+[
+"icon",
+"none"
+],
+[
+"height",
+"58 px"
+],
+[
+"hover",
+"no change on the button itself"
+]
+]
+},
+{
+"id": "w-laracon.us-1",
+"from": "Laracon (by DesignJoy)",
+"by": "DesignJoy",
+"url": "https://laracon.us/",
+"text": "WATCH THE TALKS",
+"tags": [
+[
+"shape",
+"square"
+],
+[
+"fill",
+"dark neutral"
+],
+[
+"stroke",
+"none"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"mono caps"
+],
+[
+"icon",
+"right"
+],
+[
+"height",
+"48 px"
+],
+[
+"hover",
+"colour"
+]
+]
+},
+{
+"id": "w-hookdeck.com-3",
+"from": "Hookdeck (by DesignJoy)",
+"by": "DesignJoy",
+"url": "https://hookdeck.com/",
+"text": "Start for free",
+"tags": [
+[
+"shape",
+"soft"
+],
+[
+"fill",
+"brand colour"
+],
+[
+"stroke",
+"inner highlight"
+],
+[
+"depth",
+"shadow"
+],
+[
+"type",
+"medium"
+],
+[
+"icon",
+"none"
+],
+[
+"height",
+"40 px"
+],
+[
+"hover",
+"colour"
+]
+]
+},
+{
+"id": "w-rye.com-4",
+"from": "Rye (by DesignJoy)",
+"by": "DesignJoy",
+"url": "https://rye.com/",
+"text": "Get Started",
+"tags": [
+[
+"shape",
+"square"
+],
+[
+"fill",
+"brand colour"
+],
+[
+"stroke",
+"none"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"regular 400"
+],
+[
+"icon",
+"none"
+],
+[
+"height",
+"58 px"
+],
+[
+"hover",
+"colour"
+]
+]
+},
+{
+"id": "w-beehiiv.com-7",
+"from": "beehiiv (by DesignJoy)",
+"by": "DesignJoy",
+"url": "https://www.beehiiv.com/",
+"text": "Sign up with Google",
+"tags": [
+[
+"shape",
+"soft"
+],
+[
+"fill",
+"brand colour"
+],
+[
+"stroke",
+"1 px line"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"regular 400"
+],
+[
+"icon",
+"left"
+],
+[
+"height",
+"50 px"
+],
+[
+"hover",
+"grows 2% + stacked colour layers appear"
+]
+]
+},
+{
+"id": "w-e2b.dev-9",
+"from": "E2B (by basement.studio)",
+"by": "basement.studio",
+"url": "https://e2b.dev/",
+"text": "TALK TO AN ENGINEER",
+"tags": [
+[
+"shape",
+"square"
+],
+[
+"fill",
+"dark neutral"
+],
+[
+"stroke",
+"1 px line"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"mono caps"
+],
+[
+"icon",
+"none"
+],
+[
+"height",
+"44 px"
+],
+[
+"hover",
+"dither texture appears"
+]
+]
+},
+{
+"id": "w-e2b.dev-12",
+"from": "E2B (by basement.studio)",
+"by": "basement.studio",
+"url": "https://e2b.dev/",
+"text": "START BUILDING",
+"tags": [
+[
+"shape",
+"square"
+],
+[
+"fill",
+"brand colour"
+],
+[
+"stroke",
+"none"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"mono caps"
+],
+[
+"icon",
+"none"
+],
+[
+"height",
+"44 px"
+],
+[
+"hover",
+"dither texture appears"
+]
+]
+},
+{
+"id": "w-harvey.ai-14",
+"from": "Harvey (by basement.studio)",
+"by": "basement.studio",
+"url": "https://www.harvey.ai/",
+"text": "Request a Demo",
+"tags": [
+[
+"shape",
+"sharp"
+],
+[
+"fill",
+"dark neutral"
+],
+[
+"stroke",
+"none"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"medium"
+],
+[
+"icon",
+"none"
+],
+[
+"height",
+"48 px"
+],
+[
+"hover",
+"colour"
+]
+]
+},
+{
+"id": "w-mintlify.com-15",
+"from": "Mintlify (by basement.studio)",
+"by": "basement.studio",
+"url": "https://www.mintlify.com/",
+"text": "Agent traffic 82.6844 . %",
+"tags": [
+[
+"shape",
+"sharp"
+],
+[
+"fill",
+"light neutral"
+],
+[
+"stroke",
+"1 px line"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"regular 400"
+],
+[
+"icon",
+"right"
+],
+[
+"height",
+"34 px"
+],
+[
+"hover",
+"colour"
+]
+]
+},
+{
+"id": "w-elevenlabs.io-16",
+"from": "ElevenLabs (by basement.studio)",
+"by": "basement.studio",
+"url": "https://elevenlabs.io/",
+"text": "Contact sales",
+"tags": [
+[
+"shape",
+"pill"
+],
+[
+"fill",
+"light neutral"
+],
+[
+"stroke",
+"none"
+],
+[
+"depth",
+"shadow"
+],
+[
+"type",
+"regular 400"
+],
+[
+"icon",
+"none"
+],
+[
+"height",
+"44 px"
+],
+[
+"hover",
+"colour"
+]
+]
+},
+{
+"id": "w-daylightcomputer.com-17",
+"from": "Daylight (by basement.studio)",
+"by": "basement.studio",
+"url": "https://daylightcomputer.com/",
+"text": "ORDER NOW",
+"tags": [
+[
+"shape",
+"round"
+],
+[
+"fill",
+"brand colour"
+],
+[
+"stroke",
+"none"
+],
+[
+"depth",
+"shadow"
+],
+[
+"type",
+"caps"
+],
+[
+"icon",
+"none"
+],
+[
+"height",
+"65 px"
+],
+[
+"hover",
+"glow in its own colour"
+]
+]
+},
+{
+"id": "w-trunk.io-19",
+"from": "Trunk (by basement.studio)",
+"by": "basement.studio",
+"url": "https://trunk.io/",
+"text": "Book a demo",
+"tags": [
+[
+"shape",
+"round"
+],
+[
+"fill",
+"dark neutral"
+],
+[
+"stroke",
+"none"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"medium"
+],
+[
+"icon",
+"none"
+],
+[
+"height",
+"54 px"
+],
+[
+"hover",
+"no change on the button itself"
+]
+]
+},
+{
+"id": "w-speakeasy.com-20",
+"from": "Speakeasy (by basement.studio)",
+"by": "basement.studio",
+"url": "https://www.speakeasy.com/",
+"text": "DEPLOY FOR FREE",
+"tags": [
+[
+"shape",
+"soft"
+],
+[
+"fill",
+"gradient"
+],
+[
+"stroke",
+"inner highlight"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"mono caps"
+],
+[
+"icon",
+"none"
+],
+[
+"height",
+"41 px"
+],
+[
+"hover",
+"no change on the button itself"
+]
+]
+},
+{
+"id": "w-bfl.ai-23",
+"from": "Black Forest Labs (by basement.studio)",
+"by": "basement.studio",
+"url": "https://bfl.ai/",
+"text": "Get started",
+"tags": [
+[
+"shape",
+"soft"
+],
+[
+"fill",
+"light neutral"
+],
+[
+"stroke",
+"none"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"medium"
+],
+[
+"icon",
+"right"
+],
+[
+"height",
+"50 px"
+],
+[
+"hover",
+"colour"
+]
+]
+},
+{
+"id": "w-worldlabs.ai-27",
+"from": "World Labs (by basement.studio)",
+"by": "basement.studio",
+"url": "https://www.worldlabs.ai/",
+"text": "Build with Atlas",
+"tags": [
+[
+"shape",
+"pill"
+],
+[
+"fill",
+"dark neutral"
+],
+[
+"stroke",
+"none"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"medium"
+],
+[
+"icon",
+"none"
+],
+[
+"height",
+"48 px"
+],
+[
+"hover",
+"no change on the button itself"
+]
+]
+},
+{
+"id": "w-cal.com-28",
+"from": "Cal.com (by basement.studio)",
+"by": "basement.studio",
+"url": "https://cal.com/",
+"text": "Sign up with Google",
+"tags": [
+[
+"shape",
+"round"
+],
+[
+"fill",
+"dark neutral"
+],
+[
+"stroke",
+"1 px line + inner highlight"
+],
+[
+"depth",
+"shadow"
+],
+[
+"type",
+"medium"
+],
+[
+"icon",
+"left"
+],
+[
+"height",
+"64 px"
+],
+[
+"hover",
+"colour"
+]
+]
+},
+{
+"id": "w-scale.com-34",
+"from": "Scale AI (by basement.studio)",
+"by": "basement.studio",
+"url": "https://scale.com/",
+"text": "Get Started",
+"tags": [
+[
+"shape",
+"soft"
+],
+[
+"fill",
+"dark neutral"
+],
+[
+"stroke",
+"none"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"regular 400"
+],
+[
+"icon",
+"none"
+],
+[
+"height",
+"40 px"
+],
+[
+"hover",
+"no change on the button itself"
+]
+]
+},
+{
+"id": "w-tryprofound.com-36",
+"from": "Profound (by basement.studio)",
+"by": "basement.studio",
+"url": "https://www.tryprofound.com/",
+"text": "Get a Demo",
+"tags": [
+[
+"shape",
+"soft"
+],
+[
+"fill",
+"light neutral"
+],
+[
+"stroke",
+"none"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"medium"
+],
+[
+"icon",
+"none"
+],
+[
+"height",
+"32 px"
+],
+[
+"hover",
+"no change on the button itself"
+]
+]
+},
+{
+"id": "w-baseten.co-38",
+"from": "Baseten (by basement.studio)",
+"by": "basement.studio",
+"url": "https://www.baseten.co/",
+"text": "Start building",
+"tags": [
+[
+"shape",
+"square"
+],
+[
+"fill",
+"dark neutral"
+],
+[
+"stroke",
+"none"
+],
+[
+"depth",
+"flat"
+],
+[
+"type",
+"regular 400"
+],
+[
+"icon",
+"right"
+],
+[
+"height",
+"36 px"
+],
+[
+"hover",
+"colour"
+]
+]
+},
+{
+"id": "w-rox.com-10",
+"from": "Rox (by basement.studio)",
+"by": "basement.studio",
+"url": "https://www.rox.com/",
+"text": "Start now",
+"tags": [
+[
+"shape",
+"square"
+],
+[
+"fill",
+"gradient"
+],
+[
+"stroke",
+"none"
+],
+[
+"depth",
+"shadow"
+],
+[
+"type",
+"regular 400"
+],
+[
+"icon",
+"none"
+],
+[
+"height",
+"49 px"
+],
+[
+"hover",
+"colour"
+]
+]
+},
+{
 "id": "hover.dev-Neu Follow Button",
 "from": "Hover.dev: Neu Follow Button",
 "url": "https://www.hover.dev/components/buttons",
@@ -3211,16 +4121,16 @@ window.BTN_CATALOGUE = {
 ]
 },
 "filters": [
+"DesignJoy",
+"basement.studio",
 "pill",
 "square",
 "sharp",
 "gradient",
 "radial",
-"glass",
 "ghost",
-"ledge",
 "caps",
-"mono",
+"mono caps",
 "right",
 "left"
 ]

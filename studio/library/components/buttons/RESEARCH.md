@@ -38,6 +38,30 @@ Gallery patterns kept as options: hard offset shadow (Neu Follow), glow (Gradien
 | Every hover lays a 9% state layer of the label colour and every press a 15% one, on top of whatever the chosen hover or press does, so hover and press always differ. | kb/FOUNDATIONS.md state tokens (Material 3 values, 8% and 10 to 12%), rounded up to show on textured fills. |
 | Squircle and cut corners use CSS `corner-shape` (Chrome 139+); elsewhere they fall back to 16 px round and 4 px sharp. Never `clip-path`, which would cut off the focus ring. | WCAG 2.4.7. |
 
+
+## 0.2 Practitioners' own client work (Dec. 4, 2026)
+
+Davon asked for the buttons in the portfolios of top practitioners, not only famous product sites.
+
+- **Brett Williams, DesignJoy.** His "See recent work" link opens a public Figma prototype ([Latest Projects](https://www.figma.com/proto/wbWTRa1jCey4uhInRAmH1r/Latest-Projects?page-id=0%3A1&type=design&node-id=906-2343&viewport=450%2C721%2C0.13&scaling=min-zoom&mode=design)) with 16 slides: Laracon, Laravel Vapor, Rye, beehiiv, Hookdeck, Rodeo, New Campus, Myte, Reality Tools, Dodo Digital, Owl, Yard, Besiide, a self-love habits app and a screencast site. Read from the slides (his designs, not the live sites): a soft grey block offset behind an ink pill (Rodeo, beehiiv), mono caps for developer brands (Laracon, Hookdeck), a tracked caps pill with a leading icon (Owl), outline pills in the brand colour (Reality Tools, Myte), serif labels on pills (New Campus), and a lime square with an arrow on black. He uses almost no gradients and no glow; personality comes from shape, type and one offset.
+- **basement.studio** ([showcase](https://basement.studio/showcase)): live sites of their clients, measured the same way as the catalogue: E2B, Rox, Harvey, ElevenLabs, Daylight, Trunk, Speakeasy, Black Forest Labs, World Labs, Cal.com, Scale AI, Profound, Baseten, Mintlify.
+- Live DesignJoy client sites measured: Laracon, Laravel Vapor, Hookdeck, Rye, beehiiv (Rodeo, New Campus and Dodo Digital no longer match the slides or did not load).
+
+New options this added (each with a preset):
+
+| Option | Where it came from | Measured |
+|---|---|---|
+| Hover "stack" | beehiiv (DesignJoy) | 6 px corners, 1 px line in its own colour; hover scales 1.02 over 125 ms ease-out and two offset layers in neighbouring hues appear behind |
+| Depth "block" | DesignJoy slides (Rodeo, beehiiv) | a light grey offset with no blur behind an ink pill |
+| Hover "dither" | E2B (basement) | square, Commit Mono caps 16 px, flat red; a dot texture appears on hover, no movement (250 ms) |
+| Type "mono caps" | E2B, Laracon, Speakeasy, Terrafirma | mono caps on 4 of 20 client buttons, tracking 0 to 1.1 px |
+| Hover "pop" | Baseten (basement) | square ink button; colour eases over 400 ms on a cubic-bezier(.75, 0, .1, .99) curve, and the button steps off a hard shadow |
+| Preset "Mono caps, lit" | Speakeasy (basement) | 8 px, #2a2a2e to #1f1f22 gradient, 2 px light inset at the top, ABC Diatype Mono caps, 1.12 px tracking |
+
+Also seen, not added: Rye swaps lime for white on hover (the wipe hover covers it); Harvey fades to grey (reads as disabled, so left out); Daylight's orange glow grows from 0 on hover (the glow hover covers it); Mintlify puts a live number in a mono chip inside the button (the split icon covers the shape).
+
+Not reached: second-order sources for Brett are still not public (see Practitioners below).
+
 ## 1. Research done for the first version (still applies)
 
 Research done Dec. 2026 for the studio button library. Every page below was opened that day. Sources are grouped by what they are good for, so no single brand's taste steers the result: standards, user research, design systems that publish their testing, engineering write-ups, craft practitioners, the people those practitioners learned from, and the client niche. Where sources disagree, both sides are kept.
