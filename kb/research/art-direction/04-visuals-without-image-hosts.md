@@ -22,6 +22,25 @@ Researcher, 2026-10-09. Brief: `kb/briefs/art-direction/04-visuals-without-image
 - CSS-only illustration (drawing objects with divs and gradients) is popular as a craft demo, but is brittle and hard to keep accessible. SVG is the better default for anything with curves. (opinion)
 - Generative art can read as "tech demo" when it is not tied to meaning. Tie it to data. (opinion)
 
+## Correction, 2026-12-04: a drawn device has to look like the device
+Source: Davon, on the Flagship sales page (Flagship-os `creative/sandbox/sales/page/`, version 2.0.0 to 2.1.0).
+
+What was built first, following recipe 7 as it then read ("`border-radius` from the radius scale"): a phone as a dark rectangle with a 16px corner and five simplified screens (grey bubbles, a search box with three text results, a block for a site, six circles for a call). It passed the gate 10 of 10.
+
+What Davon said: "For the story one. Make the mockup look more like an iPhone. Spend some time on this and the polish of the pages so it looks as realistic as possible for a Google search. Average site, and the iPhone call display."
+
+Why it mattered (opinion): the section's argument is "this happens on a real homeowner's phone". A sketch asks the reader to imagine it. A picture that looks like their own phone does the imagining for them.
+
+What was rebuilt, and what was measured:
+- Body 428 x 900 points holding a 402 x 874 point screen [D1], scaled as one piece. Shown at 164 to 342 CSS px wide across 320 to 1920 px windows.
+- Five screens drawn to the real products' layout: Messages, Google results in Safari, an average builder site, a Places list, the call screen.
+- White on #007AFF measured 4.01:1 (WCAG formula, computed). The first lint run flagged the message bubbles at 4.25:1 and the name badges at 2.52:1. Both colours were deepened to 4.9:1.
+- Gate after the rebuild: 9 of 9 hard steps pass. The polish audit reports 36 off-family corners, all inside the drawing (75, 72, 62, 18 and 6 points). The lint honours `data-lint-skip="radius"`; the polish audit and the icon audit do not read it. The icon audit was passed by giving the drawing's icons padding and one cap style, not by an opt-out.
+- WebKitGTK 2.52 and Chromium render the five screens the same. Motion audit unchanged (opacity, 300 ms).
+- One class clash: the drawing's `.pin` met the page's `.pin`. Renamed.
+
+Brand rules checked for the hand-over flag: D2 and D3 below. A drawn look-alike follows neither, so the decision went to the owner with a neutral alternative offered.
+
 ## Claim table
 | ID | Claim | Quote | URL | Date | Tier | Status |
 |---|---|---|---|---|---|---|
@@ -40,6 +59,9 @@ Researcher, 2026-10-09. Brief: `kb/briefs/art-direction/04-visuals-without-image
 | V13 | Sparklines | "data-intense, design-simple, word-sized graphics." | https://www.edwardtufte.com/notebook/sparkline-theory-and-practice-edward-tufte/ | 2026-10-09 | 3 | consensus |
 | V14 | Stripe builds product mockups with real values | "Tokens $0.01 per 1,000 units" (WebFetch description of homepage markup) | https://stripe.com | 2026-10-09 | 2 | observed |
 | V15 | Vector for scalable flat art | "Flat icons, interface icons, and other flat artwork that requires high-resolution scaling: PDF or SVG files" | https://developer.apple.com/tutorials/data/design/human-interface-guidelines/images.json | 2026-10-09 | 1 | consensus |
+| D1 | iPhone 17 screen in points | "Screen resolution (points): 402 x 874" and "Safe Area Insets (portrait): top: 62, bottom: 34, left: 0, right: 0" | https://useyourloaf.com/blog/iphone-17-screen-sizes/ | 2026-12-04 | 3 | observed by the author on device |
+| D2 | Apple: product images in third-party marketing | "The image is an actual photograph of the genuine Apple product and not an artist's rendering" | https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html | 2026-12-04 | 1 | the rights holder's own rule |
+| D3 | Google: logos and brand features | "Use only Google-approved artwork when using Google's logos." and "Don't remove, distort, or alter any element of a Google Brand Feature." | https://partnermarketinghub.withgoogle.com/brands/google/trademarks-and-terms/trademark-guidelines-for-proper-usage/ | 2026-12-04 | 1 | the rights holder's own rule |
 
 ## Scripts
 `skills/design-art-direction/assets/contours.mjs`: seeded contour-map generator (value noise plus marching squares) that prints inline SVG paths. Deterministic per seed. Run and checked by the specialist.
