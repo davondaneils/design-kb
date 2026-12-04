@@ -1,0 +1,141 @@
+/* Form fields: the field's own layers, on top of the skin (skin.css). Set once on the form, so every field in it agrees:
+
+     <form class="f-form" data-f-style="box" data-f-label="above" data-f-mark="optional" data-f-error="below"
+           data-f-check="off" data-f-validate="leave" data-f-focus="ring" data-f-width="fit" novalidate>
+
+   The skin still sets shape, edge weight, type, density, motion and the focus colour. These eight layers set what only a
+   field has: how the box is drawn, where the label sits, how required is marked, where errors go, whether a correct
+   answer gets a tick, when checking happens (fields.js), how focus looks, and whether width follows the answer.
+   Guardrails that no option can break: a visible label, a 3:1 edge, 16 px typed text, errors in words (not colour
+   alone) tied to the field with aria-describedby. Sources: RESEARCH.md beside this file. */
+
+.f-form { --f-bw: 1px; --f-line: var(--s-line); --f-bg: var(--s-field); --f-pt: 0px; display: grid; gap: calc(var(--s-gap) * 2); }
+[data-skin][data-stroke="line"] .f-form   { --f-bw: 1.5px; }
+[data-skin][data-stroke="double"] .f-form { --f-bw: 1px; }
+
+/* one field: label, hint, error and box are grid areas, so a layer can move them without new markup */
+.f { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-areas: "label" "hint" "box" "err"; align-content: start; }
+.f > .f-label { grid-area: label; }
+.f > .f-hint  { grid-area: hint; }
+.f > .f-box   { grid-area: box; }
+.f > .f-err   { grid-area: err; }
+.f-label { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px; margin: 0 0 8px; color: var(--s-text); font-family: var(--s-font); font-weight: var(--s-weight); font-style: var(--s-style);
+  font-size: var(--s-t2); text-transform: var(--s-tt); letter-spacing: var(--s-ls); line-height: 1.3; }
+.f-form .f-hint { margin: -4px 0 8px; color: var(--s-muted); font-size: .875rem; line-height: 1.45; }
+.f-form .f-err { display: flex; gap: 8px; align-items: flex-start; margin: 8px 0 0; color: var(--color-error); font-size: .875rem; font-weight: 600; line-height: 1.45; }
+.f-err[hidden] { display: none; }
+.f-err svg, .f-ok { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.f-err svg { margin-top: 2px; }
+
+/* the box: the input fills it; a tick may sit at the end */
+.f-box { position: relative; display: flex; align-items: center; border-radius: var(--s-r); background: var(--f-bg); box-shadow: var(--f-edge);
+  transition: box-shadow var(--s-dur) var(--s-ease), background-color var(--s-dur) var(--s-ease); }
+.f-in { flex: 1; box-sizing: border-box; width: 100%; min-width: 0; min-height: var(--s-h); padding: var(--f-pt) var(--s-pad) 0; border: 0; border-radius: inherit; background: transparent; color: var(--s-text);
+  font: 400 16px/1.4 var(--font-sans); outline: none; appearance: none; -webkit-appearance: none; }   /* 16 px: iOS zooms into anything smaller */
+textarea.f-in { min-height: calc(var(--s-h) * 2.5); padding-block: calc(12px + var(--f-pt)) 12px; resize: vertical; }
+select.f-in { padding-inline-end: calc(var(--s-pad) + 32px); cursor: pointer;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right var(--s-pad) center / 18px; }
+.f-in::placeholder { color: var(--s-muted); opacity: 1; }
+.f-ok { position: absolute; inset-inline-end: var(--s-pad); color: var(--color-success, #1f7a4a); opacity: 0; transform: scale(.6); transition: opacity var(--s-dur) var(--s-ease), transform var(--s-dur) var(--s-ease); pointer-events: none; }
+@media (hover: hover) and (pointer: fine) { .f-box:hover { --f-line: var(--s-text); } }
+.f-in:disabled { cursor: not-allowed; color: var(--s-muted); }
+.f:has(.f-in:disabled) .f-box { --f-line: color-mix(in oklch, var(--s-line) 45%, transparent); --f-bg: var(--s-sunken); }
+
+/* ---------- 1. Field style: how the box is drawn. Every option keeps a 3:1 line (WCAG 1.4.11 figs 31 to 34) ---------- */
+.f-form, .f-form[data-f-style="box"] { --f-edge: inset 0 0 0 var(--f-bw) var(--f-line); }
+.f-form[data-f-style="tint"]      { --f-bg: color-mix(in oklch, var(--s-text) 5%, var(--s-field)); --f-edge: inset 0 0 0 var(--f-bw) var(--f-line); }
+.f-form[data-f-style="well"]      { --f-bg: var(--s-sunken); --f-edge: inset 0 calc(var(--f-bw) * -1.5) 0 var(--f-line); }
+.f-form[data-f-style="well"] .f-box { border-radius: min(var(--s-r), 12px) min(var(--s-r), 12px) 0 0; }
+.f-form[data-f-style="underline"] { --f-bg: transparent; --f-edge: inset 0 calc(var(--f-bw) * -1.5) 0 var(--f-line); }
+.f-form[data-f-style="underline"] .f-box { border-radius: 0; }
+.f-form[data-f-style="underline"] .f-in { padding-inline: 0; }
+.f-form[data-f-style="underline"] .f-ok { inset-inline-end: 0; }
+.f-form[data-f-style="underline"] select.f-in { background-position: right 0 center; }
+/* the skin's bevel sinks a field a little more */
+[data-skin][data-stroke="bevel"] .f-form:is([data-f-style="box"], [data-f-style="tint"]) { --f-edge: inset 0 0 0 var(--f-bw) var(--f-line), inset 0 2px 3px rgb(var(--sh) / .12); }
+
+/* ---------- 2. Label: where it sits. Never only a placeholder: it vanishes while typing (NN/g 2014) ---------- */
+/* inside: the label stays inside the top of the box, always visible; the box grows to fit it */
+.f-form[data-f-label="inside"] .f > .f-label,
+.f-form[data-f-label="float"] .f > .f-label { grid-area: box; z-index: 1; align-self: start; margin: 0; padding: calc(var(--s-h) * .16) var(--s-pad) 0; font-size: .75rem; color: var(--s-muted); pointer-events: none; }
+.f-form:is([data-f-label="inside"], [data-f-label="float"]) { --f-pt: calc(var(--s-h) * .32); }
+.f-form:is([data-f-label="inside"], [data-f-label="float"]) .f-in:not(textarea) { min-height: calc(var(--s-h) + 12px); }
+.f-form:is([data-f-label="inside"], [data-f-label="float"])[data-f-style="underline"] .f > .f-label { padding-inline: 0; }
+.f-form:is([data-f-label="inside"], [data-f-label="float"]) .f-hint { margin: 8px 0 0; order: 3; grid-area: err; }
+.f-form:is([data-f-label="inside"], [data-f-label="float"]) .f-err:not([hidden]) ~ .f-hint { display: none; }
+/* float: sits in the middle like a placeholder until the field has focus or a value, then rises (Material) */
+.f-form[data-f-label="float"] .f > .f-label { transition: transform var(--s-dur) var(--s-ease), font-size var(--s-dur) var(--s-ease), color var(--s-dur) var(--s-ease); transform-origin: 0 0; }
+.f-form[data-f-label="float"] .f:has(input.f-in:placeholder-shown:not(:focus)) > .f-label { transform: translateY(calc(var(--s-h) * .3 - 2px)); font-size: var(--s-t2); color: var(--s-muted); }
+.f-form[data-f-label="float"] .f-in::placeholder { color: transparent; }
+.f-form[data-f-label="float"] .f-in:focus::placeholder { color: var(--s-muted); }
+/* left: label in its own column on wide forms; stacks again when the form is narrow (container query) */
+.f-form { container-type: inline-size; }
+@container (min-width: 520px) {
+  .f-form[data-f-label="left"] .f { grid-template-columns: minmax(120px, 30%) minmax(0, 1fr); column-gap: 24px; grid-template-areas: "label box" "label hint" "label err"; }
+  .f-form[data-f-label="left"] .f > .f-label { align-self: start; padding-top: calc((var(--s-h) - 1.3em) / 2); margin: 0; }
+  .f-form[data-f-label="left"] .f-hint { margin: 8px 0 0; }
+  .f-form[data-f-label="left"] .f-actions { padding-inline-start: calc(30% + 24px); }
+}
+
+/* ---------- 3. Required: marked in words or a symbol, and always in the markup (required / aria-required) ---------- */
+.f-star, .f-word, .f-opt { display: none; color: var(--s-muted); font-weight: 400; text-transform: none; letter-spacing: 0; font-style: normal; }
+.f-form[data-f-mark="star"] .f-star,
+.f-form[data-f-mark="both"] .f-star { display: inline; color: var(--color-error); font-weight: 600; }
+.f-form[data-f-mark="word"] .f-word { display: inline; }
+.f-form:is([data-f-mark="optional"], [data-f-mark="both"]) .f-opt { display: inline; }
+.f-note { margin: 0; color: var(--s-muted); font-size: .875rem; }
+.f-form:not([data-f-mark="star"], [data-f-mark="both"]) .f-note { display: none; }
+
+/* ---------- 4. Error: always words plus an icon, never colour alone (WCAG 1.4.1, 3.3.1) ---------- */
+.f.is-bad { --f-line: var(--color-error); }
+.f.is-bad .f-box { box-shadow: var(--f-edge), inset 0 0 0 calc(var(--f-bw) + .5px) var(--color-error); }
+.f-form:is([data-f-style="well"], [data-f-style="underline"]) .f.is-bad .f-box { box-shadow: inset 0 -2px 0 var(--color-error); }
+/* above: the message sits between the label and the box, where the eye already is (GOV.UK) */
+.f-form:is([data-f-error="above"], [data-f-error="bar"]) .f { grid-template-areas: "label" "hint" "err" "box"; }
+.f-form:is([data-f-error="above"], [data-f-error="bar"]) .f-err { margin: 0 0 8px; }
+/* bar: plus a thick rule down the left of the whole question (GOV.UK error group) */
+.f-form[data-f-error="bar"] .f { transition: padding var(--s-dur) var(--s-ease), box-shadow var(--s-dur) var(--s-ease); }
+.f-form[data-f-error="bar"] .f.is-bad { padding-inline-start: 16px; box-shadow: inset 4px 0 0 var(--color-error); }
+/* tint: the box itself turns faintly red */
+.f-form[data-f-error="tint"] .f.is-bad { --f-bg: color-mix(in oklch, var(--color-error) 7%, var(--s-field)); }
+/* the summary at the top, after a failed send: links to each problem (GOV.UK error summary) */
+.f-sum { display: grid; gap: 8px; padding: 16px 20px; border-radius: var(--s-r-box, 12px); box-shadow: inset 0 0 0 2px var(--color-error); color: var(--s-text); }
+.f-sum[hidden] { display: none; }
+.f-sum h3 { margin: 0; font: 600 1rem/1.3 var(--font-sans); }
+.f-sum ul { margin: 0; padding-inline-start: 20px; display: grid; gap: 4px; }
+.f-sum a { color: var(--color-error); font-weight: 600; text-underline-offset: 3px; }
+.f-sum:focus-visible { outline: var(--s-fw, 2px) solid var(--s-focus); outline-offset: 2px; }
+
+/* ---------- 5. Tick: a quiet sign that an answer is right, shown only after the person has left the field (Baymard) ---------- */
+.f-form[data-f-check="on"] .f.is-good .f-ok { opacity: 1; transform: none; }
+.f-form[data-f-check="on"] .f.is-good .f-in:not(select) { padding-inline-end: calc(var(--s-pad) + 24px); }
+
+/* ---------- 7. Focus: every option draws at least a 2 px change in the focus colour (WCAG 2.4.13) ---------- */
+.f-form, .f-form[data-f-focus="ring"] { --f-focus: 0 0 #0000; }
+.f-form:not([data-f-focus="edge"], [data-f-focus="halo"]) .f-box:has(.f-in:focus-visible),
+.f-box.is-focus { outline: var(--s-fw, 2px) var(--s-fstyle, solid) var(--s-focus); outline-offset: var(--s-fo, 2px); }
+.f-form[data-f-focus="edge"] .f-box:has(.f-in:focus-visible), .f-form[data-f-focus="edge"] .f-box.is-focus { outline: 0; box-shadow: inset 0 0 0 2px var(--s-focus); }
+.f-form[data-f-focus="halo"] .f-box:has(.f-in:focus-visible), .f-form[data-f-focus="halo"] .f-box.is-focus { outline: 0; box-shadow: inset 0 0 0 2px var(--s-focus), 0 0 0 4px color-mix(in oklch, var(--s-focus) 22%, transparent); }
+.f-form[data-f-focus="halo"] .f-box.is-focus, .f-form[data-f-focus="edge"] .f-box.is-focus { outline: 0; }
+.f-form:is([data-f-focus="edge"], [data-f-focus="halo"]):is([data-f-style="well"], [data-f-style="underline"]) .f-box:is(:has(.f-in:focus-visible), .is-focus) { box-shadow: inset 0 -3px 0 var(--s-focus); }
+.f-form[data-f-focus="halo"][data-f-style="well"] .f-box:is(:has(.f-in:focus-visible), .is-focus) { box-shadow: inset 0 -3px 0 var(--s-focus), 0 0 0 4px color-mix(in oklch, var(--s-focus) 22%, transparent); }
+/* a focused field with an error keeps its red edge inside the focus colour */
+.f.is-bad .f-box:has(.f-in:focus-visible) { --f-line: var(--color-error); }
+
+/* ---------- 8. Width: the box hints at the answer's length (GOV.UK fixed widths); full on phones either way ---------- */
+@container (min-width: 400px) {
+  .f-form[data-f-width="fit"] .f[data-w="postal"] .f-box { max-width: calc(10ch + var(--s-pad) * 2 + 32px); }
+  .f-form[data-f-width="fit"] .f[data-w="phone"] .f-box  { max-width: calc(18ch + var(--s-pad) * 2 + 32px); }
+  .f-form[data-f-width="fit"] .f[data-w="half"] .f-box   { max-width: 50%; }
+}
+
+.f-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.f-form fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+
+@media (forced-colors: active) {
+  .f-box { border: 1px solid CanvasText; }
+  .f.is-bad .f-box { border: 3px solid CanvasText; }
+  .f-box:has(.f-in:focus-visible) { outline: 2px solid Highlight; }
+}
+@media (prefers-reduced-motion: reduce) { .f-form .f > .f-label, .f-ok, .f-box { transition: none; } }
+.f-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

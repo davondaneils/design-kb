@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Button lab</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://claude.ai/artifact/5y6QXnDDWikBkdZLMBgKpY">
+<meta property="og:title" content="Button lab">
+<meta property="og:description" content="A button broken into nine layers, each set on its own, with presets and a catalogue measured from real sites.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://claude.ai/artifact/5y6QXnDDWikBkdZLMBgKpY">
+<meta name="description" content="A button broken into nine layers, each set on its own, with presets and a catalogue measured from real sites.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<!--INLINE-CSS:../../tokens/base.css-->
+<!--INLINE-CSS:../../themes/neutral.css-->
+<!--INLINE-CSS:buttons.css-->
+<style>
+/* Page chrome: its own tokens, so the client theme only ever touches the buttons. */
+:root { --ui-bg:#f4f3f0; --ui-card:#fff; --ui-ink:#17171a; --ui-muted:#5b5b63; --ui-rule:#dddcd6; --ui-sel:#17171a; --ui-on-sel:#fff; --ui-tag:#ecebe6; --ui-bad:#b3261e; color-scheme:light; }
+@media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) { --ui-bg:#141416; --ui-card:#1e1e21; --ui-ink:#f2f2f0; --ui-muted:#a8a8b0; --ui-rule:#34343a; --ui-sel:#f2f2f0; --ui-on-sel:#141416; --ui-tag:#2a2a2f; --ui-bad:#ff8a7a; color-scheme:dark; } }
+:root[data-theme="dark"] { --ui-bg:#141416; --ui-card:#1e1e21; --ui-ink:#f2f2f0; --ui-muted:#a8a8b0; --ui-rule:#34343a; --ui-sel:#f2f2f0; --ui-on-sel:#141416; --ui-tag:#2a2a2f; --ui-bad:#ff8a7a; color-scheme:dark; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--ui-bg); color:var(--ui-ink); font:400 16px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x:clip; }
+.wrap { max-width:1312px; margin:0 auto; padding-inline:16px; }
+@media (min-width:768px) { .wrap { padding-inline:32px; } }
+@media (min-width:1280px) { .wrap { padding-inline:64px; } }
+.skip { position:absolute; left:16px; top:-64px; z-index:20; padding:12px 16px; border-radius:8px; background:var(--ui-sel); color:var(--ui-on-sel); }
+.skip:focus { top:16px; outline:2px solid var(--ui-ink); outline-offset:2px; }
+header.top { padding-block:48px 24px; }
+.kicker, h2.g { font:600 12px/1.2 ui-monospace, Menlo, monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--ui-muted); margin:0 0 12px; }
+h1 { font:400 clamp(2.4375rem, 6vw, 3.8125rem)/1.05 Georgia, serif; letter-spacing:-.02em; margin:0 0 16px; text-wrap:balance; }
+.lede { margin:0; max-width:54ch; color:var(--ui-muted); font-size:20px; text-wrap:pretty; }
+h2.g { margin:64px 0 8px; }
+p.gl { margin:0 0 24px; color:var(--ui-muted); max-width:56ch; text-wrap:pretty; }
+a { color:inherit; text-underline-offset:3px; }
+:is(button, input, select, a):focus-visible { outline:2px solid var(--ui-ink); outline-offset:2px; }
+:is(.stage, .cmp, .pre) .btn:focus-visible { outline-color:var(--color-focus-ring); }
+
+/* chips: native radios and buttons styled as pills */
+.chips { display:flex; flex-wrap:wrap; gap:4px; }
+.chips label, .chips button { position:relative; display:inline-flex; align-items:center; min-height:44px; padding:0 16px; border-radius:999px; font:500 14px/1 ui-sans-serif, system-ui, sans-serif;
+  box-shadow:inset 0 0 0 1px var(--ui-rule); background:var(--ui-card); color:var(--ui-ink); cursor:pointer; border:0; }
+.chips input { position:absolute; opacity:0; inset:0; margin:0; cursor:pointer; }
+.chips label:has(input:checked), .chips button[aria-pressed="true"] { background:var(--ui-sel); color:var(--ui-on-sel); box-shadow:none; }
+.chips label:has(input:focus-visible) { outline:2px solid var(--ui-ink); outline-offset:2px; }
+
+/* lab */
+.lab { display:grid; gap:24px; margin-top:8px; }
+@media (min-width:1024px) { .lab { grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); align-items:start; } .view { position:sticky; top:16px; } }
+.view { display:grid; gap:12px; }
+.panel { background:var(--ui-card); border-radius:16px; box-shadow:0 0 0 1px var(--ui-rule); overflow:hidden; }
+.stage { --b-gap:var(--color-bg); background:var(--color-bg); color:var(--color-text); font-family:var(--font-sans); min-height:240px; padding:48px 24px; display:flex; gap:16px; flex-wrap:wrap; align-items:center; justify-content:center; transition:background-color 200ms; }
+[data-surface="card"]    { --b-gap:#fff; }
+[data-surface="dark"]    { --b-gap:var(--color-inverse-bg); --color-focus-ring:#fff; --color-surface-sunken:#3a3f3c; --color-ink-muted:#c4c9c6; --color-bg:var(--color-inverse-bg); }
+[data-surface="feature"] { --b-gap:var(--color-feature); --color-focus-ring:#fff; --color-surface-sunken:#4b5751; --color-ink-muted:#d8ddda; --color-bg:var(--color-feature); }
+[data-surface="photo"]   { --b-gap:#6d6153; --color-focus-ring:#fff; --color-bg:#6d6153; }
+.stage[data-surface="card"] { background:#fff; }
+.stage:is([data-surface="dark"], [data-surface="feature"]) { background:var(--color-bg); color:#fff; }
+.stage[data-surface="photo"], .cmp [data-surface="photo"] > div { color:#fff;
+  background: radial-gradient(60% 80% at 78% 18%, #f1d9b0 0, #c79d6b 30%, transparent 60%), radial-gradient(90% 70% at 10% 100%, #3b2f25 0, transparent 70%),
+              linear-gradient(160deg, #a58867 0%, #6d6153 45%, #2f2924 100%); }
+.bar { display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:space-between; padding:12px 16px; border-top:1px solid var(--ui-rule); }
+.bar .read { margin:0; font:500 12px/1.5 ui-monospace, Menlo, monospace; color:var(--ui-muted); }
+.bar .read b { color:var(--ui-ink); font-weight:600; }
+.bar .read .bad { color:var(--ui-bad); }
+.cmp-h { display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:4px 12px; padding:16px 16px 0; }
+.cmp-h h3 { margin:0; font:600 16px/1.3 ui-sans-serif, system-ui, sans-serif; }
+.cmp-h span { font-size:14px; color:var(--ui-muted); }
+.cmp { display:grid; grid-template-columns:repeat(auto-fill, minmax(168px, 1fr)); gap:1px; background:var(--ui-rule); margin-top:12px; border-top:1px solid var(--ui-rule); }
+.cmp figure { margin:0; display:grid; grid-template-rows:1fr auto; min-height:136px; cursor:pointer; background:var(--ui-card); }
+.cmp figure > div { display:grid; place-items:center; padding:24px 12px; background:var(--color-bg); color:var(--color-text); font-family:var(--font-sans); }
+.cmp figcaption { padding:8px 12px; font:500 12px/1.3 ui-monospace, Menlo, monospace; color:var(--ui-muted); display:flex; justify-content:space-between; gap:8px; }
+.cmp figure.on figcaption { color:var(--ui-ink); font-weight:700; }
+.cmp figure[data-surface="card"] > div { background:#fff; }
+.cmp figure:is([data-surface="dark"], [data-surface="feature"]) > div { color:#fff; }
+.cmp figure .btn { --b-h:44px; --b-px:16px; --b-pi:12px; }
+
+.ctl { display:grid; }
+.layer { padding:16px; border-top:1px solid var(--ui-rule); display:grid; gap:8px; }
+#layers > .layer:first-child { border-top:1px solid var(--ui-rule); }
+.ctl > .layer:first-child { border-top:0; }
+.layer legend, .layer .lh { padding:0; display:flex; gap:8px; align-items:baseline; justify-content:space-between; width:100%; }
+.layer legend { float:left; }
+.layer legend + * { clear:both; }
+.layer legend b, .layer .lh b { font:600 16px/1.3 ui-sans-serif, system-ui, sans-serif; }
+.layer legend span, .layer .lh span { font:500 12px/1.3 ui-monospace, Menlo, monospace; color:var(--ui-muted); }
+.layer p { margin:0; max-width:52ch; font-size:14px; line-height:1.5; color:var(--ui-muted); text-wrap:pretty; }
+fieldset.layer { border:0; border-top:1px solid var(--ui-rule); margin:0; min-width:0; }
+.layer .cmpbtn { justify-self:start; font:500 14px/1 ui-sans-serif, system-ui, sans-serif; min-height:44px; padding:0 14px; border-radius:999px; border:0; background:var(--ui-tag); color:var(--ui-ink); cursor:pointer; }
+.layer .cmpbtn[aria-pressed="true"] { background:var(--ui-sel); color:var(--ui-on-sel); }
+.layer.now { background:color-mix(in srgb, var(--ui-tag) 55%, transparent); }
+.text input { font:inherit; font-size:16px; min-height:44px; border-radius:8px; border:1px solid var(--ui-rule); background:var(--ui-card); color:var(--ui-ink); padding:0 12px; width:100%; max-width:320px; }
+.cust { display:none; flex-wrap:wrap; gap:8px 16px; align-items:center; }
+.cust.on { display:flex; }
+.cust label { display:inline-flex; gap:8px; align-items:center; font-size:14px; color:var(--ui-muted); min-height:44px; }
+.cust input[type=color] { width:44px; height:44px; padding:0; border:1px solid var(--ui-rule); border-radius:8px; background:none; }
+.cust select { font:inherit; font-size:14px; min-height:44px; border-radius:8px; border:1px solid var(--ui-rule); background:var(--ui-card); color:var(--ui-ink); padding:0 8px; }
+pre { margin:0; padding:16px; border-radius:8px; background:var(--ui-tag); font:12px/1.6 ui-monospace, Menlo, monospace; white-space:pre-wrap; word-break:break-word; color:var(--ui-ink); }
+.copy, .use { font:500 14px/1 ui-sans-serif, system-ui, sans-serif; min-height:44px; padding:0 16px; border-radius:999px; border:0; cursor:pointer; justify-self:start; }
+.copy { background:var(--ui-sel); color:var(--ui-on-sel); }
+.use { background:transparent; color:var(--ui-ink); box-shadow:inset 0 0 0 1px var(--ui-rule); }
+
+/* presets */
+.pres { display:grid; grid-template-columns:repeat(auto-fill, minmax(320px, 1fr)); gap:16px; }
+.pre { background:var(--ui-card); border-radius:16px; box-shadow:0 0 0 1px var(--ui-rule); overflow:hidden; display:grid; grid-template-rows:auto 1fr auto; }
+.pre .sw { background:var(--color-bg); color:var(--color-text); font-family:var(--font-sans); min-height:128px; display:grid; place-items:center; padding:24px 16px; }
+.pre .sw[data-surface="dark"] { background:var(--color-bg); color:#fff; }
+.pre .tx { padding:16px; display:grid; gap:6px; align-content:start; }
+.pre h3 { margin:0; font:600 16px/1.3 ui-sans-serif, system-ui, sans-serif; }
+.pre p { margin:0; font-size:14px; line-height:1.5; color:var(--ui-muted); text-wrap:pretty; }
+.pre .ft { padding:12px 16px; border-top:1px solid var(--ui-rule); display:flex; gap:8px; align-items:center; justify-content:space-between; }
+.pre .ft a { font-size:14px; color:var(--ui-muted); min-height:44px; display:inline-flex; align-items:center; }
+
+/* catalogue */
+.tally { display:grid; grid-template-columns:repeat(auto-fill, minmax(232px, 1fr)); gap:16px; margin-bottom:24px; }
+.tally > div { background:var(--ui-card); border-radius:12px; box-shadow:0 0 0 1px var(--ui-rule); padding:16px; }
+.tally h3 { margin:0 0 8px; font:600 14px/1.3 ui-sans-serif, system-ui, sans-serif; }
+.tally ol { margin:0; padding:0; list-style:none; display:grid; gap:8px; font:500 12px/1.4 ui-monospace, Menlo, monospace; color:var(--ui-muted); }
+.tally li { display:grid; grid-template-columns:1fr auto; gap:2px 8px; align-items:center; }
+.tally li i { display:block; height:4px; border-radius:2px; background:var(--ui-ink); grid-column:1 / -1; }
+.cat { display:grid; grid-template-columns:repeat(auto-fill, minmax(288px, 1fr)); gap:16px; }
+.it { background:var(--ui-card); border-radius:12px; box-shadow:0 0 0 1px var(--ui-rule); overflow:hidden; display:grid; grid-template-rows:auto 1fr; }
+.it .shots { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--ui-rule); }
+.it .shots figure { margin:0; background:#fff; display:grid; place-items:center; min-height:88px; padding:22px 8px 8px; position:relative; }
+.it .shots img { max-width:100%; height:auto; display:block; }
+.it .shots figcaption { position:absolute; left:6px; top:5px; font:600 12px/1 ui-monospace, Menlo, monospace; letter-spacing:.06em; text-transform:uppercase; color:#5b5b63; }
+.it .tx { padding:12px 14px 14px; display:grid; gap:8px; align-content:start; }
+.it h3 { margin:0; font:600 16px/1.3 ui-sans-serif, system-ui, sans-serif; display:flex; flex-wrap:wrap; justify-content:space-between; gap:2px 8px; }
+.it .lbl, .tally .lbl { color:var(--ui-muted); font-weight:500; font-size:14px; }
+.it h3 a { display:inline-block; padding-block:4px; }
+.tags { display:flex; flex-wrap:wrap; gap:4px; margin:0; padding:0; list-style:none; }
+.tags li { font:500 12px/1 ui-monospace, Menlo, monospace; padding:4px 8px; border-radius:4px; background:var(--ui-tag); color:var(--ui-muted); }
+.tags li b { color:var(--ui-ink); font-weight:600; }
+.filters { margin-bottom:16px; }
+.notes { padding-block:64px 96px; display:grid; gap:8px; max-width:52ch; }
+.notes h2 { font:600 20px/1.3 ui-sans-serif, system-ui, sans-serif; margin:16px 0 0; }
+.notes ul { margin:0; padding-left:20px; display:grid; gap:6px; }
+.notes p, .notes li { margin:0; font-size:16px; color:var(--ui-muted); text-wrap:pretty; }
+.notes code { font:14px/1.4 ui-monospace, Menlo, monospace; overflow-wrap:anywhere; }
+@media (forced-colors: active) { .chips label:has(input:checked), .chips button[aria-pressed="true"], .layer .cmpbtn[aria-pressed="true"] { outline:2px solid Highlight; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#lab">Skip to the lab</a>
+<header class="top wrap">
+  <p class="kicker">Studio library · Components</p>
+  <h1>Button lab</h1>
+  <p class="lede">A button is nine separate decisions. Each layer below is set on its own and works with every other, in whatever colours and fonts the client has. Start from a preset measured off a real site, or press “Compare” on any layer to see all of its options side by side.</p>
+</header>
+
+<main class="wrap" id="main">
+  <section class="lab" id="lab" tabindex="-1" aria-label="Lab">
+    <div class="view">
+      <div class="panel">
+        <div class="stage" id="stage" data-surface="page"></div>
+        <div class="bar">
+          <div class="chips" id="surf" role="group" aria-label="Background"></div>
+          <p class="read" id="read" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="cmp-h"><h3 id="cmp-t">Compare</h3><span id="cmp-n"></span></div>
+        <div class="cmp" id="cmp"></div>
+      </div>
+    </div>
+    <div class="panel ctl" id="ctl">
+      <div class="layer">
+        <div class="lh"><b>Theme</b><span>colours, fonts, label</span></div>
+        <div class="chips" id="theme" role="group" aria-label="Theme"></div>
+        <div class="cust" id="cust">
+          <label>Main <input type="color" id="c-primary" value="#d8c48f"></label>
+          <label>Feature <input type="color" id="c-feature" value="#2d3a33"></label>
+          <label>Text <input type="color" id="c-ink" value="#161513"></label>
+          <label>Fonts <select id="c-font"></select></label>
+        </div>
+        <label class="text"><input type="text" id="label" value="Get a quote" aria-label="Button label"></label>
+      </div>
+      <div id="layers"></div>
+      <div class="layer">
+        <div class="lh"><b>For the build</b><span>paste into a section</span></div>
+        <pre id="code"></pre>
+        <button type="button" class="copy" id="copy">Copy</button>
+      </div>
+    </div>
+  </section>
+
+  <h2 class="g" id="presets">Presets · from real sites</h2>
+  <p class="gl">Each preset is one real button, measured in the browser and rebuilt from the nine layers, then shown in this theme’s colours, not the brand’s. “Use” loads it into the lab so you can change one layer at a time.</p>
+  <div class="pres" id="pres"></div>
+
+  <h2 class="g" id="catalogue">Catalogue · what real buttons are made of</h2>
+  <p class="gl" id="cat-lede">The main call to action on each site, measured at 1440 px wide: computed radius, fill, stroke, shadow, type and icon, at rest and on hover.</p>
+  <div class="tally" id="tally"></div>
+  <div class="chips filters" id="cat-f" role="group" aria-label="Filter the catalogue"></div>
+  <div class="cat" id="cat"></div>
+
+  <section class="notes" aria-labelledby="n-h">
+    <h2 id="n-h">Guardrails (apply to every mix)</h2>
+    <ul>
+      <li>Label contrast at least 4.5:1 at the lightest and darkest point of the fill (WCAG 2.2 SC 1.4.3). The readout under the button checks it.</li>
+      <li>An edge against the background is not required when the label shows the button is there (WCAG 1.4.11, Understanding, Figure 1). The readout flags when the fill nearly vanishes, so you can add a stroke.</li>
+      <li>Height at least 44 px on touch; compact is 40 px with a mouse and grows to 44 px on touch screens (the WCAG 2.5.8 floor is 24 px).</li>
+      <li>Focus: a 2 px ring 2 px out, keyboard only. With the offset or double stroke it moves out to 8 px so it never sits on a stroke.</li>
+      <li>Hover only with a mouse or trackpad; a press shows within 100 ms and holds 90 ms; sliding off cancels (WCAG 2.5.2).</li>
+      <li>Windows high contrast: shadows and gradients drop out, so every button gets a real border. Reduced motion: colour changes stay, movement goes.</li>
+    </ul>
+    <h2>Where it comes from</h2>
+    <p>The catalogue, the counts per layer and every rule's source are in <code>studio/library/components/buttons/RESEARCH.md</code>.</p>
+  </section>
+</main>
+
+<!--INLINE-JS:buttons.js-->
+<!--INLINE-JS:catalogue.js-->
+<script>
+(() => {
+  const $ = s => document.querySelector(s);
+  const root = document.documentElement;
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+
+  /* ---------- Layers: what each one is for, and its options ---------- */
+  const LAYERS = [
+    { key:'shape', title:'Shape', why:'The outline says “one object you can press”. Rounder reads softer and more clickable; sharper reads formal. Match the logo and the card corners.', opts:[
+      ['square','Square','0 px'], ['sharp','Sharp','4 px'], ['soft','Soft','8 px'], ['round','Round','12 px'], ['pill','Pill','fully round'],
+      ['squircle','Squircle','superellipse, Chrome 139+'], ['cut','Cut','bevelled corners, Chrome 139+'], ['tab','Tab','one tight corner'] ] },
+    { key:'fill', title:'Fill', why:'The face carries the colour that marks the main action. Light or texture on top must keep the label readable at its lightest point.', opts:[
+      ['solid','Solid','one colour'], ['tone','Tone','lighter at the top'], ['radial','Radial','light from above'], ['spot','Spot','light in one corner'],
+      ['duo','Duo','two hues, diagonal'], ['mesh','Mesh','two soft hue blobs'], ['conic','Conic','light swings round'], ['shapes','Shapes','two hard circles'],
+      ['lines','Lines','fine diagonal hatch'], ['dots','Dots','dot grid'], ['grain','Grain','noise over a tone'],
+      ['ink','Ink','the text colour, not the brand'], ['tint','Tint','10% of the text colour'], ['glass','Glass','tint plus blur'], ['ghost','Ghost','no fill'] ] },
+    { key:'stroke', title:'Stroke', why:'The edge separates the face from what is behind it. Needed when the fill is close to the background; layered lines read as a lit edge.', opts:[
+      ['none','None','no edge'], ['hair','Hairline','1 px inside, faint'], ['line','Line','1.5 px inside, full'], ['edge','Edge','1 px darker, outside'],
+      ['bevel','Bevel','light top, dark bottom, rim'], ['inner','Inner','rim plus a light line inside'], ['gradient','Gradient','light rim fading down'],
+      ['double','Double','ring with a gap'], ['offset','Offset','second outline 5 px out'], ['dashed','Dashed','1.5 px dashes'] ] },
+    { key:'depth', title:'Depth', why:'A shadow says it sits above the page and can be pushed: 3-D is one of the strongest press cues (NN/g).', opts:[
+      ['flat','Flat','none'], ['soft','Soft','contact shadow'], ['layered','Layered','five stacked layers'], ['lifted','Lifted','long, low shadow'],
+      ['glow','Glow','shadow in the button colour'], ['ledge','Ledge','4 px solid base'], ['hard','Hard','4 px offset, no blur'], ['block','Grey block','6 px soft grey offset'] ] },
+    { key:'type', title:'Type', why:'The label is the promise. Weight and case set the voice before anyone reads the words.', opts:[
+      ['medium','Medium','500'], ['semibold','Semibold','600'], ['bold','Bold','700'], ['caps','Caps','600, 12 px, +8% tracking'], ['mono','Mono','system mono 500'], ['monocaps','Mono caps','system mono, caps, +8%'], ['serif','Serif italic','theme serif'] ] },
+    { key:'size', title:'Size', why:'Height sets importance and how easy it is to hit; side room follows the height.', opts:[
+      ['compact','Compact','40 px (44 on touch)'], ['regular','Regular','48 px'], ['large','Large','56 px'], ['wide','Wide','56 px, extra side room'] ] },
+    { key:'icon', title:'Icon', why:'An arrow says “this goes somewhere”; a leading icon says what kind of action. The icon side gets less padding so it looks even.', opts:[
+      ['none','None','label only'], ['arrow','Arrow right','after the label'], ['upright','Arrow up-right','leaves for somewhere'], ['lead','Leading','phone icon before'],
+      ['chip','Chip','arrow in its own shape'], ['split','Split','arrow in its own segment'] ] },
+    { key:'hover', title:'Hover', why:'Mouse only. It confirms the pointer is on target before the click. Every hover except "none" also lays a 9% state layer.', opts:[
+      ['state','State layer','9% of the label colour'], ['lift','Lift','up 2 px, shadow grows'], ['glow','Glow','soft ring in its colour'], ['nudge','Nudge','icon moves 3 px'],
+      ['edge','Edge','a line appears'], ['wipe','Wipe','label colour fills up'], ['roll','Roll','label rolls up'], ['stack','Stack','layers slide out behind'], ['pop','Pop','steps off a hard shadow'], ['dither','Dither','dot texture appears'], ['none','None','cursor only'] ] },
+    { key:'press', title:'Press', why:'It confirms the press landed, within 100 ms. Every press also lays a 15% state layer.', opts:[
+      ['state','State layer','20%'], ['scale','Scale','to 97%'], ['sink','Sink','down 1 px, shadow off'], ['ledge','Ledge','drops onto its base'], ['deboss','Deboss','inner shadow'] ] }
+  ];
+  const DEFAULT = { shape:'pill', fill:'solid', stroke:'none', depth:'soft', type:'semibold', size:'regular', icon:'arrow', hover:'state', press:'scale' };
+  const pick = { ...DEFAULT };
+  let surface = 'page', comparing = 'fill', label = 'Get a quote';
+
+  /* ---------- Icons ---------- */
+  const ICON = {
+    arrow:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+    upright:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>',
+    phone:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>'
+  };
+  const inner = (p, text) => {
+    const lbl = p.hover === 'roll' ? `<span class="btn-lbl"><span>${esc(text)}</span><span aria-hidden="true">${esc(text)}</span></span>` : `<span>${esc(text)}</span>`;
+    switch (p.icon) {
+      case 'arrow': return lbl + ICON.arrow;
+      case 'upright': return lbl + ICON.upright;
+      case 'lead': return ICON.phone + lbl;
+      case 'chip': return lbl + `<span class="btn-chip" aria-hidden="true">${ICON.arrow}</span>`;
+      case 'split': return lbl + `<span class="btn-split" aria-hidden="true">${ICON.arrow}</span>`;
+      default: return lbl;
+    }
+  };
+  const attrs = p => LAYERS.filter(l => l.key !== 'icon').map(l => `data-${l.key}="${p[l.key]}"`).join(' ');
+  const btn = (p, text = label, extra = '') => `<a class="btn" href="#lab" ${attrs(p)}${extra}>${inner(p, text)}</a>`;
+
+  /* ---------- Theme (sample themes are made up, not any client's) ---------- */
+  const FONTS = {
+    system:  { name:'System', sans:'ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif', serif:'Georgia, serif' },
+    figtree: { name:'Figtree + Newsreader', sans:'"Figtree", ui-sans-serif, system-ui, sans-serif', serif:'"Newsreader", Georgia, serif' },
+    dm:      { name:'DM Sans + Fraunces', sans:'"DM Sans", ui-sans-serif, system-ui, sans-serif', serif:'"Fraunces", Georgia, serif' },
+    inter:   { name:'Inter Tight + Instrument Serif', sans:'"Inter Tight", ui-sans-serif, system-ui, sans-serif', serif:'"Instrument Serif", Georgia, serif' }
+  };
+  const THEMES = {
+    neutral: { name:'Neutral', primary:'#d8c48f', feature:'#2d3a33', ink:'#161513', font:'system' },
+    harbour: { name:'Harbour', primary:'#f2b33d', feature:'#1f4e79', ink:'#0f1720', font:'figtree' },
+    timber:  { name:'Timber',  primary:'#b8452f', feature:'#283d3b', ink:'#1a1a17', font:'dm' },
+    slate:   { name:'Slate',   primary:'#16181d', feature:'#3d4a5c', ink:'#16181d', font:'inter' },
+    custom:  { name:'Custom' }
+  };
+  let theme = THEMES.timber;
+
+  /* Colour maths: sRGB, WCAG luminance, OKLCH, to predict the gradient stops the CSS mixes. */
+  const hex2 = h => { h = h.replace('#',''); return [0,2,4].map(i => parseInt(h.slice(i,i+2),16)/255); };
+  const lin = c => c <= .04045 ? c/12.92 : ((c+.055)/1.055)**2.4;
+  const gam = c => c <= .0031308 ? 12.92*c : 1.055*c**(1/2.4)-.055;
+  const lum = rgb => { const [r,g,b] = rgb.map(lin); return .2126*r + .7152*g + .0722*b; };
+  const cr = (a,b) => { const [x,y] = [lum(a),lum(b)].sort((p,q) => q-p); return (x+.05)/(y+.05); };
+  const toLab = rgb => { const [r,g,b] = rgb.map(lin);
+    const l = Math.cbrt(.4122214708*r+.5363325363*g+.0514459929*b), m = Math.cbrt(.2119034982*r+.6806995451*g+.1073969566*b), s = Math.cbrt(.0883024619*r+.2817188376*g+.6299787005*b);
+    return [.2104542553*l+.793617785*m-.0040720468*s, 1.9779984951*l-2.428592205*m+.4505937099*s, .0259040371*l+.7827717662*m-.808675766*s]; };
+  const fromLab = ([L,A,B]) => { const l = (L+.3963377774*A+.2158037573*B)**3, m = (L-.1055613458*A-.0638541728*B)**3, s = (L-.0894841775*A-1.291485548*B)**3;
+    return [4.0767416621*l-3.3077115913*m+.2309699292*s, -1.2684380046*l+2.6097574011*m-.3413193965*s, -.0041960863*l-.7034186147*m+1.707614701*s].map(c => Math.min(1, Math.max(0, gam(c)))); };
+  const toLch = rgb => { const [L,A,B] = toLab(rgb); return [L, Math.hypot(A,B), Math.atan2(B,A)]; };
+  const fromLch = ([L,C,h]) => fromLab([L, C*Math.cos(h), C*Math.sin(h)]);
+  const toward = (rgb, L2, k) => { const [L,C,h] = toLch(rgb); return fromLch([L*(1-k)+L2*k, C*(1-k), h]); };
+  const turn = (rgb, dL, dh) => { const [L,C,h] = toLch(rgb); return fromLch([L+dL, C, h + dh*Math.PI/180]); };
+  const mixA = (fg, bg, a) => fg.map((c,i) => c*a + bg[i]*(1-a));
+
+  const applyTheme = t => {
+    theme = t; const s = root.style, P = hex2(t.primary), I = hex2(t.ink);
+    const onP = cr(P, I) >= cr(P, [1,1,1]) ? t.ink : '#ffffff';
+    s.setProperty('--color-primary', t.primary); s.setProperty('--color-on-primary', onP);
+    s.setProperty('--color-feature', t.feature); s.setProperty('--color-ink', t.ink);
+    s.setProperty('--color-inverse-bg', `color-mix(in srgb, ${t.ink}, ${t.feature} 18%)`);
+    s.setProperty('--color-focus-ring', `color-mix(in srgb, ${t.feature}, #000 30%)`);
+    const f = FONTS[t.font]; s.setProperty('--font-sans', f.sans); s.setProperty('--font-serif', f.serif);
+    theme.onP = onP;
+    /* Contrast-locked light: the most the gradient may lighten (or darken) the face before the label drops under 4.6:1. */
+    const O = hex2(onP), most = f => { let k = 0; for (let t = 0; t <= .24; t += .01) { if (cr(f(t), O) >= 4.6) k = t; else break; } return k; };
+    const P2 = P, hiK = most(t => toward(P2, 1, t)), loK = most(t => toward(P, 0, t));
+    let meshL = 0; for (let d = 0; d <= .08; d += .01) { if (cr(turn(P, d, 50), O) >= 4.6 && cr(turn(P, -d, -40), O) >= 4.6) meshL = d; else break; }
+    theme.hiK = hiK; theme.loK = loK; theme.meshL = meshL;
+    s.setProperty('--b-hi-k', Math.round(hiK * 100) + '%'); s.setProperty('--b-lo-k', Math.round(loK * 100) + '%');
+    s.setProperty('--b-mesh-l', meshL.toFixed(2)); s.setProperty('--b-mesh-d', meshL.toFixed(2));
+  };
+
+  /* ---------- Surfaces ---------- */
+  const SURF = [['page','Page'],['card','White card'],['dark','Dark'],['feature','Feature colour'],['photo','Photo']];
+  const surfInk = k => (k === 'page' || k === 'card') ? hex2(theme.ink) : [1,1,1];
+  const surfRGB = k => ({ page:hex2('#f6f5f2'), card:[1,1,1], dark:mixA(hex2(theme.feature), hex2(theme.ink), .18), feature:hex2(theme.feature), photo:hex2('#6d6153') })[k];
+
+  /* ---------- Guardrail readout ---------- */
+  const ONSURF = ['tint','ghost','glass'];
+  const readout = () => {
+    const P = hex2(theme.primary), O = hex2(theme.onP), S = surfRGB(surface);
+    let stops, ink = O, note = '';
+    const hi = toward(P, 1, theme.hiK), lo = toward(P, 0, theme.loK);
+    switch (pick.fill) {
+      case 'tone': case 'radial': stops = [hi, P, toward(P, 0, theme.loK / 2)]; break;
+      case 'grain': stops = [P, toward(P, 0, theme.loK / 2)]; break;
+      case 'spot': stops = [mixA(hi, P, .85), P]; break;
+      case 'conic': case 'shapes': stops = [hi, P, lo]; break;
+      case 'duo': stops = [P, turn(P, 0, 48)]; break;
+      case 'mesh': stops = [turn(P, theme.meshL, 50), P, turn(P, -theme.meshL, -40)]; break;
+      case 'ink': stops = [hex2(theme.ink)]; ink = [1,1,1]; break;
+      case 'tint': case 'glass': ink = surfInk(surface); stops = [mixA(ink, S, pick.fill === 'tint' ? .10 : .14)]; if (surface === 'photo') note = ' (photo: check the brightest part by eye)'; break;
+      case 'ghost': ink = surfInk(surface); stops = [S]; if (surface === 'photo') note = ' (photo: check the brightest part by eye)'; break;
+      default: stops = [P];
+    }
+    const worst = Math.min(...stops.map(c => cr(c, ink)));
+    const face = ONSURF.includes(pick.fill) ? null : (pick.fill === 'ink' ? hex2(theme.ink) : P);
+    const edgeR = face ? cr(face, S) : null;
+    const edged = !['none','hair'].includes(pick.stroke) || ['hard','ledge','glow','lifted'].includes(pick.depth);
+    const h = { compact:40, regular:48, large:56, wide:56 }[pick.size];
+    const weak = edgeR !== null && edgeR < 1.5 && !edged;
+    $('#read').innerHTML = [
+      `Label <b class="${worst < 4.5 ? 'bad' : ''}">${worst.toFixed(1)}:1</b> ${worst < 4.5 ? 'fails AA at its weakest point' : 'at its weakest point'}${note}`,
+      edgeR === null ? 'Edge: takes the surface colour' : `Edge <b class="${weak ? 'bad' : ''}">${edgeR.toFixed(1)}:1</b>${weak ? ', nearly vanishes here: add a stroke' : ''}`,
+      `Height <b>${h} px</b>${h < 44 ? ', 44 on touch' : ''}`
+    ].join(' · ');
+  };
+
+  /* ---------- Render ---------- */
+  const render = () => {
+    const st = $('#stage'); st.dataset.surface = surface;
+    st.innerHTML = btn(pick) + btn({ ...pick, fill:'ghost', stroke:'line', depth:'flat', icon:'none' }, 'See our work');
+    const L = LAYERS.find(l => l.key === comparing);
+    $('#cmp-t').textContent = 'Compare: ' + L.title;
+    $('#cmp-n').textContent = `${L.opts.length} options, the other eight layers held. Tap one to choose it.`;
+    $('#cmp').innerHTML = L.opts.map(([id, name]) => `<figure class="${pick[comparing] === id ? 'on' : ''}" data-surface="${surface}">
+      <div>${btn({ ...pick, [comparing]: id }, label, ' tabindex="-1" aria-hidden="true"')}</div><figcaption><span>${esc(name)}</span><span>${pick[comparing] === id ? 'chosen' : ''}</span></figcaption></figure>`).join('');
+    document.querySelectorAll('.layer[data-key]').forEach(el => el.classList.toggle('now', el.dataset.key === comparing));
+    document.querySelectorAll('.cmpbtn').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.key === comparing)));
+    LAYERS.forEach(l => { const r = document.querySelector(`input[name="${l.key}"][value="${pick[l.key]}"]`); if (r) r.checked = true; });
+    $('#code').textContent = btn(pick).replace('href="#lab"', 'href="/quote"').replace(/ data-/g, '\n   data-').replace('"><', '">\n  <');
+    readout();
+    try { localStorage.setItem('btnlab', JSON.stringify(pick)); } catch (e) {}
+  };
+
+  /* ---------- Controls ---------- */
+  $('#layers').innerHTML = LAYERS.map(l => `<fieldset class="layer" data-key="${l.key}">
+      <legend><b>${l.title}</b><span>${l.opts.length} options</span></legend>
+      <p>${l.why}</p>
+      <div class="chips">${l.opts.map(([id, name, spec]) => `<label title="${esc(spec)}"><input type="radio" name="${l.key}" value="${id}">${esc(name)}</label>`).join('')}</div>
+      <button type="button" class="cmpbtn" data-key="${l.key}" aria-pressed="false">Compare all ${l.opts.length}</button>
+    </fieldset>`).join('');
+  $('#layers').addEventListener('change', e => { if (e.target.name) { pick[e.target.name] = e.target.value; comparing = e.target.name; render(); } });
+  $('#layers').addEventListener('click', e => { const b = e.target.closest('.cmpbtn'); if (b) { comparing = b.dataset.key; render(); if (innerWidth < 1024) $('#cmp').scrollIntoView({ block:'nearest' }); } });
+  $('#cmp').addEventListener('click', e => { e.preventDefault(); const f = e.target.closest('figure'); if (!f) return;
+    const i = [...f.parentNode.children].indexOf(f); pick[comparing] = LAYERS.find(l => l.key === comparing).opts[i][0]; render(); });
+  $('#stage').addEventListener('click', e => { if (e.target.closest('.btn')) e.preventDefault(); });
+
+  $('#surf').innerHTML = SURF.map(([k, n]) => `<button type="button" data-v="${k}" aria-pressed="${k === surface}">${n}</button>`).join('');
+  $('#surf').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; surface = b.dataset.v;
+    $('#surf').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); render(); });
+
+  $('#theme').innerHTML = Object.entries(THEMES).map(([k, t]) => `<button type="button" data-v="${k}" aria-pressed="${k === 'timber'}">${t.name}</button>`).join('');
+  $('#c-font').innerHTML = Object.entries(FONTS).map(([k, f]) => `<option value="${k}">${f.name}</option>`).join('');
+  const custom = () => ({ name:'Custom', primary:$('#c-primary').value, feature:$('#c-feature').value, ink:$('#c-ink').value, font:$('#c-font').value });
+  $('#theme').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+    $('#theme').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    $('#cust').classList.toggle('on', b.dataset.v === 'custom'); applyTheme(b.dataset.v === 'custom' ? custom() : THEMES[b.dataset.v]); render(); });
+  ['c-primary','c-feature','c-ink','c-font'].forEach(id => document.getElementById(id).addEventListener('input', () => { applyTheme(custom()); render(); }));
+  $('#label').addEventListener('input', e => { label = e.target.value.trim() || 'Get a quote'; render(); });
+  $('#copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText($('#code').textContent); $('#copy').textContent = 'Copied'; setTimeout(() => { $('#copy').textContent = 'Copy'; }, 1400); } catch (e) {} });
+
+  /* ---------- Presets and catalogue (data in catalogue.js) ---------- */
+  const CAT = window.BTN_CATALOGUE || { presets:[], items:[], tally:{} };
+  $('#pres').innerHTML = CAT.presets.map((p, i) => `<article class="pre">
+      <div class="sw" data-surface="${p.dark ? 'dark' : 'page'}">${btn({ ...DEFAULT, ...p.layers }, p.label || 'Get a quote', ' tabindex="-1" aria-hidden="true"')}</div>
+      <div class="tx"><h3>${esc(p.name)}</h3><p>${esc(p.why)}</p></div>
+      <div class="ft"><a href="${esc(p.url)}" rel="noopener" target="_blank">From ${esc(p.from)}</a><button type="button" class="use" data-i="${i}">Use</button></div>
+    </article>`).join('');
+  $('#pres').addEventListener('click', e => { if (e.target.closest('.sw .btn')) e.preventDefault(); const b = e.target.closest('.use'); if (!b) return;
+    const p = CAT.presets[b.dataset.i]; Object.assign(pick, DEFAULT, p.layers); surface = p.dark ? 'dark' : 'page';
+    $('#surf').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.v === surface)));
+    render(); $('#lab').scrollIntoView({ behavior:'smooth', block:'start' }); $('#lab').focus({ preventScroll:true }); });
+
+  $('#tally').innerHTML = Object.entries(CAT.tally || {}).map(([k, rows]) => { const n = rows.reduce((a, r) => a + r[1], 0);
+    return `<div><h3>${esc(k)} <span class="lbl">${n} buttons</span></h3><ol>${rows.map(([name, c]) => `<li><span>${esc(name)}</span><span>${c}</span><i style="width:${Math.round(100*c/n)}%"></i></li>`).join('')}</ol></div>`; }).join('');
+  const drawCat = f => {
+    const IM = window.BTN_IMGS || {};   /* crops are added to the published preview only; the repository keeps links and measurements */
+    $('#cat').innerHTML = CAT.items.filter(it => !f || it.by === f || it.tags.some(t => t[1].split(' ')[0] === f || t[1] === f)).map(it => `<article class="it">
+      ${IM[it.id] ? `<div class="shots"><figure><img src="${IM[it.id][0]}" alt="${esc(it.from)} button at rest" loading="lazy"><figcaption>Rest</figcaption></figure><figure><img src="${IM[it.id][1]}" alt="${esc(it.from)} button on hover" loading="lazy"><figcaption>Hover</figcaption></figure></div>` : ''}
+      <div class="tx"><h3><a href="${esc(it.url)}" rel="noopener" target="_blank">${esc(it.from)}</a><span class="lbl">“${esc(it.text)}”</span></h3>
+      <ul class="tags">${it.tags.map(([k, v]) => `<li>${esc(k)} <b>${esc(v)}</b></li>`).join('')}</ul></div></article>`).join('');
+  };
+  const FILTERS = ['all', ...(CAT.filters || [])];
+  $('#cat-f').innerHTML = FILTERS.map(v => `<button type="button" data-v="${esc(v)}" aria-pressed="${v === 'all'}">${v === 'all' ? 'All' : esc(v)}</button>`).join('');
+  $('#cat-f').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; $('#cat-f').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); drawCat(b.dataset.v === 'all' ? null : b.dataset.v); });
+  if (CAT.lede) $('#cat-lede').textContent = CAT.lede;
+  drawCat(null);
+
+  try { const saved = JSON.parse(localStorage.getItem('btnlab') || '{}'); LAYERS.forEach(l => { if (saved[l.key] && l.opts.some(o => o[0] === saved[l.key])) pick[l.key] = saved[l.key]; }); } catch (e) {}
+  applyTheme(THEMES.timber); render();
+})();
+</script>
+</body>
+</html>

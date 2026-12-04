@@ -1,0 +1,87 @@
+/* ============================================================================================================
+   THEME TEMPLATE. Copy this file into the client's folder (clients/<client>/theme.css), fill every value,
+   delete nothing. Two parts, like the Foundations page in Figma:
+
+     1. Brand  : colours and fonts, below. The client's identity. Role names never change; only values do.
+     2. Skin   : the one line under this box. How every part feels: corners, edges, depth, fills, labels, size,
+                 motion, focus. Copy the same line onto <body> as attributes:
+                 <body data-skin data-shape="round" data-stroke="hair" ...>
+
+   skin: shape=round stroke=hair depth=soft fill=solid type=semibold density=regular motion=smooth focus=ring
+
+   Skin options (see components/skin/index.html to try them, RESEARCH.md beside it for why):
+     shape    square | sharp | soft | round | pill | squircle
+     stroke   none | hair | line | bevel | double
+     depth    flat | soft | layered | lifted | block | hard
+     fill     solid | tone | radial | duo | grain | ink
+     type     medium | semibold | bold | caps | monocaps | mono | serif
+     density  compact | regular | large
+     motion   none | crisp | smooth | spring
+     focus    ring | snug | thick | dashed
+
+   Checks before it ships (tools/check.mjs runs them on a built page):
+     body text 4.5:1 on its surface; large text 3:1; field edges (--color-control-line) 3:1 on the surface;
+     --color-selected 3:1 on white or pick the ink; focus ring 3:1 on every surface it sits on.
+   Same names as the Figma template's variables (Foundations > Colour, Type), so design and code stay one file.
+   ============================================================================================================ */
+/* @import url("https://fonts.googleapis.com/css2?family=...&display=swap");   web fonts, if any, go first */
+:root {
+  /* ---- Type: two families. Sizes, weights and line heights come from tokens/base.css and stay put. ---- */
+  --font-sans: ;                         /* text and interface, e.g. "Inter", system-ui, sans-serif */
+  --font-serif: ;                        /* accent phrase in headings; may be the same as sans */
+
+  /* ---- Page and ink ---- */
+  --color-white: #ffffff;
+  --color-surface-subtle: ;              /* the page background */
+  --color-surface-sunken: ;              /* wells, tracks, hover fills; a step darker than the page */
+  --color-border: ;                      /* decorative lines only (cards, dividers); no contrast rule */
+  --color-control-line: ;                /* field and control edges: 3:1 on white and on the page */
+  --color-ink: ;                         /* text: 4.5:1 on every light surface (aim for 12:1+) */
+  --color-ink-muted: ;                   /* secondary text: 4.5:1 on the page and on sunken */
+  --shadow-rgb: ;                        /* shadow tint as "r g b", usually the ink's hue, e.g. 22 21 19 */
+
+  /* ---- Feature colour: the brand's own colour, used for whole sections (data-surface="field") ---- */
+  --color-feature: ;                     /* white text on it: 4.5:1 */
+  --color-feature-strong: ;              /* a step darker: cards on a feature section, links on light */
+  --color-feature-mid: ;                 /* borders on a feature section */
+  --color-feature-soft: ;                /* links on the dark surface */
+  --color-feature-subtle: ;              /* the palest tint, for quiet highlights */
+  --color-highlight-on-feature: ;        /* the accent phrase on a feature section: 4.5:1 on --color-feature */
+
+  /* ---- Main button: the one action per screen ---- */
+  --color-primary: ;
+  --color-primary-soft: ;                /* lighter step, for fills with light (tone, radial) */
+  --color-primary-hover: ;
+  --color-on-primary: ;                  /* label on the button: 4.5:1 */
+  --b-hi-k: 20%; --b-lo-k: 20%;          /* how far light and shade may move in a gradient fill before the label
+                                            drops under 4.5:1; the button lab computes both for a colour */
+
+  /* ---- Selected: tabs, filter pills, checked boxes, switches. If --color-primary is under 3:1 on white,
+          point these at the feature colour or the ink instead. ---- */
+  --color-selected: var(--color-primary);
+  --color-on-selected: var(--color-on-primary);
+
+  /* ---- Dark surface (data-surface="navy"): footer, dark bands ---- */
+  --color-inverse-bg: ;
+  --color-inverse-surface: ;
+  --color-inverse-muted: ;               /* 4.5:1 on --color-inverse-bg */
+  --color-inverse-text: var(--color-white);
+  --color-inverse-accent: var(--color-feature-soft);
+
+  /* ---- States ---- */
+  --color-error: ;                       /* 4.5:1 on white and on the page */
+  --color-error-on-inverse: ;            /* 4.5:1 on the dark surface */
+  --color-danger: var(--color-error);
+
+  /* ---- Roles: leave as they are; sections only ever read these ---- */
+  --color-bg: var(--color-surface-subtle);
+  --color-surface: var(--color-white);
+  --color-text: var(--color-ink);
+  --color-text-muted: var(--color-ink-muted);
+  --color-accent: var(--color-feature-mid);
+  --color-link: var(--color-feature-strong);
+  --color-focus-ring: var(--color-feature-strong);
+  --color-field: var(--color-feature);
+  --color-on-field: var(--color-white);
+  --color-on-field-accent: var(--color-highlight-on-feature);
+}

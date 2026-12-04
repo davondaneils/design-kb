@@ -1,0 +1,253 @@
+/* Buttons, built from first principles. A button is nine independent layers; each one is set with its own
+   attribute on the button, so any shape works with any fill, stroke, depth, type, size, icon, hover and press:
+
+     <a class="btn" href="/quote" data-shape="pill" data-fill="tone" data-stroke="bevel" data-depth="soft"
+        data-type="semibold" data-size="regular" data-hover="lift" data-press="scale">Get a quote<svg>...</svg></a>
+
+   Colour comes only from the theme: --color-primary and --color-on-primary for a filled button; the "tint",
+   "ghost" and "glass" fills take the surface's own text colour instead, so they work on any background.
+   Every layer writes to its own custom property and the base rule stacks them, which is why they can mix:
+     background-image = state layer, wipe layer, fill layers
+     box-shadow       = inner stroke, outer stroke, depth, hover extra
+     transform        = hover lift + press offset, press scale
+   The catalogue the options come from, and the rules behind the guardrails, are in RESEARCH.md. */
+
+.btn {
+  /* colour roles (a fill may swap them) */
+  --b-bg: var(--color-primary);
+  --b-ink: var(--color-on-primary);
+  /* Light and shade for gradients and edges. A theme sets --b-hi-k and --b-lo-k to the most each can move before the
+     label drops under 4.5:1 (the lab computes them), so light on a dark button never washes the label out. */
+  --b-hi: color-mix(in oklch, var(--b-bg), white var(--b-hi-k, 24%));
+  --b-lo: color-mix(in oklch, var(--b-bg), black var(--b-lo-k, 22%));
+  --b-gap: var(--color-bg);                 /* the colour behind the button, for gapped strokes */
+  --sh: var(--shadow-rgb, 22 21 19);
+  /* geometry */
+  --b-h: 48px; --b-px: 24px; --b-pi: 16px; --b-r: 12px; --b-fs: 1rem;
+  /* layers, empty by default */
+  --b-fill: linear-gradient(transparent, transparent);
+  --b-fill-size: 100% 100%;
+  --b-state: transparent;
+  --b-wipe: var(--b-ink); --b-wipe-h: 0%;
+  --b-stroke-in: 0 0 #0000; --b-stroke-out: 0 0 #0000;
+  --b-depth: 0 0 #0000; --b-extra: 0 0 #0000;
+  --b-hy: 0px; --b-py: 0px; --b-ps: 1;
+  --b-ease: cubic-bezier(.2, 0, 0, 1);       /* fast start, gentle settle */
+
+  position: relative; isolation: isolate; box-sizing: border-box;
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em;
+  min-height: var(--b-h); min-width: var(--b-h); padding: 0 var(--b-px);
+  border: var(--b-bw, 0px) var(--b-bs, solid) var(--b-bc, transparent); border-radius: var(--b-r);
+  background-color: var(--b-bg);
+  background-image: var(--b-tex, linear-gradient(var(--b-state), var(--b-state))), linear-gradient(var(--b-wipe), var(--b-wipe)), var(--b-fill);
+  background-size: var(--b-tex-size, 100% 100%), 100% var(--b-wipe-h), var(--b-fill-size);
+  background-position: 0 0, 0 100%, 0 0;
+  background-repeat: repeat, no-repeat, repeat;
+  box-shadow: var(--b-stroke-in), var(--b-stroke-out), var(--b-depth), var(--b-extra);
+  color: var(--b-ink);
+  font-family: var(--b-font, inherit); font-size: var(--b-fs); font-weight: var(--b-weight, 600); line-height: 1.2;
+  letter-spacing: var(--b-ls, 0); text-transform: var(--b-tt, none); font-style: var(--b-style, normal);
+  text-decoration: none; white-space: nowrap; cursor: pointer;
+  transform: translateY(calc(var(--b-hy) + var(--b-py))) scale(var(--b-ps));
+  transition: background-color 150ms ease-out, background-size 280ms var(--b-ease), box-shadow 150ms ease-out,
+    color 150ms ease-out, transform 160ms var(--b-ease), translate 160ms var(--b-ease);
+  user-select: none; -webkit-user-select: none;
+  -webkit-touch-callout: none;               /* no iOS link menu on a long press (React Aria, Building a Button part 1) */
+  -webkit-tap-highlight-color: transparent;
+}
+.btn > * { position: relative; z-index: 1; }
+.btn svg { width: 1.125em; height: 1.125em; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+  transition: transform 160ms var(--b-ease); }
+.btn[data-type="medium"] svg, .btn[data-type="mono"] svg, .btn[data-type="serif"] svg { stroke-width: 1.75; }   /* icon stroke follows text weight */
+.btn[data-type="bold"] svg { stroke-width: 2.25; }
+
+/* ---------- 1. Shape: the outline of the box ---------- */
+.btn[data-shape="square"]  { --b-r: 0px; }
+.btn[data-shape="sharp"]   { --b-r: 4px; }
+.btn[data-shape="soft"]    { --b-r: 8px; }
+.btn[data-shape="round"]   { --b-r: 12px; }
+.btn[data-shape="pill"]    { --b-r: 999px; }
+.btn[data-shape="tab"]     { border-radius: var(--b-r) var(--b-r) var(--b-r) 3px; }   /* one tight corner, like a speech mark */
+/* Superellipse and bevelled corners use CSS corner-shape (Chrome 139+). Elsewhere they fall back to a round or sharp corner. */
+.btn[data-shape="squircle"] { --b-r: 16px; }
+.btn[data-shape="cut"]      { --b-r: 4px; }
+@supports (corner-shape: squircle) {
+  .btn[data-shape="squircle"] { --b-r: calc(var(--b-h) / 2); corner-shape: squircle; }
+  .btn[data-shape="cut"]      { --b-r: 12px; corner-shape: bevel; }
+}
+
+/* ---------- 2. Fill: what the face is painted with ---------- */
+.btn { --b-lo2: color-mix(in oklch, var(--b-bg), black calc(var(--b-lo-k, 22%) / 2)); }
+/* tone and radial run light at the top and shade at the bottom, so a dark button (no room to lighten) still gets its shape from shade */
+.btn[data-fill="tone"]   { --b-fill: linear-gradient(180deg, var(--b-hi), var(--b-bg) 50%, var(--b-lo2)); }
+.btn[data-fill="duo"]    { --b-fill: linear-gradient(115deg, var(--b-bg) 15%, oklch(from var(--b-bg) l c calc(h + 48))); }
+.btn[data-fill="radial"] { --b-fill: radial-gradient(120% 150% at 50% 0%, var(--b-hi), var(--b-bg) 55%, var(--b-lo2)); }
+.btn[data-fill="spot"]   { --b-fill: radial-gradient(70% 140% at 12% 0%, color-mix(in oklch, var(--b-hi), transparent 15%), transparent 70%); }
+.btn[data-fill="mesh"]   { --b-fill: radial-gradient(60% 120% at 12% 10%, oklch(from var(--b-bg) calc(l + var(--b-mesh-l, .08)) c calc(h + 50)), transparent 70%),
+                                     radial-gradient(70% 140% at 92% 100%, oklch(from var(--b-bg) calc(l - var(--b-mesh-d, .06)) c calc(h - 40)), transparent 70%); }
+.btn[data-fill="conic"]  { --b-fill: conic-gradient(from 210deg at 50% 50%, var(--b-bg), var(--b-hi) 25%, var(--b-bg) 50%, var(--b-lo) 75%, var(--b-bg)); }
+.btn[data-fill="shapes"] { --b-fill: radial-gradient(circle at 92% 130%, var(--b-hi) 0 34%, transparent 34.5%),
+                                     radial-gradient(circle at 4% -60%, var(--b-lo) 0 40%, transparent 40.5%); }
+.btn[data-fill="lines"]  { --b-fill: repeating-linear-gradient(135deg, color-mix(in oklch, var(--b-ink) 6%, transparent) 0 1.5px, transparent 1.5px 7px); }
+.btn[data-fill="dots"]   { --b-fill: radial-gradient(color-mix(in oklch, var(--b-ink) 9%, transparent) 1px, transparent 1.6px); --b-fill-size: 7px 7px; }
+.btn[data-fill="grain"]  { --b-fill: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='0' intercept='.2'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+                                     linear-gradient(180deg, var(--b-bg), var(--b-lo2)); --b-fill-size: 160px 160px, 100% 100%;
+                                     background-blend-mode: normal, normal, soft-light, normal; }   /* the noise only shifts the tone under it */
+/* Fills that take the surface's text colour, so one button works on light, dark and photo backgrounds. */
+.btn[data-fill="tint"]  { --b-bg: color-mix(in oklch, currentColor 10%, transparent); --b-ink: currentColor; color: inherit; }
+.btn[data-fill="ghost"] { --b-bg: transparent; --b-ink: currentColor; color: inherit; }
+.btn[data-fill="glass"] { --b-bg: color-mix(in oklch, currentColor 14%, transparent); --b-ink: currentColor; color: inherit;
+  -webkit-backdrop-filter: blur(12px) saturate(1.5); backdrop-filter: blur(12px) saturate(1.5); }
+.btn[data-fill="ink"]   { --b-bg: var(--color-ink); --b-ink: var(--color-white); }
+.btn:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]) { --b-lo: color-mix(in oklch, currentColor 40%, transparent); --b-hi: color-mix(in oklch, currentColor 6%, transparent); }
+
+/* ---------- 3. Stroke: the edge, one line or several ---------- */
+/* hairline inside, in the label colour: the face never grows */
+.btn[data-stroke="hair"]   { --b-stroke-in: inset 0 0 0 1px color-mix(in oklch, currentColor 22%, transparent); }
+/* a full-strength 1.5 px line in the label colour: the classic outline button */
+.btn[data-stroke="line"]   { --b-stroke-in: inset 0 0 0 1.5px currentColor; }
+/* one darker line outside the face */
+.btn[data-stroke="edge"]   { --b-stroke-out: 0 0 0 1px var(--b-lo); }
+/* three lines that read as a lit edge: light top, dark bottom, dark rim */
+.btn[data-stroke="bevel"]  { --b-stroke-in: inset 0 1px 0 color-mix(in oklch, white 34%, transparent), inset 0 -1px 0 color-mix(in oklch, black 16%, transparent);
+                             --b-stroke-out: 0 0 0 1px var(--b-lo); }
+/* a light line one pixel in from a dark rim: two edges, the inner one a highlight */
+.btn[data-stroke="inner"]  { --b-stroke-in: inset 0 0 0 1px var(--b-lo), inset 0 0 0 2px color-mix(in oklch, white 30%, transparent); }
+/* a ring with a gap: the button, then the page colour, then the line again */
+.btn[data-stroke="double"] { --b-stroke-out: 0 0 0 2px var(--b-gap), 0 0 0 3.5px var(--b-bg); }
+.btn[data-stroke="double"]:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]) { --b-stroke-out: 0 0 0 2px var(--b-gap), 0 0 0 3.5px var(--b-lo); }
+.btn[data-stroke="dashed"] { --b-bw: 1.5px; --b-bs: dashed; --b-bc: color-mix(in oklch, currentColor 55%, transparent); }
+/* a light rim that fades from top to bottom, drawn on a pseudo element with a mask */
+.btn[data-stroke="gradient"]::before { content: ""; position: absolute; inset: 0; z-index: 0; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: linear-gradient(180deg, color-mix(in oklch, white 75%, transparent), color-mix(in oklch, white 0%, transparent) 75%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+.btn[data-stroke="gradient"]:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"])::before {
+  background: linear-gradient(180deg, color-mix(in oklch, currentColor 60%, transparent), color-mix(in oklch, currentColor 10%, transparent)); }
+/* a second outline floating 4 px off the face; its radius is the face's radius plus the gap (nested radius rule) */
+.btn[data-stroke="offset"]::after { content: ""; position: absolute; inset: -5px; z-index: 0; pointer-events: none;
+  border: 1px solid var(--b-bg); border-radius: calc(var(--b-r) + 5px); }
+.btn[data-stroke="offset"]:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"])::after { border-color: var(--b-lo); }
+.btn[data-stroke="offset"][data-shape="tab"]::after { border-radius: calc(var(--b-r) + 5px) calc(var(--b-r) + 5px) calc(var(--b-r) + 5px) 8px; }
+@supports (corner-shape: squircle) { .btn:is([data-stroke="gradient"])::before, .btn[data-stroke="offset"]::after { corner-shape: inherit; } }
+
+/* ---------- 4. Depth: how far it sits off the page ---------- */
+.btn[data-depth="soft"]    { --b-depth: 0 1px 2px rgb(var(--sh) / .14), 0 2px 6px rgb(var(--sh) / .08); }
+.btn[data-depth="layered"] { --b-depth: 0 1px 1px rgb(var(--sh) / .07), 0 2px 2px rgb(var(--sh) / .07), 0 4px 4px rgb(var(--sh) / .07), 0 8px 8px rgb(var(--sh) / .07), 0 16px 16px rgb(var(--sh) / .07); }
+.btn[data-depth="lifted"]  { --b-depth: 0 2px 4px rgb(var(--sh) / .10), 0 12px 24px -6px rgb(var(--sh) / .34); }
+.btn[data-depth="hard"]    { --b-depth: 4px 4px 0 var(--color-ink); }
+.btn[data-depth="ledge"]   { --b-depth: 0 4px 0 var(--b-lo); }
+/* a soft grey block offset behind, no blur (DesignJoy sample work: Rodeo, beehiiv) */
+.btn[data-depth="block"]   { --b-depth: 6px 6px 0 color-mix(in oklch, var(--color-ink) 16%, transparent); }
+.btn[data-depth="glow"]    { --b-depth: 0 8px 24px -6px color-mix(in oklch, var(--b-bg) 80%, transparent), 0 2px 6px -2px color-mix(in oklch, var(--b-bg) 60%, transparent); }
+.btn[data-depth="hard"]:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]) { --b-depth: 4px 4px 0 currentColor; }
+.btn[data-depth="glow"]:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]) { --b-depth: 0 0 20px -4px color-mix(in oklch, currentColor 35%, transparent); }
+
+/* ---------- 5. Type ---------- */
+.btn[data-type="medium"]   { --b-weight: 500; }
+.btn[data-type="semibold"] { --b-weight: 600; }
+.btn[data-type="bold"]     { --b-weight: 700; }
+.btn[data-type="caps"]     { --b-weight: 600; --b-fs: .75rem; --b-tt: uppercase; --b-ls: .08em; }
+.btn[data-type="monocaps"] { --b-weight: 500; --b-fs: .75rem; --b-font: ui-monospace, "SF Mono", Menlo, Consolas, monospace; --b-tt: uppercase; --b-ls: .08em; }
+.btn[data-type="mono"]     { --b-weight: 500; --b-fs: .875rem; --b-font: ui-monospace, "SF Mono", Menlo, Consolas, monospace; --b-ls: -.01em; }
+.btn[data-type="serif"]    { --b-weight: 400; --b-fs: 1.25rem; --b-font: var(--font-serif); --b-style: italic; }
+
+/* ---------- 6. Size: height first, side room follows ---------- */
+.btn[data-size="compact"] { --b-h: 40px; --b-px: 16px; --b-pi: 12px; --b-fs: .875rem; }
+.btn[data-size="regular"] { --b-h: 48px; --b-px: 24px; --b-pi: 16px; }
+.btn[data-size="large"]   { --b-h: 56px; --b-px: 32px; --b-pi: 24px; }
+.btn[data-size="wide"]    { --b-h: 56px; --b-px: 48px; --b-pi: 32px; }
+.btn[data-size="compact"][data-type="caps"] { --b-fs: .75rem; }
+.btn:is([data-size="large"], [data-size="wide"])[data-type="caps"] { --b-fs: .875rem; }
+/* 40 px clears the WCAG 2.2 24 px floor but not this library's 44 px touch floor: on touch screens it grows. */
+@media (pointer: coarse) { .btn[data-size="compact"] { --b-h: 44px; } }
+
+/* ---------- 7. Icon: where it sits and what holds it ---------- */
+/* A bare svg sits where it is in the markup. Optical rule: the icon side gets less room than the text side. */
+.btn:has(> svg:first-child)  { padding-inline-start: var(--b-pi); }
+.btn:has(> svg:last-child)   { padding-inline-end: var(--b-pi); }
+/* chip: the icon in its own shape at the end, inset by the same 6 px all round, radius = outer radius minus the inset */
+.btn .btn-chip { display: grid; place-items: center; width: calc(var(--b-h) - 12px); height: calc(var(--b-h) - 12px); margin-inline: calc(var(--b-px) * .1) calc(var(--b-px) * -1 + 6px);
+  border-radius: max(2px, calc(var(--b-r) - 6px)); background: var(--b-ink); color: var(--b-bg); transition: transform 160ms var(--b-ease), background-color 150ms, color 150ms; }
+.btn:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]) .btn-chip { background: currentColor; }
+.btn:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]) .btn-chip svg { stroke: var(--b-chip-ink, var(--color-bg)); }
+@supports (corner-shape: squircle) { .btn .btn-chip { corner-shape: inherit; } }
+/* split: the icon in its own segment, a thin rule between */
+.btn .btn-split { display: grid; place-items: center; align-self: stretch; padding-inline-start: calc(var(--b-px) * .66); margin-inline: calc(var(--b-px) * .2) calc(var(--b-px) * -.2);
+  border-inline-start: 1px solid color-mix(in oklch, currentColor 30%, transparent); }
+/* label roll: a clipped label with a copy waiting under it (see hover "roll") */
+.btn .btn-lbl { display: inline-grid; overflow: hidden; }
+.btn .btn-lbl > span { grid-area: 1 / 1; transition: transform 320ms var(--b-ease); }
+.btn .btn-lbl > span + span { transform: translateY(110%); }
+
+/* ---------- 8. Hover: what changes under a mouse; never on touch (hover sticks after a tap on iOS, React Aria part 2) ---------- */
+@media (hover: hover) and (pointer: fine) {
+  .btn:not([aria-disabled="true"], :disabled, [aria-busy="true"], .is-sent):hover { --b-state: color-mix(in oklch, var(--b-ink) 9%, transparent); }
+  .btn[data-hover="none"]:hover { --b-state: transparent !important; }
+  .btn[data-hover="lift"]:not(.down, :active, [aria-disabled="true"], [aria-busy="true"], .is-sent):hover { --b-hy: -2px; --b-extra: 0 10px 20px -10px rgb(var(--sh) / .5); }
+  .btn[data-hover="glow"]:not([aria-disabled="true"]):hover { --b-extra: 0 0 0 4px color-mix(in oklch, var(--b-bg) 30%, transparent), 0 10px 28px -8px color-mix(in oklch, var(--b-bg) 85%, transparent); }
+  .btn[data-hover="glow"]:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]):hover { --b-extra: 0 0 0 4px color-mix(in oklch, currentColor 14%, transparent); }
+  .btn[data-hover="nudge"]:not([aria-disabled="true"]):hover :is(> svg:last-child, .btn-chip, .btn-split svg) { transform: translateX(3px); }
+  .btn[data-hover="edge"]:not([aria-disabled="true"]):hover { --b-extra: inset 0 0 0 1.5px currentColor; --b-state: transparent; }
+  .btn[data-hover="wipe"]:not([aria-disabled="true"], [aria-busy="true"]):hover { --b-wipe-h: 100%; --b-state: transparent; color: var(--b-bg); }
+  .btn[data-hover="wipe"]:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]):hover { color: var(--b-gap); }
+  .btn[data-hover="wipe"]:hover .btn-chip { background: var(--b-bg); color: var(--b-ink); }
+  .btn[data-hover="roll"]:not([aria-disabled="true"]):hover .btn-lbl > span:first-child { transform: translateY(-110%); }
+  .btn[data-hover="roll"]:not([aria-disabled="true"]):hover .btn-lbl > span + span { transform: translateY(0); }
+  /* stack: grows 2% and two offset layers in neighbouring hues appear behind (beehiiv, a DesignJoy client) */
+  .btn[data-hover="stack"]:not(.down, :active, [aria-disabled="true"], [aria-busy="true"], .is-sent):hover { --b-ps: 1.02; translate: -2px -2px;
+    --b-extra: 4px 4px 0 oklch(from var(--b-bg) max(l, .72) c calc(h + 40)), 8px 8px 0 oklch(from var(--b-bg) max(l, .6) c calc(h + 80)); }
+  .btn[data-hover="stack"]:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]):hover { --b-extra: 4px 4px 0 color-mix(in oklch, currentColor 30%, transparent), 8px 8px 0 color-mix(in oklch, currentColor 15%, transparent); }
+  /* pop: steps up and left off a hard shadow left where it was (Baseten, a basement.studio client) */
+  .btn[data-hover="pop"]:not(.down, :active, [aria-disabled="true"], [aria-busy="true"], .is-sent):hover { translate: -3px -3px; --b-extra: 3px 3px 0 var(--b-pop, var(--color-ink)); }
+  .btn[data-hover="pop"][data-fill="ink"]:hover { --b-pop: color-mix(in oklch, var(--color-ink) 35%, transparent); }
+  .btn[data-hover="pop"]:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]):hover { --b-pop: currentColor; }
+  /* dither: a fine dot texture appears over the fill; nothing moves (E2B, a basement.studio client) */
+  .btn[data-hover="dither"]:not([aria-disabled="true"], [aria-busy="true"], .is-sent):hover { --b-tex: radial-gradient(color-mix(in oklch, var(--b-ink) 24%, transparent) .8px, transparent 1.2px); --b-tex-size: 4px 4px; }
+}
+
+/* ---------- 9. Press: what answers the finger (shows within 100 ms, held at least 90 ms by buttons.js) ---------- */
+.btn:is(.down, :active):not([aria-disabled="true"], :disabled, [aria-busy="true"], .is-sent) {
+  --b-state: color-mix(in oklch, var(--b-ink) 15%, transparent); --b-hy: 0px; --b-extra: 0 0 #0000; transition-duration: 70ms; }
+.btn.off { --b-state: transparent; }
+.btn:is(.down, :active) { translate: 0 0; }
+.btn[data-press="scale"]:is(.down, :active)  { --b-ps: .97; }
+.btn[data-press="sink"]:is(.down, :active)   { --b-py: 1px; --b-depth: 0 0 #0000; }
+.btn[data-press="ledge"]:is(.down, :active)  { --b-py: 4px; --b-depth: 0 0 0 var(--b-lo); }
+.btn[data-press="ledge"][data-depth="hard"]:is(.down, :active) { --b-py: 0px; translate: 4px 4px; --b-depth: 0 0 0 var(--color-ink); }
+.btn[data-press="deboss"]:is(.down, :active) { --b-extra: inset 0 2px 5px rgb(0 0 0 / .3); }
+.btn[data-press="state"]:is(.down, :active)  { --b-state: color-mix(in oklch, var(--b-ink) 20%, transparent); }
+.btn[data-press="ledge"] { transition-property: background-color, background-size, box-shadow, color, transform, translate; }
+
+/* ---------- Focus: keyboard only, 2 px, 2 px out (WCAG 2.4.7, 2.4.13) ---------- */
+.btn:focus-visible { outline: 2px solid var(--color-focus-ring); outline-offset: 2px; }
+.btn:is([data-stroke="offset"], [data-stroke="double"]):focus-visible { outline-offset: 8px; }
+
+/* ---------- States: sending, sent, unavailable ---------- */
+.btn[aria-busy="true"] { cursor: progress; }
+.btn.is-sent { cursor: default; }
+.btn .spin { animation: btn-spin 800ms linear infinite; }
+@keyframes btn-spin { to { transform: rotate(360deg); } }
+/* Unavailable: aria-disabled keeps it focusable and announced (USWDS 2023). Prefer leaving it enabled and explaining on press (GOV.UK). */
+.btn:is([aria-disabled="true"], :disabled) {
+  --b-bg: var(--color-surface-sunken); --b-ink: var(--color-ink-muted); --b-fill: linear-gradient(transparent, transparent);
+  --b-depth: 0 0 #0000; --b-stroke-out: 0 0 #0000; cursor: not-allowed; }
+.btn:is([data-fill="tint"], [data-fill="ghost"], [data-fill="glass"]):is([aria-disabled="true"], :disabled) { --b-bg: transparent; --b-ink: currentColor; opacity: .62; }
+.btn:is([aria-disabled="true"], :disabled)::before, .btn:is([aria-disabled="true"], :disabled)::after { display: none; }
+@media (max-width: 767px) { .btn.full { display: flex; width: 100%; } }   /* one main action per phone screen may run full width (NHS) */
+
+/* ---------- Reduced motion: colour changes stay, movement goes; the spinner slows but keeps turning ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .btn, .btn svg, .btn .btn-chip, .btn .btn-lbl > span { transition-property: background-color, box-shadow, color; }
+  .btn { --b-hy: 0px !important; --b-py: 0px !important; --b-ps: 1 !important; translate: none !important; }
+  .btn .spin { animation-duration: 1600ms; }
+}
+
+/* ---------- Windows high contrast: shadows and gradients are dropped, so every button gets a real border ---------- */
+@media (forced-colors: active) {
+  .btn { border: 2px solid ButtonText; background: ButtonFace; color: ButtonText; }
+  .btn::before, .btn::after { display: none; }
+  .btn .btn-chip { background: ButtonText; color: ButtonFace; }
+  .btn:focus-visible { outline: 2px solid Highlight; }
+  .btn:is([aria-disabled="true"], :disabled) { border-color: GrayText; color: GrayText; }
+}
+.btn-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

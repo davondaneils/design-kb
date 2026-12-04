@@ -1,0 +1,53 @@
+/* Theme: neutral. The library's starting point before a client has a brand: system fonts (nothing to load), warm greys,
+   a deep green-grey feature colour and a sand main button. It is a placeholder that passes contrast, not a design.
+   A client theme starts from template.css (every role explained); this file is a filled-in example.
+   skin: shape=round stroke=hair depth=soft fill=solid type=semibold density=regular motion=smooth focus=ring */
+:root {
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --shadow-rgb: 22 21 19;
+  /* surfaces and ink */
+  --color-white: #ffffff;
+  --color-surface-subtle: #f6f5f2;   /* the page */
+  --color-surface-sunken: #e9e7e1;
+  --color-border: #dcd9d1;
+  --color-control-line: #85817a;
+  --color-ink: #161513;
+  --color-ink-muted: #55524c;
+  /* feature colour  */
+  --color-feature: #2d3a33;
+  --color-feature-strong: #1f2924;
+  --color-feature-mid: #4a5a51;
+  --color-feature-soft: #b9c8bf;
+  --color-feature-subtle: #eef2ef;
+  --color-highlight-on-feature: #e9d9a6;
+  /* main button  */
+  --color-primary: #d8c48f;
+  --color-primary-soft: #e4d4a8;
+  --color-primary-hover: #ccb579;
+  --color-on-primary: var(--color-ink);
+  /* selected tabs, pills, checks: sand is under 3:1 on white, so chosen states use the feature colour */
+  --color-selected: var(--color-feature);
+  --color-on-selected: var(--color-white);
+  /* dark surface  */
+  --color-inverse-bg: #1b1f1d;
+  --color-inverse-surface: #2a302d;
+  --color-inverse-muted: #a9b0ac;
+  --color-inverse-text: var(--color-white);
+  --color-inverse-accent: var(--color-feature-soft);
+  /* states */
+  --color-error: #b3261e;
+  --color-error-on-inverse: #ff8a7a;
+  --color-danger: var(--color-error);
+  /* roles */
+  --color-bg: var(--color-surface-subtle);
+  --color-surface: var(--color-white);
+  --color-text: var(--color-ink);
+  --color-text-muted: var(--color-ink-muted);
+  --color-accent: var(--color-feature-mid);
+  --color-link: var(--color-feature-strong);
+  --color-focus-ring: var(--color-feature-strong);
+  --color-field: var(--color-feature);
+  --color-on-field: var(--color-white);
+  --color-on-field-accent: var(--color-highlight-on-feature);
+}
