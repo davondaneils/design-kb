@@ -40,6 +40,16 @@ Researcher, 2026-10-09. Brief: `kb/briefs/art-direction/04-visuals-without-image
 | V13 | Sparklines | "data-intense, design-simple, word-sized graphics." | https://www.edwardtufte.com/notebook/sparkline-theory-and-practice-edward-tufte/ | 2026-10-09 | 3 | consensus |
 | V14 | Stripe builds product mockups with real values | "Tokens $0.01 per 1,000 units" (WebFetch description of homepage markup) | https://stripe.com | 2026-10-09 | 2 | observed |
 | V15 | Vector for scalable flat art | "Flat icons, interface icons, and other flat artwork that requires high-resolution scaling: PDF or SVG files" | https://developer.apple.com/tutorials/data/design/human-interface-guidelines/images.json | 2026-10-09 | 1 | consensus |
+| V16 | Product bundle reference | Owner's reference, eight screenshots of product stacks from a course seller's holiday sale page: real devices seen almost straight on, big screen at the back, print and a ticket in front, each object a cover with a big title. "its just like a bundle of these mockups" | go.tonyrobbins.com/holiday (screenshots supplied by the owner) | 2026-12-11 | 2 | observed |
+| V17 | Generic 3D objects are rejected | Owner on the first 3D round (rounded slabs with thick bezels, real-time WebGL with averaged frames): "No, these aren't good enough yet, they need to be hyper realistic individually." | Flagship sales page product stack, step 2 | 2026-12-11 | 3 | owner correction |
+| V18 | Path tracing works in a cloud container | `pip install bpy` gave Blender 5.3.1 with Cycles on Python 3.13; a 1,000 px test with 40 samples and denoising took about 25 seconds on 4 CPU cores | Flagship-os `creative/sandbox/sales/page/stack/bl/` | 2026-12-11 | 3 | measured |
+
+### Product bundle build notes (2026-12-11)
+Measured on the Flagship product stack, so the next build starts from numbers.
+- White card calibration, for a set `w` metres wide with soft boxes 1.4 w across, 3 w away and about 50 degrees up: room light 0.16 and a 30 w² watt top lamp gave 0.258 linear on a pure white card facing the camera; the key lamp (with a fill at 0.42 of its power) added 0.0144 per w² watt. A key of 46 w² watts gives 0.92.
+- With a bright room visible to mirror rays in every direction, a brand blue cover (35, 67, 164) rendered near (70, 95, 180) and graphite (30, 30, 28) near (60, 60, 60). A dark zone toward the camera plus lamps at 50 degrees brought both back to the flat art's colours.
+- A light-linked emitter with an empty receiver list lit every object: the white card measured 0.61 instead of 0.258.
+- A phone standing on a white floor reflected the floor in the bottom third of its screen until the floor was hidden from mirror rays.
 
 ## Scripts
 `skills/design-art-direction/assets/contours.mjs`: seeded contour-map generator (value noise plus marching squares) that prints inline SVG paths. Deterministic per seed. Run and checked by the specialist.

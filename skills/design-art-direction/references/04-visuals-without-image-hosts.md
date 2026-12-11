@@ -25,6 +25,7 @@ WCAG 1.1.1, 1.4.3, 1.4.5, 1.4.11, 2.3.3; ARIA `img` role [V1]; W3C decorative im
 | A software product | **The UI itself**, built in HTML with real data (Stripe, Linear) [V14][C5] | Proof beats illustration |
 | A material or surface the brand is about (paper, wood, ceramic, fabric) | **Procedural texture**: feTurbulence grain, SVG pattern [V6][V10] | Adds tactility without a file |
 | An abstract process | **Diagram** in the icon grid's stroke (design-graphic 02, 04) | Explains |
+| A bundle shot of what the buyer gets (course modules, a productized service: screens, books, tickets in one pile) | **Photo-real product bundle**, path-traced from true-size models with the flat covers wrapped on (recipe 9) | Reads as a photograph of real things; a flat collage or toy-like 3D reads as a placeholder [V16][V17] |
 | A real photo is needed and not available | **An honest slot**: the right ratio, a quiet surface, a caption saying what goes there, and the request in the hand-over (05) | Do not fake the photo |
 | Nothing informative | **Type** at display size | design-graphic: "No image; strong type instead" |
 | An image generation tool in this session | **Concepts, moodboards and textures only**; never final people, products or places presented as real, and never text in the image. Redraw or replace before shipping; provenance rules in design-graphic 03 | Trust, rights and provenance (design-graphic 03) |
@@ -82,6 +83,15 @@ Allowed when the object is mostly rectangles: use `aspect-ratio` from the real p
 ### 8. Honest photo slot
 `<figure class="slot" style="aspect-ratio: 4 / 5">` with a quiet surface, the concept's motif at low contrast, and a visible caption ("Photo: the 1962 Probat, door open, coming soon") only on internal previews. On a public page, prefer drawing to an empty slot. The hand-over carries the request (05).
 
+### 9. Photo-real product bundle (the "everything you get" pile)
+The reference is the course-seller stack: one pile, big screen at the back, laptop, tablet and phones in the middle, print in front, every object a cover with a big title, seen almost straight on [V16]. Three steps, each reviewed before the next: flat cover art in HTML, objects, then the arrangement.
+- **Each object must pass alone as a photo of the real thing.** Model current hardware at its true size and details: thin black glass to the edge, rounded display corners, the camera island or notch, keys with lettering, trackpad, speaker holes, side buttons, a hinge. Print gets a page block, a wire coil through real holes, staples, a curl. Plain rounded slabs with thick bezels were rejected: "they need to be hyper realistic individually" [V17].
+- **Use a path tracer, not a real-time renderer.** Blender's Cycles installs with `pip install bpy` and renders on a CPU with no display [V18]. Averaged WebGL frames gave soft shadows but no real reflections and read as a toy [V17].
+- **Covers are textures at 4x the CSS size**, lit screens as emission at strength 1 under the Standard view transform, so screen colours match the flat art exactly.
+- **Light it like a product shoot, and measure it.** Render a white card first and set the lamps so it lands near 0.92 linear; white paper then sits just under pure white and never vanishes on a white page. Hang a black flag in front (mirror rays see a dark room toward the camera, bright elsewhere) or every glossy cover goes milky. Give bare metal its own white card in front through light linking, with at least one object always on its list: an empty list lights everything. Keep key and fill about 50 degrees up so their mirror image never lands on an upright cover. Hide the floor from mirror rays.
+- **Put each title in the top or middle of its cover** if the object stands in a back row. Titles on a bottom strip get hidden by whatever stands in front, and the fix is stands and tiers. (lesson from this build)
+- **No real client inside the mock-up**, and no logos on the hardware.
+
 ## Numbers
 | Item | Default |
 |---|---|
@@ -92,6 +102,7 @@ Allowed when the object is mostly rectangles: use `aspect-ratio` from the real p
 | Sparkline | 64 to 96 x 24 to 32 px, 1.5 to 2px line |
 | SVG text | at least 12px rendered (lint) |
 | Inline SVG budget | about 150 KB per page, 60 KB per piece (opinion) |
+| Product bundle render | covers at 4x CSS size; white card at about 0.92 linear; key and fill about 50 degrees up; 96 to 128 samples with denoising at 1,600 to 2,600 px wide (measured on this build) |
 
 ## Ceiling: signature moves
 1. **The data is the illustration.** Contours from altitude, a curve from the roast log, sparklines from the metric itself. Nobody else can draw your numbers. (opinion)
@@ -139,3 +150,6 @@ Claim IDs refer to the research notes in `kb/research/art-direction/` (quotes, t
 - [V13] https://www.edwardtufte.com/notebook/sparkline-theory-and-practice-edward-tufte/
 - [V14] https://stripe.com
 - [V15] https://developer.apple.com/tutorials/data/design/human-interface-guidelines/images.json
+- [V16] Owner's reference: product stacks on a course seller's sale page (screenshots, 2026-12-11)
+- [V17] Owner correction on the Flagship product stack, step 2 (2026-12-11)
+- [V18] Measured in Flagship-os `creative/sandbox/sales/page/stack/bl/` (2026-12-11)
