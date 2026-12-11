@@ -50,6 +50,9 @@ Measured on the Flagship product stack, so the next build starts from numbers.
 - With a bright room visible to mirror rays in every direction, a brand blue cover (35, 67, 164) rendered near (70, 95, 180) and graphite (30, 30, 28) near (60, 60, 60). A dark zone toward the camera plus lamps at 50 degrees brought both back to the flat art's colours.
 - A light-linked emitter with an empty receiver list lit every object: the white card measured 0.61 instead of 0.258.
 - A phone standing on a white floor reflected the floor in the bottom third of its screen until the floor was hidden from mirror rays.
+- Final rig, key 46 w² watts: a pure white card measured 243 of 255. With the lamps visible to mirror rays a metal stand facing the key measured 255 flat; with key, fill and top hidden from glossy rays and aluminium at 60% metallic it measured 187 to 191, and a laptop deck under a dark screen rose from 115 (pure metal) to about 200.
+- The shadow-only floor left 0 to 9 of 255 alpha across the whole frame; crops showed as grey boxes on white until that floor was subtracted and the alpha feathered at the crop edge.
+- Render times on 4 CPU cores: 1600 x 1200 at 96 samples took 110 to 200 s per object; 2600 x 2080 at 128 samples took 490 to 540 s for the 14-object pile.
 
 ## Scripts
 `skills/design-art-direction/assets/contours.mjs`: seeded contour-map generator (value noise plus marching squares) that prints inline SVG paths. Deterministic per seed. Run and checked by the specialist.
