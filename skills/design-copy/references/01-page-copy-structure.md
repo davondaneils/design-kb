@@ -57,6 +57,16 @@ For awareness-level selection beyond this table, use `copywriting` (Schwartz).
 - Same verb for the same action everywhere on the site.
 - First-person ("Start my trial") vs second-person: one widely cited test showed a large lift (Aagaard, ContentVerve); it is unreplicated. Treat as a test, not a rule. Whichever you use, keep one perspective on the page; "Start my subscription" next to "Your first bag ships" switches twice (Apple HIG, Writing, 2025: "try not to switch perspectives").
 
+### The free first step under a price (owner correction, Flagship sales page, 2026-12-12)
+A free offer placed right after the full price (a plan, an audit, a report) took fifteen rejected headings before one held. What the rejections taught, in the order to apply them:
+1. **Settle the heading before the picture.** The picture is proof of the heading. If the heading names a plan, the picture shows that plan with its name on the cover; a picture chosen first forces the heading to describe it.
+2. **Check every candidate against four jobs at once.** It reads as the next sentence after the price; it makes the price a later decision; it says the actual offer; the picture can prove it. A line that fixes one job by dropping another is not a candidate.
+3. **Open on starting.** The reader has just seen what the whole job costs, so the heading is the introduction to the first step: "Start for free with your [named thing]." Teaser lines about looking or deciding ("See yours first", "Look at this first") were rejected as "not saying anything".
+4. **Name the free thing by what the reader wants, never by its format.** "Report", "audit" and "side by side" describe the document. List what this reader wants selfishly (money, time, standing with peers, pride, the wish to be judged fairly), follow each to its second and third consequence, and name from there. Test the name on the reader's self-image: "Stand Out Plan" was rejected for a luxury firm's owner because it sounds like a course and implies he does not stand out.
+5. **Prefer the product's own name.** Calling the free step "[Product] Plan" makes it step one of the thing just priced, so "start free" reads as beginning the job, not a side offer. It also keeps the page to one brand name.
+6. **Check the price block's labels against the heading.** "To start: $2,500" directly above "Start for free" contradicts it; relabel the payment row ("Deposit").
+Naming formula used as the starting point: Hormozi, $100M Offers, the naming chapter (reason why, who it is for, goal, time, container word; use three to five). The rest is the owner's correction, not tested evidence.
+
 ### Links
 - 4 Ss: specific, sincere, substantial, succinct (NN/g). The first 2 words carry it (NN/g first 2 words study: 35% of links unpredictable from first 11 characters).
 - Never "Learn more" alone. If the design system demands short link text, the accessible name must still be unique (WCAG 2.4.4) and contain the visible text (2.5.3): visible "Learn more", accessible name "Learn more about pricing".
