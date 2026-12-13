@@ -56,6 +56,8 @@ Readability scores are a smoke alarm, not a goal: a grade 4 page full of vague w
 | Heading "Overview" | "What this plan includes" |
 | "Click here to read our pricing information" | "See pricing" |
 | A 9 line paragraph | 3 short paragraphs or a list |
+| A label beside a figure that restates itself: "6 weeks, start to launch" | "6 weeks to launch". A label or caption next to a number or a picture is the shortest phrase that keeps the fact. Before hand-over, scan every figure label, caption and list line for words the picture, the label above it or the line before it already says, and cut only where no fact is lost (owner correction on the Flagship sales page, 2026-12-13: "that brevity of it makes it more clear"; opinion, one project) |
+| The reader's effort on a done-for-you offer as a large total: "6 to 10 hours of your time" | The smallest unit that is still true ("1 hour or so a week from you"), or what the reader does ("you approve each page"). A total reads as a cost even when it is small for the job. Never round it to "no time" when a call or approvals are needed (owner correction, same page and date: "it seems like too much... almost effortless"; opinion, one project) |
 | "Approximately five to seven business days" | "5 to 7 working days" |
 
 ## Worked example: pricing FAQ rewrite
