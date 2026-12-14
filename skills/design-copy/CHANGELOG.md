@@ -1,7 +1,7 @@
 # design-copy changelog
 
 ## 2026-12-14 (owner correction, Flagship sales page)
-- `references/04-readability-scannability.md`: new do and don't row. A sub line hands off to the thing directly beneath it at phone width; when a picture sits between the sub line and the list, the sub line leads into the picture and the list's promise moves over the list. Three rewrites recorded, not yet judged by the owner. (The rows added on 2026-12-13 for figure labels, effort totals, a repeated lead-in and parallel question headings were not logged here at the time.)
+- `references/04-readability-scannability.md`: new do and don't row. A sub line hands off to the thing directly beneath it at phone width; when a picture sits between the sub line and the list, the sub line leads into the picture and the list's promise moves over the list. Corrected the same hour: the owner rejected three rewritten sub lines and asked for a second heading under the picture, so each thing in the section gets its own heading and no line serves both. (The rows added on 2026-12-13 for figure labels, effort totals, a repeated lead-in and parallel question headings were not logged here at the time.)
 
 ## 2026-10-11 (held-out test fixes)
 - `assets/claims_inventory.mjs`: a year written in the date wins over `--year` ("Fri, Jan 15, 2027" under `--year 2026` was a false WEEKDAY flag, `kb/tests/heldout.md`); reads en-GB dates ("Fri 15 January 2027", "Saturday 17 April") and weekday ranges ("Sat 17 & Sun 18 April 2027"); a WEEKDAY flag that fits a year the page writes says which `--year` to pass; new LOCALE flag (a date in the other locale's order for `<html lang>`, an ordinal on en-GB) and STYLE warning (am/pm spacing, weekday comma); `--lang` override; `--self-test` with 17 date cases.
