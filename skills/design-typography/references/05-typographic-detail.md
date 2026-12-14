@@ -71,6 +71,7 @@ Stylistic sets (`ss01` to `ss20`) and character variants (`cv01` and up) are fon
 - `hyphens: auto` needs `lang`. Use it on narrow mobile columns and any justified text; avoid in headlines and UI labels.
 - `text-wrap: balance` for headlines, `pretty` for paragraphs (see 04).
 - Hanging punctuation: `hanging-punctuation: first last` works only in Safari (caniuse). For pull quotes elsewhere, use a negative `text-indent` of about -0.45em on the opening quote, tuned per font.
+- A heading that is someone speaking (a customer's question over the answer) is set as a quote with both marks hung, so adding the marks changes neither the left edge nor the line breaks: the opening mark in its own span, `position: absolute; inset-inline-end: 100%` on a `position: relative` heading; the closing mark in a span with `display: inline-block; inline-size: 0`. Measured on the Flagship sales page, 2026-12-13: with the closing mark in the flow, two of three headings went from one line to two at 375px; hung, they stayed on one line, and heading, number and copy kept one left edge at seven widths. Do not add `font-style: italic` when the face is loaded upright only (the fundamentals above: no faux bold, italic or small caps); marks alone say a person is speaking (owner request on that page: "make sure the headings read as quotes"; the no-italic call is opinion, one project).
 - Avoid widows in headlines with `balance` rather than manual `<br>`, which breaks at other widths.
 
 ## Superscripts and footnote markers
