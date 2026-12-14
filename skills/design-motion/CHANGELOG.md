@@ -2,6 +2,7 @@
 
 ## 0.3.2 draft (2026-12-14)
 - `references/08-cinematic-scroll.md`: expert moves 23 to 25, from the owner's direction on the Flagship sales page (a choice among three looks shown as a carousel with the selection kept) and from that build's checks in Chromium and WebKitGTK: the items travel through one front place, too few items wrap behind and never fade at the edge, a small fading label gets its own layer. The three versions were in a review sandbox, not yet judged by the owner.
+- `references/08-cinematic-scroll.md`: move 23 corrected the same morning (owner correction): the first turntable was too fast and its stop and go felt odd. A picture that plays on its own is not timed like a response to a tap; judge it by top speed. Three slower builds recorded with their numbers, not yet judged by the owner.
 
 ## 0.3.1 draft (2026-12-13)
 - `references/08-cinematic-scroll.md`: expert moves 17 to 20, from the owner's corrections on the Flagship sales page (one object that travels between two sections, in front of the words, on a curved path, wide screens only) and from pixel compares of the two swaps in Chromium and WebKitGTK.
