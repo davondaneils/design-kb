@@ -1,5 +1,8 @@
 # design-motion changelog
 
+## 0.3.3 draft (2026-12-15)
+- `references/08-cinematic-scroll.md`: expert moves 28 to 30, from the owner's corrections on the Flagship sales page's photo edit picture (one photo that a cursor taps and edits into the finished one): the cursor is on the picture from the first frame and the brand's mark is the working state; light that reveals the picture is the load and light laid over it is decoration, with the mask and band geometry that keeps them together (checked in Chromium and WebKitGTK); a picture's motion is tuned on the picture alone.
+
 ## 0.3.2 draft (2026-12-14)
 - `references/08-cinematic-scroll.md`: expert moves 23 to 25, from the owner's direction on the Flagship sales page (a choice among three looks shown as a carousel with the selection kept) and from that build's checks in Chromium and WebKitGTK: the items travel through one front place, too few items wrap behind and never fade at the edge, a small fading label gets its own layer. The three versions were in a review sandbox, not yet judged by the owner.
 - `references/08-cinematic-scroll.md`: move 23 corrected the same morning (owner correction): the first turntable was too fast and its stop and go felt odd. A picture that plays on its own is not timed like a response to a tap; judge it by top speed. Three slower builds recorded with their numbers, not yet judged by the owner.
