@@ -1,6 +1,7 @@
 # Changelog: design-layout
 
 ## 0.2.1 draft (2026-12-15, from a correction on the Flagship sales page)
+- Reference 06, signature move 10: in a section of picture rows each row is one point with one picture; two points beside one picture, or a point with no picture, both read as broken (both tried and rejected the same day); merge in the copy.
 - Reference 06, signature move 9: when a row's content changes, re-fit the row to the section's columns (subgrid, shared column lines, measure every edge); a leftover width cap in a column made for other content leaves an edge on no line.
 
 ## 0.2 (2026-10-10, wave 2, rendered test)
