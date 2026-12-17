@@ -9,7 +9,7 @@ Who it fits: a local business that sells a considered service and wins work thro
 1. **Day one, agree the page list** with the client from the sitemap below. Cross out pages they don't need, now, not at the end. (The first build dropped three pages on the last day.)
 2. **Agree each page's section list** from the tables below before any design. Say what you added or removed and why.
 3. **Give the copywriter the section list as the brief.** Each row's "Copy needed" column is what they write. No options round starts on a section until its copy is in.
-4. **Mark each section** as Reused (from the library: swap copy and photos, show once) or New (full routine: phone options, then desktop and tablet, then lock).
+4. **Mark each section** as Reused (already locked on another page of this client's site: swap copy and photos, show once) or New (full routine: phone options, then desktop and tablet, then lock). Section designs never carry over from another client; only the section types and order do.
 
 ## The sitemap
 
@@ -63,7 +63,7 @@ The Library column names the section folder in `studio/library/sections/`. Reuse
 | 10 | Booking | `booking` | What happens if I click? | heading, subhead, three steps, one review, form labels |
 | 09 | Free guide | `free-guide` | Not ready yet? | title, four points |
 
-Home is the one page that still goes through exploration: it is where the brand's personality is found. Start from these sections, but expect the hero, stories and steps to get the full options round.
+Home is where the brand's personality and motifs are found, and where most sections are designed first. Other pages then reuse Home's locked sections.
 
 ### 02 About
 
