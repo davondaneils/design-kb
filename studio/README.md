@@ -14,7 +14,8 @@ Public on purpose. Nothing here names a client or holds a client's facts, copy, 
 1. **Day one:** copy the blueprint into the client's folder and cross out what this client doesn't need. Agree the page list and each page's sections before any design.
 2. **Copy:** the copywriter writes to the section lists, one Markdown slot file per page, with each slot named after its section code ("HM-03 Heading: ..."). Design reads the copy and never rewrites it.
 3. **Theme:** copy `library/themes/neutral.css` into the client's folder and change the values. The role names stay. Home is where the brand's personality is found, so its hero, stories and steps still get a full options round.
-4. **Pages:** build each page from library sections. Reused sections keep their layout and change only copy, photos and the theme. New sections go through the full routine (phone options, then desktop and tablet, then lock), and once locked they come back here without the brand.
+4. **Section codes stay in page order.** A page's sections are numbered top to bottom (XX-01, XX-02, ...), with no letters and no gaps. When a section is added, removed or moved, renumber the whole page right away, everywhere the code appears: Figma layer names, HTML ids, CSS and JS selectors, copy slots and notes. Codes that drift (HM-04b, HM-10 above HM-09) were left in place at the first build's handoff because renaming late was too risky; renumbering at each change costs minutes.
+5. **Pages:** build each page from library sections. Reused sections keep their layout and change only copy, photos and the theme. New sections go through the full routine (phone options, then desktop and tablet, then lock), and once locked they come back here without the brand.
 
 ## Rules for the library
 
