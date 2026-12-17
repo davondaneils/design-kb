@@ -12,9 +12,9 @@ Kickoff (new-client-site skill: folder, site grab, photo index, page list, secti
 
 | Input | From | Why |
 |---|---|---|
-| A strategy brief: who it is for, the one true fact, voice | design-strategy (one page) and the copy side's client context file | Without it, 8 directions are 8 looks with nothing to judge them by |
+| A strategy brief: who it is for, the one true fact, voice | `<client>/strategy-brief.md`, written at kickoff (design-strategy, one page) and refined by the copy side | Without it, 8 directions are 8 looks with nothing to judge them by. Written at kickoff so this stage never waits on copy |
 | A real headline and the copy for the three screens | the copy side | Directions are judged on real words. Stand-in copy is allowed only if it is marked as such on screen |
-| 6 to 8 photos Davon picks from the photo index | `photo-index/`, his picks | Every direction uses the same photos, so the comparison is fair and photo approval stays with Davon |
+| 6 to 8 photos Davon picks from the photo index | `photo-index/`, his picks, made at kickoff when he first opens the index | Every direction uses the same photos, so the comparison is fair and photo approval stays with Davon |
 | The client's logo | `site-grab/logos/` | Fixed. Shown on every screen |
 | The client's current colours | the site grab | The starting point. A direction may move away from them |
 
@@ -40,7 +40,7 @@ Run the stage on **Fable 5.2 at high effort or more** (switch the thread's model
 7. **The sandbox.** One HTML page with every direction, each judged as a whole (no mix-and-match controls: Davon talks changes through with the model). For Davon only. Publishing it as a private artifact is fine, trial fonts included, since it is not public. Davon shortlists 3.
 8. **Mature the 3.** Add desktop and tablet for each screen, full ramps, states, motion recorded. Davon picks 1.
 9. **Owner sign-off** on the one direction only, never the full set.
-10. **Lock.** The winner's values go into the client's `theme.css` and tokens and into the Figma Foundations sheet, with the same names. Buy the web font licences. Record the decision with its date in the client README and memory. Then HM-01 starts as a phone options round inside the locked system.
+10. **Lock.** The winner's values go into the client's `theme.css` and tokens; then the client's Figma file is made from the template and its Foundations sheet filled with the same names (Figma waits until now). Buy the web font licences. Record the decision with its date in the client README and memory. Then HM-01 starts as a phone options round inside the locked system.
 
 ## Type: why it gets its own rules
 
