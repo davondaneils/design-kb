@@ -12,6 +12,8 @@
 //   photos.csv     one row per photo: number, file, size, pages it is on, alt text, credit, flags, source address
 //   pages.json     every page read: address, title, headings, words (for the audit and the copy setup)
 //   README.md      the summary: platform, pages, photo counts, what was flagged, what failed
+//   tags.json      one blank entry per photo, for the photo index (tools/photo-index.mjs): Claude tags every photo
+//                  from the contact sheets, then photo-index.mjs builds the searchable index page
 //
 // Client photos are private: point --out at the client's private folder (project files or the clients repo's
 // gitignored media), never at this public repository.
@@ -30,6 +32,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { launch } from './browser.mjs';
+import { blankTags } from './photo-index.mjs';
 
 // ---------- arguments ----------
 const args = process.argv.slice(2);
@@ -459,6 +462,8 @@ try {
     .concat(photos.map((p) => [p.n, p.file, p.w, p.h, p.kb, p.pages.join(' '), p.alt, p.credit, p.flags.join('; '), p.url].map(csvCell).join(',')))
     .join('\n');
   fs.writeFileSync(path.join(OUT, 'photos.csv'), csv + '\n');
+  const tagsFile = path.join(OUT, 'tags.json');
+  if (!fs.existsSync(tagsFile)) fs.writeFileSync(tagsFile, JSON.stringify(blankTags(photos, NAME), null, 1));
   fs.writeFileSync(path.join(OUT, 'pages.json'), JSON.stringify(pages, null, 1));
 
   const flagged = photos.filter((p) => p.flags.length);
@@ -482,6 +487,9 @@ Read ${new Date().toISOString().slice(0, 10)} from ${finalUrl}${platform ? ` (bu
 
 A flag is evidence, not a verdict: check flagged photos with the client before using them. Photo numbers match
 the contact sheets and \`photos.csv\`. \`pages.json\` holds every page's title, headings and words.
+
+Next: tag every photo in \`tags.json\` from the contact sheets, then run
+\`node tools/photo-index.mjs <client folder>\` to build the photo index.
 
 ## Pages
 ${pages.map((p, i) => `${i + 1}. ${p.url}${p.title ? ` (${p.title.slice(0, 80)})` : ''}`).join('\n')}
