@@ -8,8 +8,9 @@ Who it fits: a local business that sells a considered service and wins work thro
 
 1. **Day one, agree the page list** with the client from the sitemap below. Cross out pages they don't need, now, not at the end. (The first build dropped three pages on the last day.)
 2. **Agree each page's section list** from the tables below before any design. Say what you added or removed and why.
-3. **Give the copywriter the section list as the brief.** Each row's "Copy needed" column is what they write. No options round starts on a section until its copy is in.
-4. **Mark each section** as Reused (already locked on another page of this client's site: swap copy and photos, show once) or New (full routine: phone options, then desktop and tablet, then lock). Section designs never carry over from another client; only the section types and order do.
+3. **Find the brand before the sections.** Brand discovery (`brand-discovery.md`) locks type, colour, spacing, shape, motion and buttons first; section options rounds work inside it.
+4. **Give the copywriter the section list as the brief.** Each row's "Copy needed" column is what they write. No options round starts on a section until its copy is in.
+5. **Mark each section** as Reused (already locked on another page of this client's site: swap copy and photos, show once) or New (full routine: phone options, then desktop and tablet, then lock). Section designs never carry over from another client; only the section types and order do.
 
 ## The sitemap
 
@@ -174,6 +175,7 @@ Restyle the client's existing blog. Add no new fields, posts or categories, and 
 - [ ] Section list agreed per page
 - [ ] Copywriter briefed with the section lists ("Copy needed" columns)
 - [ ] Photo index of the client's real photos
+- [ ] Brand discovery done (`brand-discovery.md`): one direction picked, owner signed off, theme and Foundations filled, before HM-01
 - [ ] Free guide: exists, or to be written
 - [ ] Review source and rating checked (date it)
 - [ ] Endorsements, memberships and awards the client can prove
