@@ -7,14 +7,16 @@ Public on purpose. Nothing here names a client or holds a client's facts, copy, 
 | File | What it is | When to use it |
 |---|---|---|
 | `site-blueprint.md` | The default sitemap, the rules every page follows, the sections for each page with the copy each section needs, and the day-one checklist | Day one of a build: agree the page list and section lists with the client, then brief the copywriter from it |
-| `library/` | Every section from the first full build, without the brand: HTML, CSS, JS, placeholder copy and photos, on shared tokens and a neutral theme | Building any page. A section that exists here skips the options round |
+| `library/` | Every section from the first full build, without the brand: HTML, CSS, JS, placeholder copy and photos, on shared tokens and a neutral theme | A reference for layout and behaviour. Section designs are not reused between clients (see below) |
 
 ## How a build uses it
 
 1. **Day one:** copy the blueprint into the client's folder and cross out what this client doesn't need. Agree the page list and each page's sections before any design.
 2. **Copy:** the copywriter writes to the section lists, one Markdown slot file per page, with each slot named after its section code ("HM-03 Heading: ..."). Design reads the copy and never rewrites it.
-3. **Theme:** copy `library/themes/neutral.css` into the client's folder and change the values. The role names stay. Home is where the brand's personality is found, so its hero, stories and steps still get a full options round.
-4. **Pages:** build each page from library sections. Reused sections keep their layout and change only copy, photos and the theme. New sections go through the full routine (phone options, then desktop and tablet, then lock), and once locked they come back here without the brand.
+3. **Theme:** copy `library/themes/template.css` into the client's folder and fill the values on Home, where the brand's personality and motifs are found. The role names stay.
+4. **Section codes stay in page order.** A page's sections are numbered top to bottom (XX-01, XX-02, ...), with no letters and no gaps. When a section is added, removed or moved, renumber the whole page right away, everywhere the code appears: Figma layer names, HTML ids, CSS and JS selectors, copy slots and notes. Codes that drift (HM-04b, HM-10 above HM-09) were left in place at the first build's handoff because renaming late was too risky; renumbering at each change costs minutes.
+5. **Pages:** section types and their order carry over between clients; section designs do not (Davon, Dec. 4, 2026). Every section is designed for the client through the full routine (phone options, then desktop and tablet, then lock). Inside one client's site, a section locked on one page is reused on the others with its layout kept and only copy and photos changed.
+6. **Kickoff:** the `new-client-site` account skill runs day one from this kit.
 
 ## Rules for the library
 
