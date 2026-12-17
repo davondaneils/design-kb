@@ -1,0 +1,233 @@
+[
+  {
+    "name": "hero",
+    "group": "Openers",
+    "what": "Eyebrow, Display heading with accent, intro, main button and reviews row, wide film that grows to fill the screen on scroll.",
+    "id": "hm-01",
+    "script": false
+  },
+  {
+    "name": "hero-plain",
+    "group": "Openers",
+    "what": "The hero without film or button: eyebrow, Display heading with accent, lead. For inner and legal pages.",
+    "id": "pp-01",
+    "script": false
+  },
+  {
+    "name": "step-card-hero",
+    "group": "Openers",
+    "what": "Heading, lead, button and reviews row beside a card with three looping step clips.",
+    "id": "pr-01",
+    "script": false
+  },
+  {
+    "name": "confirmation-hero",
+    "group": "Openers",
+    "what": "After a form: check eyebrow, heading with the first name, lead, reviews row, window light.",
+    "id": "ty-01",
+    "script": false
+  },
+  {
+    "name": "logo-ticker",
+    "group": "Trust and proof",
+    "what": "Plain grey logo ticker, no label.",
+    "id": "hm-02",
+    "script": false
+  },
+  {
+    "name": "area-ticker",
+    "group": "Trust and proof",
+    "what": "Small label, two rows of area names moving opposite ways.",
+    "id": "hm-areas",
+    "script": false
+  },
+  {
+    "name": "client-stories",
+    "group": "Trust and proof",
+    "what": "Pill tabs per client, draggable photo ticker, cut-out portrait, two quotes.",
+    "id": "hm-03",
+    "script": true
+  },
+  {
+    "name": "review-cards",
+    "group": "Trust and proof",
+    "what": "Three review cards in the review site's shape, reviews row under.",
+    "id": "ty-05",
+    "script": false
+  },
+  {
+    "name": "named-review",
+    "group": "Trust and proof",
+    "what": "One lead review with staff named, two short reviews under a rule.",
+    "id": "pr-09",
+    "script": false
+  },
+  {
+    "name": "endorsement",
+    "group": "Trust and proof",
+    "what": "What an endorser checked, as a list, and their quote.",
+    "id": "ab-07",
+    "script": false
+  },
+  {
+    "name": "stacking-steps",
+    "group": "Explaining the offer",
+    "what": "Three step cards that stack on scroll, a terms card that opens, three reviews.",
+    "id": "hm-04",
+    "script": true
+  },
+  {
+    "name": "path-strip",
+    "group": "Explaining the offer",
+    "what": "Every stop from first call to aftercare on one line, paid steps numbered.",
+    "id": "pr-02",
+    "script": false
+  },
+  {
+    "name": "step-section",
+    "group": "Explaining the offer",
+    "what": "One step in depth: meter, eyebrow, heading, intro, hairline rows, fee line.",
+    "id": "pr-04",
+    "script": false
+  },
+  {
+    "name": "terms-block",
+    "group": "Explaining the offer",
+    "what": "Heading, line, the terms box open, one review.",
+    "id": "pr-06",
+    "script": true
+  },
+  {
+    "name": "numbered-steps",
+    "group": "Explaining the offer",
+    "what": "Three numbered rows with a tag each and a call line under.",
+    "id": "ty-02",
+    "script": false
+  },
+  {
+    "name": "included-list",
+    "group": "Explaining the offer",
+    "what": "Numbered rows of what is included; the heading stays in view while the list scrolls.",
+    "id": "sv-03",
+    "script": false
+  },
+  {
+    "name": "range-table",
+    "group": "Explaining the offer",
+    "what": "Three tiers with a price range, a bar by thirds and a photo each.",
+    "id": "sv-04",
+    "script": false
+  },
+  {
+    "name": "concern-answer",
+    "group": "Explaining the offer",
+    "what": "Each worry a client has, then how the business answers it.",
+    "id": "ab-04",
+    "script": false
+  },
+  {
+    "name": "story-chapters",
+    "group": "Explaining the offer",
+    "what": "The business story in short pinned chapters with a photo each.",
+    "id": "ab-03",
+    "script": false
+  },
+  {
+    "name": "photo-promise",
+    "group": "Explaining the offer",
+    "what": "16:9 photo beside a heading, a promise with tap-to-call and a review.",
+    "id": "pr-08",
+    "script": false
+  },
+  {
+    "name": "list-card",
+    "group": "Explaining the offer",
+    "what": "Heading and line beside a white card with three icon items.",
+    "id": "ty-04",
+    "script": false
+  },
+  {
+    "name": "before-after",
+    "group": "Showing the work",
+    "what": "Pill tabs over a 16:9 before and after drag slider.",
+    "id": "hm-05",
+    "script": true
+  },
+  {
+    "name": "project-gallery",
+    "group": "Showing the work",
+    "what": "One project: 16:9 media, caption, thumbnails.",
+    "id": "pj-01",
+    "script": true
+  },
+  {
+    "name": "project-links",
+    "group": "Showing the work",
+    "what": "Project or service links: 16:9 photo on the background, title, arrow, one line.",
+    "id": "hm-07",
+    "script": false
+  },
+  {
+    "name": "project-grid",
+    "group": "Showing the work",
+    "what": "Filter by type and area, count line, cards, show more.",
+    "id": "wk-01",
+    "script": true
+  },
+  {
+    "name": "team",
+    "group": "People",
+    "what": "4:5 portraits with a client's line each and a \"how you stay informed\" panel.",
+    "id": "hm-06",
+    "script": false
+  },
+  {
+    "name": "person-words",
+    "group": "People",
+    "what": "A 4:5 portrait beside name and role, their words, one review card.",
+    "id": "ty-03",
+    "script": false
+  },
+  {
+    "name": "faq",
+    "group": "Closing",
+    "what": "Pill tabs by topic, rows that open, call line under.",
+    "id": "hm-08",
+    "script": true
+  },
+  {
+    "name": "booking",
+    "group": "Closing",
+    "what": "Feature colour with window light: three steps and a review beside the form.",
+    "id": "hm-10",
+    "script": true
+  },
+  {
+    "name": "free-guide",
+    "group": "Closing",
+    "what": "Guide cover, tag, title, four points, secondary button.",
+    "id": "hm-09",
+    "script": false
+  },
+  {
+    "name": "nav",
+    "group": "Shell",
+    "what": "The bar that turns into the pill when the third section comes into view; picture menu from 1024, full-screen menu under. Styles and script live in core.",
+    "id": null,
+    "script": false
+  },
+  {
+    "name": "footer",
+    "group": "Shell",
+    "what": "Phone first footer on the dark surface.",
+    "id": null,
+    "script": false
+  },
+  {
+    "name": "long-text",
+    "group": "Long text",
+    "what": "Legal or long text: contents list, sticky from 1024, parts at 52ch.",
+    "id": "pp-02",
+    "script": true
+  }
+]

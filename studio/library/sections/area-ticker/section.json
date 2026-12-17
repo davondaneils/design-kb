@@ -1,0 +1,7 @@
+{
+  "name": "area-ticker",
+  "group": "Trust and proof",
+  "what": "Small label, two rows of area names moving opposite ways.",
+  "id": "hm-areas",
+  "script": false
+}

@@ -1,0 +1,49 @@
+/* included-list: Numbered rows of what is included; the heading stays in view while the list scrolls. */
+.inc { padding-block: var(--space-section); background: var(--color-surface); color: var(--color-text); font: var(--weight-regular) var(--text-base)/var(--leading-body) var(--font-sans); }
+.inc, .inc *, .inc *::before, .inc *::after { box-sizing: border-box; }
+.inc .wrap { max-width: calc(var(--size-content-max) + 2 * var(--space-gutter)); margin-inline: auto; padding-inline: var(--space-gutter); }
+.inc :where(h2, h3, p, ol) { margin: 0; }
+.inc :where(ol) { padding: 0; list-style: none; }
+.inc-head { display: grid; gap: var(--space-stack-heading); margin-bottom: var(--space-block); }
+.inc-head h2 { font: var(--weight-regular) var(--text-section)/var(--leading-section) var(--font-serif); letter-spacing: var(--tracking-heading); text-wrap: balance; }
+.inc-head h2 em { font-style: italic; color: var(--color-accent); }
+.inc-head .inc-tie { white-space: nowrap; }
+@media (max-width: 359px), (min-width: 1024px) { .inc-head .inc-tie { white-space: normal; } }   
+.inc-head p { max-width: 40ch; font-size: var(--text-lg); line-height: var(--leading-body); color: var(--color-text-muted); text-wrap: pretty; }
+.inc-rows > li { display: grid; gap: var(--space-3); padding-block: var(--space-6); border-top: 1px solid var(--color-control-line); }
+.inc-rows > li:last-child { border-bottom: 1px solid var(--color-control-line); }
+.inc .n { font: var(--weight-semibold) var(--text-sm)/var(--leading-label) var(--font-sans); letter-spacing: var(--tracking-label); color: var(--color-feature); font-variant-numeric: tabular-nums; }
+.inc .t { font: var(--weight-semibold) var(--text-lg)/var(--leading-title) var(--font-sans); letter-spacing: var(--tracking-subheading); text-wrap: balance; }
+.inc .b { max-width: 60ch; color: var(--color-text-muted); text-wrap: pretty; }
+.inc .more { margin-top: var(--space-block); }
+.inc-photo { display: none; }
+@media (min-width: 768px) {
+  .inc-rows > li { padding-block: var(--space-7); }
+  .lay-a .inc-rows > li, .lay-d .inc-rows > li { grid-template-columns: var(--space-9) minmax(0, 1fr); column-gap: var(--space-3); row-gap: var(--space-3); }
+  .lay-a .inc-rows .n, .lay-d .inc-rows .n { grid-row: 1 / 3; padding-top: 3px; }
+  .lay-b .inc-rows > li { grid-template-columns: var(--space-9) minmax(0, 2fr) minmax(0, 3fr); column-gap: var(--space-5); align-items: baseline; }
+  .lay-c .inc-rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-column-gap); }
+  .lay-c .inc-rows > li { align-content: start; border-bottom: 0; }
+  .lay-c .inc-rows { border-bottom: 1px solid var(--color-control-line); }
+  .lay-c .inc-rows > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .lay-d .inc-photo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: var(--space-block); border-radius: var(--radius-md); box-shadow: var(--shadow-media); }
+}
+@media (min-width: 1024px) {
+  .inc-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--space-column-gap); align-items: start; }
+  .inc-grid > * { grid-column: 1 / -1; }
+  .lay-a .inc-head { grid-column: 1 / span 5; grid-row: 1 / span 2; position: sticky; top: calc(var(--space-5) + var(--space-9) + var(--space-7)); margin-bottom: 0; }
+  .lay-a .inc-rows, .lay-a .more { grid-column: 7 / -1; }
+  .lay-a .inc-rows > li:first-child { border-top: 0; padding-top: 0; }
+  .lay-b .inc-head { grid-column: 1 / span 8; }
+  .lay-b .inc-rows > li { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--space-column-gap); }
+  .lay-b .inc-rows .t { grid-column: 2 / span 4; }
+  .lay-b .inc-rows .b { grid-column: 6 / span 6; }
+  .lay-c .inc-head { grid-column: 1 / span 8; }
+  .lay-c .inc-rows { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 0; }
+  .lay-c .inc-rows > li:last-child:nth-child(odd) { grid-column: auto; }
+  .lay-c .inc-rows > li { padding-right: var(--space-4); }
+  .lay-d .inc-head { grid-column: 1 / span 8; }
+  .lay-d .inc-photo { grid-column: 1 / span 5; grid-row: 2 / span 2; position: sticky; top: calc(var(--space-5) + var(--space-9) + var(--space-7)); margin-bottom: 0; }
+  .lay-d .inc-rows, .lay-d .more { grid-column: 7 / -1; }
+  .lay-d .inc-rows > li:first-child { border-top: 0; padding-top: 0; }
+}

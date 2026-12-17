@@ -1,0 +1,7 @@
+{
+  "name": "endorsement",
+  "group": "Trust and proof",
+  "what": "What an endorser checked, as a list, and their quote.",
+  "id": "ab-07",
+  "script": false
+}

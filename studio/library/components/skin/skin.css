@@ -1,0 +1,233 @@
+/* Skin: the layers every component shares, set once on a wrapper (usually <body>):
+
+     <body data-skin data-shape="round" data-stroke="hair" data-depth="soft" data-fill="solid"
+           data-type="semibold" data-density="regular" data-motion="smooth" data-focus="ring">
+
+   Eight layers, each independent: shape, stroke, depth, fill, type, density, motion, focus. Each writes custom
+   properties; components only read them, so a new component gets the whole skin for free.
+   Colour still comes from the theme. Buttons already have these layers as attributes: skin.js passes the
+   skin to any button marked data-role="primary" or "secondary" (see the table there).
+   Component parts here are the plain versions (field, select, check, radio, switch, tabs, chips, badge, card,
+   slider). Their own layers (field style, label position, card layout) come in each component's own round.
+   Sources for every number and guardrail: RESEARCH.md beside this file. */
+
+/* Every variable rule below also sits on each descendant ("S, S *"). A custom property that uses var() is worked out
+   where it is declared, so this is what lets a section on a dark surface, or a field on hover, recompute its own edges,
+   fills and selected colours from its own colour roles instead of inheriting the page's. */
+[data-skin], [data-skin] * {
+  /* surface roles: a section on another background (data-surface) resets these by itself */
+  --s-text: var(--color-text); --s-muted: var(--color-text-muted);
+  --s-line: var(--color-control-line);          /* must reach 3:1 on the surface: it is what shows a field is there (WCAG 1.4.11) */
+  --s-border: var(--color-border);              /* decorative edges only: cards, dividers */
+  --s-surface: var(--color-surface); --s-field: var(--color-surface); --s-sunken: var(--color-surface-sunken);
+  --s-gap-c: var(--color-bg);                   /* colour behind a part, for gapped rings */
+  --s-sel: var(--color-selected, var(--color-primary)); --s-on-sel: var(--color-on-selected, var(--color-on-primary));   /* selected / on: the theme names it (--color-selected) when the main button colour fails 3:1 */
+  --s-focus: var(--color-focus-ring);
+  --sh: var(--shadow-rgb, 22 21 19);
+  /* light and shade for fills, contrast-locked like the buttons (--b-hi-k, --b-lo-k come from the theme) */
+  --s-hi: color-mix(in oklch, var(--s-sel), white var(--b-hi-k, 20%));
+  --s-lo: color-mix(in oklch, var(--s-sel), black var(--b-lo-k, 20%));
+  --s-lo2: color-mix(in oklch, var(--s-sel), black calc(var(--b-lo-k, 20%) / 2));
+  /* defaults = round, hair, soft, solid, semibold, regular, smooth, ring */
+  --s-r: 12px; --s-r-box: 16px; --s-r-mark: 4px; --s-r-badge: 8px;
+  --s-h: 48px; --s-pad: 16px; --s-fs: 1rem; --s-gap: 12px;
+  --s-weight: 600; --s-font: inherit; --s-tt: none; --s-ls: 0em; --s-style: normal;
+  /* label sizes stay on the type scale: t1 control labels (tabs, chips, options), t2 field labels, t3 badges */
+  --s-t1: var(--s-fs); --s-t2: .875rem; --s-t3: .75rem; --s-pad-box: 24px;
+  --s-dur: 220ms; --s-ease: cubic-bezier(.2, 0, 0, 1);
+  --s-fw: 2px; --s-fstyle: solid; --s-fo: 2px;
+}
+
+/* ---------- 1. Shape: one family of radii, not one number. Controls, containers, small marks and badges each get
+   their step, so a pill skin does not turn a card into a capsule (Material 3 shape scale, nested-radius rule). ---------- */
+[data-skin][data-shape="square"], [data-skin][data-shape="square"] * { --s-r: 0px;   --s-r-box: 0px;  --s-r-mark: 0px; --s-r-badge: 0px; }
+[data-skin][data-shape="sharp"], [data-skin][data-shape="sharp"] * { --s-r: 4px;   --s-r-box: 4px;  --s-r-mark: 4px; --s-r-badge: 4px; }
+[data-skin][data-shape="soft"], [data-skin][data-shape="soft"] * { --s-r: 8px;   --s-r-box: 12px; --s-r-mark: 4px; --s-r-badge: 4px; }
+[data-skin][data-shape="round"], [data-skin][data-shape="round"] * { --s-r: 12px;  --s-r-box: 16px; --s-r-mark: 4px; --s-r-badge: 8px; }
+[data-skin][data-shape="pill"], [data-skin][data-shape="pill"] * { --s-r: 999px; --s-r-box: 16px; --s-r-mark: 4px; --s-r-badge: 999px; }
+[data-skin][data-shape="squircle"], [data-skin][data-shape="squircle"] * { --s-r: 16px;  --s-r-box: 16px; --s-r-mark: 8px; --s-r-badge: 8px; }
+@supports (corner-shape: squircle) {
+  [data-skin][data-shape="squircle"], [data-skin][data-shape="squircle"] * { --s-r: 24px; --s-r-box: 32px; --s-r-mark: 8px; --s-r-badge: 12px; }   /* a superellipse needs a larger radius to look as round */
+  [data-skin][data-shape="squircle"] :is(.k-input, .k-box, .k-seg, .k-seg-ind, .k-chip, .k-badge, .k-card, .k-media) { corner-shape: squircle; }
+}
+
+/* ---------- 2. Stroke: how edges are drawn. Three kinds of part read it differently:
+   fields (must stay 3:1), unselected controls (box, track, chip) and containers (cards, decorative). ---------- */
+[data-skin], [data-skin] * { --s-field-edge: inset 0 0 0 1px var(--s-line); --s-ctl-edge: inset 0 0 0 1.5px var(--s-line); --s-box-edge: inset 0 0 0 1px var(--s-border); --s-ring: 0 0 #0000; --s-field-bg: var(--s-field); }
+/* none: no outlines; a field becomes a tinted well with a 3:1 line along the bottom so it is still findable */
+[data-skin][data-stroke="none"], [data-skin][data-stroke="none"] * { --s-field-edge: inset 0 -1.5px 0 var(--s-line); --s-field-bg: var(--s-sunken); --s-box-edge: 0 0 #0000; }
+[data-skin][data-stroke="line"], [data-skin][data-stroke="line"] * { --s-field-edge: inset 0 0 0 1.5px var(--s-text); --s-ctl-edge: inset 0 0 0 2px var(--s-text); --s-box-edge: inset 0 0 0 1.5px var(--s-text); }
+/* bevel: fields sink (shade at the top), raised parts catch light at the top */
+[data-skin][data-stroke="bevel"], [data-skin][data-stroke="bevel"] * { --s-field-edge: inset 0 0 0 1px var(--s-line), inset 0 2px 3px rgb(var(--sh) / .12);
+  --s-ctl-edge: inset 0 0 0 1.5px var(--s-line), inset 0 2px 2px rgb(var(--sh) / .10);
+  --s-box-edge: inset 0 1px 0 rgb(255 255 255 / .7), inset 0 0 0 1px var(--s-border); }
+/* double: a ring with a gap around containers and the selected part */
+[data-skin][data-stroke="double"], [data-skin][data-stroke="double"] * { --s-box-edge: inset 0 0 0 1px var(--s-border); --s-ring: 0 0 0 3px var(--s-gap-c), 0 0 0 4px var(--s-border); }
+
+/* ---------- 3. Depth: raised parts (thumbs, the selected tab) and floating parts (cards). Fields never get depth:
+   they are wells, not objects. ---------- */
+[data-skin], [data-skin] * { --s-raise: 0 0 #0000; --s-float: 0 0 #0000; }
+[data-skin][data-depth="soft"], [data-skin][data-depth="soft"] * { --s-raise: 0 1px 2px rgb(var(--sh) / .16), 0 2px 6px rgb(var(--sh) / .08); --s-float: 0 1px 2px rgb(var(--sh) / .06), 0 4px 14px rgb(var(--sh) / .07); }
+[data-skin][data-depth="layered"], [data-skin][data-depth="layered"] * { --s-raise: 0 1px 1px rgb(var(--sh) / .08), 0 2px 2px rgb(var(--sh) / .08), 0 4px 4px rgb(var(--sh) / .08);
+  --s-float: 0 1px 1px rgb(var(--sh) / .05), 0 2px 2px rgb(var(--sh) / .05), 0 4px 4px rgb(var(--sh) / .05), 0 8px 8px rgb(var(--sh) / .05), 0 16px 16px rgb(var(--sh) / .05), 0 32px 32px rgb(var(--sh) / .05); }
+[data-skin][data-depth="lifted"], [data-skin][data-depth="lifted"] * { --s-raise: 0 2px 4px rgb(var(--sh) / .12), 0 8px 16px -4px rgb(var(--sh) / .28); --s-float: 0 2px 4px rgb(var(--sh) / .05), 0 24px 48px -12px rgb(var(--sh) / .26); }
+[data-skin][data-depth="block"], [data-skin][data-depth="block"] * { --s-raise: 2px 2px 0 color-mix(in oklch, var(--s-text) 18%, transparent); --s-float: 8px 8px 0 color-mix(in oklch, var(--s-text) 12%, transparent); }
+[data-skin][data-depth="hard"], [data-skin][data-depth="hard"] * { --s-raise: 2px 2px 0 var(--s-text); --s-float: 6px 6px 0 var(--s-text); }
+
+/* ---------- 4. Fill: what anything selected or switched on is painted with ---------- */
+[data-skin], [data-skin] * { --s-on-img: none; }
+[data-skin][data-fill="tone"], [data-skin][data-fill="tone"] * { --s-on-img: linear-gradient(180deg, var(--s-hi), var(--s-sel) 50%, var(--s-lo2)); }
+[data-skin][data-fill="radial"], [data-skin][data-fill="radial"] * { --s-on-img: radial-gradient(120% 150% at 50% 0%, var(--s-hi), var(--s-sel) 55%, var(--s-lo2)); }
+[data-skin][data-fill="duo"], [data-skin][data-fill="duo"] * { --s-on-img: linear-gradient(115deg, var(--s-sel) 15%, oklch(from var(--s-sel) l c calc(h + 48))); }
+[data-skin][data-fill="grain"], [data-skin][data-fill="grain"] * { --s-on-img: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='0' intercept='.14'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"), linear-gradient(180deg, var(--s-sel), var(--s-lo2)); }
+/* ink: selected states use the text colour, the brand colour is kept for the main button only */
+[data-skin][data-fill="ink"], [data-skin][data-fill="ink"] * { --s-sel: var(--s-text) !important; --s-on-sel: var(--s-gap-c) !important; }
+
+/* ---------- 5. Type: the voice of every label (buttons, tabs, chips, badges, field labels). Typed text and body copy
+   never take it: caps or mono in what people type slows reading. ---------- */
+[data-skin][data-type="medium"], [data-skin][data-type="medium"] * { --s-weight: 500; }
+[data-skin][data-type="semibold"], [data-skin][data-type="semibold"] * { --s-weight: 600; }
+[data-skin][data-type="bold"], [data-skin][data-type="bold"] * { --s-weight: 700; }
+[data-skin][data-type="caps"], [data-skin][data-type="caps"] * { --s-weight: 600; --s-tt: uppercase; --s-ls: .08em; --s-t1: .75rem; --s-t2: .75rem; }
+[data-skin][data-type="monocaps"], [data-skin][data-type="monocaps"] * { --s-weight: 500; --s-tt: uppercase; --s-ls: .08em; --s-t1: .75rem; --s-t2: .75rem; --s-font: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+[data-skin][data-type="mono"], [data-skin][data-type="mono"] * { --s-weight: 500; --s-t1: .875rem; --s-font: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+[data-skin][data-type="serif"], [data-skin][data-type="serif"] * { --s-weight: 400; --s-t1: 1.25rem; --s-t2: 1rem; --s-t3: .875rem; --s-font: var(--font-serif); --s-style: italic; }
+[data-skin][data-density="large"]:is([data-type="caps"], [data-type="monocaps"]) { --s-t1: .875rem; }
+
+/* ---------- 6. Density: one control height, everything else follows it ---------- */
+[data-skin][data-density="compact"], [data-skin][data-density="compact"] * { --s-h: 40px; --s-pad: 12px; --s-fs: .875rem; --s-gap: 8px; --s-pad-box: 16px; }
+[data-skin][data-density="regular"], [data-skin][data-density="regular"] * { --s-h: 48px; --s-pad: 16px; --s-fs: 1rem; --s-gap: 12px; --s-pad-box: 24px; }
+[data-skin][data-density="large"], [data-skin][data-density="large"] * { --s-h: 56px; --s-pad: 24px; --s-fs: 1rem; --s-gap: 16px; --s-pad-box: 32px; }
+@media (pointer: coarse) { [data-skin][data-density="compact"], [data-skin][data-density="compact"] * { --s-h: 44px; } }   /* this library's touch floor */
+
+/* ---------- 7. Motion: one duration and curve for every state change ---------- */
+[data-skin][data-motion="none"], [data-skin][data-motion="none"] * { --s-dur: 0ms; }
+[data-skin][data-motion="crisp"], [data-skin][data-motion="crisp"] * { --s-dur: 120ms; --s-ease: cubic-bezier(.2, 0, 0, 1); }
+[data-skin][data-motion="smooth"], [data-skin][data-motion="smooth"] * { --s-dur: 220ms; --s-ease: cubic-bezier(.2, 0, 0, 1); }
+[data-skin][data-motion="spring"], [data-skin][data-motion="spring"] * { --s-dur: 420ms; --s-ease: cubic-bezier(.34, 1.56, .64, 1); }   /* overshoots, then settles */
+@media (prefers-reduced-motion: reduce) { [data-skin], [data-skin] * { --s-dur: 0ms !important; } }
+
+/* ---------- 8. Focus: keyboard only; every option is at least 2 px all round and uses the focus colour (WCAG 2.4.7, 2.4.13) ---------- */
+[data-skin][data-focus="ring"], [data-skin][data-focus="ring"] * { --s-fw: 2px; --s-fstyle: solid;  --s-fo: 2px; }
+[data-skin][data-focus="snug"], [data-skin][data-focus="snug"] * { --s-fw: 2px; --s-fstyle: solid;  --s-fo: 0px; }
+[data-skin][data-focus="thick"], [data-skin][data-focus="thick"] * { --s-fw: 3px; --s-fstyle: solid;  --s-fo: 3px; }
+[data-skin][data-focus="dashed"], [data-skin][data-focus="dashed"] * { --s-fw: 2px; --s-fstyle: dashed; --s-fo: 3px; }
+[data-skin] :is(.btn, .k-input, .k-seg [role="tab"], .k-chip, .k-switch, .k-card a, .k-range):focus-visible,
+[data-skin] :is(.k-check, .k-radio):has(input:focus-visible) .k-box {
+  outline: var(--s-fw) var(--s-fstyle) var(--s-focus); outline-offset: var(--s-fo); }
+[data-skin][data-stroke="double"] .btn:focus-visible { outline-offset: calc(var(--s-fo) + 6px); }
+
+/* Buttons on any surface: the skin's text colour stands in for the theme ink, so ink fills and hard or block shadows
+   still show on a dark section */
+[data-skin] .btn[data-fill="ink"]    { --b-bg: var(--s-text); --b-ink: var(--s-gap-c); }
+[data-skin] .btn[data-depth="hard"]  { --b-depth: 4px 4px 0 var(--s-text); }
+[data-skin] .btn[data-depth="block"] { --b-depth: 6px 6px 0 color-mix(in oklch, var(--s-text) 16%, transparent); }
+[data-skin] .btn[data-press="ledge"][data-depth="hard"]:is(.down, :active) { --b-depth: 0 0 0 var(--s-text); }
+
+/* =================== Parts =================== */
+[data-skin] .k-label { display: block; margin: 0 0 8px; color: var(--s-text); font-family: var(--s-font); font-weight: var(--s-weight); font-style: var(--s-style);
+  font-size: var(--s-t2); text-transform: var(--s-tt); letter-spacing: var(--s-ls); line-height: 1.3; }
+[data-skin] .k-hint { margin: 8px 0 0; color: var(--s-muted); font-size: .875rem; line-height: 1.45; }
+[data-skin] .k-err { margin: 8px 0 0; color: var(--color-error); font-size: .875rem; line-height: 1.45; display: flex; gap: 8px; align-items: flex-start; font-weight: 500; }
+[data-skin] .k-err svg { width: 16px; height: 16px; flex: none; margin-top: 2px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* field and select */
+[data-skin] .k-input { box-sizing: border-box; width: 100%; min-height: var(--s-h); padding: 0 var(--s-pad); border: 0; border-radius: var(--s-r);
+  background: var(--s-field-bg); color: var(--s-text); font: 400 16px/1.4 var(--font-sans);   /* 16 px: iOS zooms on anything smaller */
+  box-shadow: var(--s-field-edge); transition: box-shadow var(--s-dur) var(--s-ease), background-color var(--s-dur) var(--s-ease); appearance: none; -webkit-appearance: none; }
+[data-skin] .k-input::placeholder { color: var(--s-muted); opacity: 1; }
+@media (hover: hover) and (pointer: fine) { [data-skin] .k-input:hover { --s-line: var(--s-text); } }
+[data-skin] .k-input:focus-visible { --s-line: var(--s-text); }
+[data-skin] .k-input[aria-invalid="true"] { --s-line: var(--color-error); box-shadow: var(--s-field-edge), inset 0 0 0 1.5px var(--color-error); }
+/* a well keeps square bottom corners so its bottom line runs straight (Material filled field) */
+[data-skin][data-stroke="none"] .k-input { border-radius: min(var(--s-r), 12px) min(var(--s-r), 12px) 0 0; }
+[data-skin][data-stroke="none"] .k-input[aria-invalid="true"] { box-shadow: inset 0 -2px 0 var(--color-error); }
+[data-skin] .k-select { padding-inline-end: calc(var(--s-pad) + 32px); cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right var(--s-pad) center; background-size: 18px; }
+
+/* checkbox and radio: the native input sits invisibly over the drawn box, so clicks, keys and screen readers stay native */
+[data-skin] :is(.k-check, .k-radio) { position: relative; display: flex; align-items: center; gap: var(--s-gap); min-height: 44px; color: var(--s-text); font-size: var(--s-fs); cursor: pointer; }
+[data-skin] :is(.k-check, .k-radio) input { position: absolute; left: 0; top: 50%; width: 24px; height: 24px; margin: -12px 0 0; opacity: 0; cursor: pointer; }
+[data-skin] .k-box { --sz: calc(var(--s-h) * .42); box-sizing: border-box; display: grid; place-items: center; flex: none; width: var(--sz); height: var(--sz); min-width: 18px; min-height: 18px;
+  border-radius: var(--s-r-mark); background: var(--s-field); box-shadow: var(--s-ctl-edge); color: var(--s-on-sel);
+  transition: background-color var(--s-dur) var(--s-ease), box-shadow var(--s-dur) var(--s-ease), transform var(--s-dur) var(--s-ease); }
+[data-skin] .k-radio .k-box { border-radius: 50%; }
+[data-skin] .k-box svg { width: 72%; height: 72%; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 24; stroke-dashoffset: 24; transition: stroke-dashoffset var(--s-dur) var(--s-ease); }
+[data-skin] .k-radio .k-box::after { content: ""; width: 40%; height: 40%; border-radius: 50%; background: currentColor; transform: scale(0); transition: transform var(--s-dur) var(--s-ease); }
+[data-skin] :is(.k-check, .k-radio):has(input:checked) .k-box { background-color: var(--s-sel); background-image: var(--s-on-img); box-shadow: var(--s-raise); }
+[data-skin] .k-check:has(input:checked) .k-box svg { stroke-dashoffset: 0; }
+[data-skin] .k-radio:has(input:checked) .k-box::after { transform: scale(1); }
+[data-skin] :is(.k-check, .k-radio):active .k-box { transform: scale(.92); }
+
+/* switch: a button with role="switch"; the label sits next to it */
+[data-skin] .k-switch { --th: calc(var(--s-h) * .55); position: relative; flex: none; width: calc(var(--th) * 1.8); height: var(--th); min-height: 24px; padding: 0; border: 0; border-radius: calc(min(var(--s-r), 999px) * 2); font-size: inherit;
+  background: var(--s-sunken); box-shadow: var(--s-ctl-edge); cursor: pointer; transition: background-color var(--s-dur) var(--s-ease), box-shadow var(--s-dur) var(--s-ease); }
+[data-skin][data-shape="pill"] .k-switch, [data-skin][data-shape="round"] .k-switch, [data-skin][data-shape="squircle"] .k-switch { border-radius: 999px; }
+[data-skin] .k-switch::before { content: ""; position: absolute; inset: -10px 0; }   /* hit area reaches 44 px */
+[data-skin] .k-switch .k-thumb { position: absolute; top: 3px; inset-inline-start: 3px; width: calc(var(--th) - 6px); height: calc(var(--th) - 6px); border-radius: inherit;
+  background: var(--s-line); box-shadow: var(--s-raise); transition: transform var(--s-dur) var(--s-ease), background-color var(--s-dur) var(--s-ease); }
+[data-skin][data-shape="square"] .k-switch .k-thumb { border-radius: 0; }
+[data-skin] .k-switch[aria-checked="true"] { background-color: var(--s-sel); background-image: var(--s-on-img); box-shadow: none; }
+[data-skin] .k-switch[aria-checked="true"] .k-thumb { transform: translateX(calc(var(--th) * .8)); background: var(--s-on-sel); }
+[data-skin] .k-row { display: flex; align-items: center; justify-content: space-between; gap: var(--s-gap); min-height: 44px; color: var(--s-text); font-size: var(--s-fs); }
+
+/* segmented tabs: a track and one sliding indicator */
+[data-skin] .k-seg { position: relative; display: flex; padding: 4px; border-radius: calc(var(--s-r) + 4px); background: var(--s-sunken); box-shadow: var(--s-box-edge); }
+[data-skin][data-shape="pill"] .k-seg { border-radius: 999px; }
+[data-skin] .k-seg [role="tab"] { position: relative; z-index: 1; flex: 1; min-height: calc(var(--s-h) - 8px); padding: 0 var(--s-pad); border: 0; border-radius: var(--s-r); background: none; cursor: pointer;
+  color: var(--s-muted); font-family: var(--s-font); font-weight: var(--s-weight); font-style: var(--s-style); font-size: var(--s-t1); text-transform: var(--s-tt); letter-spacing: var(--s-ls);
+  transition: color var(--s-dur) var(--s-ease); }
+@media (pointer: coarse) { [data-skin] .k-seg [role="tab"] { min-height: 44px; } }
+[data-skin] .k-seg [role="tab"][aria-selected="true"] { color: var(--s-on-sel); }
+[data-skin] .k-seg-ind { position: absolute; z-index: 0; top: 4px; bottom: 4px; left: 0; width: var(--w, 0px); transform: translateX(var(--x, 4px)); border-radius: var(--s-r);
+  background-color: var(--s-sel); background-image: var(--s-on-img); box-shadow: var(--s-raise), var(--s-ring);
+  transition: transform var(--s-dur) var(--s-ease), width var(--s-dur) var(--s-ease); }
+
+/* chips: toggle buttons (aria-pressed) */
+[data-skin] .k-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+[data-skin] .k-chip { display: inline-flex; align-items: center; gap: 4px; min-height: max(36px, calc(var(--s-h) - 12px)); padding: 0 var(--s-pad); border: 0; cursor: pointer;
+  border-radius: var(--s-r-badge); background: var(--s-field); box-shadow: var(--s-ctl-edge); color: var(--s-text);
+  font-family: var(--s-font); font-weight: var(--s-weight); font-style: var(--s-style); font-size: var(--s-t1); text-transform: var(--s-tt); letter-spacing: var(--s-ls);
+  transition: background-color var(--s-dur) var(--s-ease), color var(--s-dur) var(--s-ease), box-shadow var(--s-dur) var(--s-ease); position: relative; }
+[data-skin] .k-chip::before { content: ""; position: absolute; inset: -4px 0; }   /* 44 px hit area on a 36 px chip */
+[data-skin] .k-chip svg { width: 0; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; transition: width var(--s-dur) var(--s-ease); }
+[data-skin] .k-chip[aria-pressed="true"] { background-color: var(--s-sel); background-image: var(--s-on-img); color: var(--s-on-sel); box-shadow: var(--s-raise); }
+[data-skin] .k-chip[aria-pressed="true"] svg { width: 16px; }
+@media (hover: hover) and (pointer: fine) { [data-skin] .k-chip:not([aria-pressed="true"]):hover { --s-line: var(--s-text); } }
+
+/* badge: not interactive, so it may be smaller than a target */
+[data-skin] .k-badge { display: inline-flex; align-items: center; gap: 8px; padding: 4px 8px; border-radius: var(--s-r-badge);
+  background-color: var(--s-sel); background-image: var(--s-on-img); color: var(--s-on-sel);
+  font-family: var(--s-font); font-weight: var(--s-weight); font-style: var(--s-style); font-size: var(--s-t3); line-height: 1.3; text-transform: var(--s-tt); letter-spacing: var(--s-ls); }
+[data-skin] .k-badge.soft { background: color-mix(in oklch, var(--s-text) 8%, transparent); color: var(--s-text); }
+[data-skin] .k-badge.soft::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+
+/* card: media inset by the padding, so its radius is the card's minus the padding (Material 3, optical roundness) */
+[data-skin] .k-card { --cp: 8px; display: grid; gap: 0; overflow: clip; border-radius: var(--s-r-box); background: var(--s-surface); color: var(--s-text);
+  box-shadow: var(--s-box-edge), var(--s-float), var(--s-ring); }
+[data-skin] .k-media { margin: var(--cp) var(--cp) 0; border-radius: max(0px, calc(var(--s-r-box) - var(--cp))); aspect-ratio: 16 / 9; overflow: hidden; }
+[data-skin][data-shape="square"] .k-card { --cp: 0px; }
+[data-skin] .k-card-body { padding: var(--s-pad-box); display: grid; gap: 8px; }
+[data-skin] .k-card h3 { margin: 0; font: 600 1.25rem/1.25 var(--font-sans); letter-spacing: -.01em; text-wrap: balance; }
+[data-skin] .k-card p { margin: 0; color: var(--s-muted); font-size: 1rem; line-height: 1.5; text-wrap: pretty; }
+[data-skin] .k-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+
+/* slider: the filled part of the track uses the fill layer, the thumb uses depth */
+[data-skin] .k-range { --p: 50%; width: 100%; height: 44px; margin: 0; font-size: inherit; background: none; appearance: none; -webkit-appearance: none; cursor: pointer; }
+[data-skin] .k-range::-webkit-slider-runnable-track { height: 6px; border-radius: 999px; background: linear-gradient(90deg, var(--s-sel) var(--p), var(--s-sunken) var(--p)); box-shadow: inset 0 0 0 1px color-mix(in oklch, var(--s-line) 50%, transparent); }
+[data-skin] .k-range::-moz-range-track { height: 6px; border-radius: 999px; background: var(--s-sunken); }
+[data-skin] .k-range::-moz-range-progress { height: 6px; border-radius: 999px; background: var(--s-sel); }
+[data-skin] .k-range::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 24px; margin-top: -9px; border-radius: min(var(--s-r-mark) * 2, 50%); border: 2px solid var(--s-sel);
+  background: var(--s-field); box-shadow: var(--s-raise); transition: transform var(--s-dur) var(--s-ease); }
+[data-skin] .k-range::-moz-range-thumb { width: 20px; height: 20px; border-radius: min(var(--s-r-mark) * 2, 50%); border: 2px solid var(--s-sel); background: var(--s-field); box-shadow: var(--s-raise); }
+[data-skin] .k-range:active::-webkit-slider-thumb { transform: scale(1.15); }
+[data-skin][data-shape="square"] .k-range::-webkit-slider-thumb { border-radius: 0; }
+
+/* Windows high contrast: the system draws edges, the skin's shadows drop */
+@media (forced-colors: active) {
+  [data-skin] :is(.k-input, .k-box, .k-switch, .k-chip, .k-seg, .k-card) { border: 1px solid CanvasText; }
+  [data-skin] :is(.k-switch[aria-checked="true"], .k-chip[aria-pressed="true"], .k-seg-ind) { background: Highlight; }
+  [data-skin] :is(.k-check, .k-radio):has(input:checked) .k-box { background: Highlight; }
+}

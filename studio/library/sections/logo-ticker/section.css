@@ -1,0 +1,21 @@
+/* logo-ticker: Plain grey logo ticker, no label. */
+.trust { --trust-pad: var(--space-8); --trust-gap: var(--space-8); --trust-k: .8; padding-block: var(--trust-pad); background: var(--color-bg); }
+@media (min-width: 768px) { .trust { --trust-k: .9; } }
+@media (min-width: 1024px) { .trust { --trust-pad: var(--space-9); --trust-gap: var(--space-9); --trust-k: 1; } }
+.trust-mq { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.trust-track { display: flex; width: max-content; }
+.trust-set { display: flex; align-items: center; gap: var(--trust-gap); margin: 0; padding: 0 var(--trust-gap) 0 0; list-style: none; }
+.trust-set > * { flex: none; display: flex; align-items: center; gap: var(--space-4); }
+.trust-set span { font-size: var(--text-sm); line-height: var(--leading-small); color: var(--color-text-muted); white-space: nowrap; }
+.trust-lg { display: block; width: auto; height: calc(var(--h) * var(--trust-k)); mix-blend-mode: multiply; }
+@media (prefers-reduced-motion: no-preference) {
+  .trust-track { animation: trust-run var(--duration-marquee) linear infinite; }
+  .trust-mq:hover .trust-track, .trust-mq:focus-within .trust-track { animation-play-state: paused; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .trust-mq { -webkit-mask-image: none; mask-image: none; }
+  .trust-track { display: block; width: auto; }
+  .trust-set { flex-wrap: wrap; justify-content: center; gap: var(--space-7) var(--space-8); padding: 0 var(--space-gutter); }
+  .trust-set[aria-hidden] { display: none; }
+}
+@keyframes trust-run { to { transform: translateX(-25%); } }

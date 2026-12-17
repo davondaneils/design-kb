@@ -1,0 +1,68 @@
+/* Skin for the section library. Load after core.css, skin.css and buttons.css, before the sections' own CSS is fine
+   (every rule here starts with [data-skin], so it wins over a section's plain rule).
+
+   The sections were drawn with the library's own tokens (tokens/base.css). Inside a skin those tokens point at the
+   skin, so one line on <body> reshapes all 33 sections:
+     radius   --radius-md (cards, panels) = the skin's container radius; --radius-sm (photos, small panels) = half of it;
+              --radius-control (tabs, filter pills, nav pills) = the skin's control radius. --radius-full stays a circle
+              (avatars, dots, step numbers), because a circle is a shape, not a style.
+     shadow   cards, photos and floating panels take the skin's depth: flat removes them, hard and block give offsets.
+     parts    tabs and filter pills, the booking form's fields, its option list.
+   Buttons follow through skin.js (data-role). Colour still comes only from the theme. */
+
+[data-skin], [data-skin] * {
+  --radius-md: var(--s-r-box);
+  --radius-sm: calc(var(--s-r-box) / 2);
+  --radius-control: var(--s-r-badge);
+  --shadow-card: var(--s-float);
+  --shadow-media: var(--s-raise);   /* photos sit lower than cards: a grid of floating photos reads as noise */
+  --shadow-float: var(--s-float);
+}
+
+/* Tabs and filter pills: chips in the skin's voice. Selected uses the skin's fill on the theme's selected colour. */
+[data-skin] :is(.ba-tab, .fq-tab, .wk-pill, .st-tab) {
+  border: 0; border-radius: var(--radius-control); background-color: var(--s-field); color: var(--s-text); box-shadow: var(--s-ctl-edge);
+  font-family: var(--s-font); font-weight: var(--s-weight); font-style: var(--s-style); text-transform: var(--s-tt); letter-spacing: var(--s-ls);
+  transition: background-color var(--s-dur) var(--s-ease), color var(--s-dur) var(--s-ease), box-shadow var(--s-dur) var(--s-ease); }
+[data-skin] :is(.ba-tab, .fq-tab, .wk-pill) { font-size: var(--s-t1); }
+[data-skin] .st-tab .st-who strong { font-family: var(--s-font); font-weight: var(--s-weight); font-style: var(--s-style); text-transform: var(--s-tt); letter-spacing: var(--s-ls); }
+[data-skin] :is(.ba-tab, .fq-tab, .st-tab)[aria-selected="true"], [data-skin] .wk-pill[aria-pressed="true"] {
+  background-color: var(--s-sel); background-image: var(--s-on-img); color: var(--s-on-sel); box-shadow: var(--s-raise), var(--s-ring); }
+[data-skin] .st-tab[aria-selected="true"] .st-who span { color: inherit; opacity: .8; }
+@media (hover: hover) and (pointer: fine) {
+  [data-skin] :is(.ba-tab, .fq-tab, .st-tab)[aria-selected="false"]:hover, [data-skin] .wk-pill:not([aria-pressed="true"]):hover { --s-line: var(--s-text); background-color: var(--s-field); }
+}
+[data-skin] :is(.ba-tab, .fq-tab, .wk-pill, .st-tab):focus-visible { outline: var(--s-fw) var(--s-fstyle) var(--s-focus); outline-offset: var(--s-fo); }
+
+/* Form controls (booking form, project filters): fields read the skin's stroke, shape and density; labels take its type */
+[data-skin] :is(.bk-form, .wk) .control { min-height: max(var(--s-h), 48px); border: 0; border-radius: var(--s-r); background-color: var(--s-field-bg); box-shadow: var(--s-field-edge);
+  transition: box-shadow var(--s-dur) var(--s-ease), background-color var(--s-dur) var(--s-ease); }
+[data-skin] .bk-form textarea.control { min-height: 144px; padding: 12px var(--s-pad); border-radius: min(var(--s-r), 16px); }
+[data-skin] :is(.bk-form, .wk) :is(input.control, select.control), [data-skin] .bk-form .select-btn { padding-inline: var(--s-pad); }
+[data-skin][data-stroke="none"] :is(.bk-form, .wk) .control { border-radius: min(var(--s-r), 12px) min(var(--s-r), 12px) 0 0; }
+@media (hover: hover) and (pointer: fine) { [data-skin] :is(.bk-form, .wk) .control:hover { --s-line: var(--s-text); } }
+[data-skin] :is(.bk-form, .wk) .control:focus-visible { --s-line: var(--s-text); outline: var(--s-fw) var(--s-fstyle) var(--s-focus); outline-offset: var(--s-fo); }
+[data-skin] .bk-form .control[aria-invalid="true"] { padding-left: var(--s-pad); box-shadow: var(--s-field-edge), inset 0 0 0 2px var(--color-error); }
+[data-skin] :is(.bk-form, .wk) .label { font-family: var(--s-font); font-weight: var(--s-weight); font-style: var(--s-style); text-transform: var(--s-tt); letter-spacing: var(--s-ls); }
+[data-skin]:is([data-type="caps"], [data-type="monocaps"]) .bk-form .label { font-size: .875rem; }
+[data-skin] .bk-form .list { border: 0; border-radius: var(--s-r-box); box-shadow: var(--s-box-edge), 0 1px 2px rgb(var(--sh) / .06), 0 4px 8px rgb(var(--sh) / .06), 0 16px 32px -8px rgb(var(--sh) / .18); }
+[data-skin] .bk-form .opt-row { border-radius: max(0px, calc(var(--s-r-box) - 6px)); }
+[data-skin] .bk-form .opt-row .tick { stroke: currentColor; }
+
+@media (forced-colors: active) {
+  [data-skin] :is(.ba-tab, .fq-tab, .wk-pill, .st-tab, .bk-form .control) { border: 1px solid CanvasText; }
+  [data-skin] :is(.ba-tab, .fq-tab, .st-tab)[aria-selected="true"], [data-skin] .wk-pill[aria-pressed="true"] { background: Highlight; color: HighlightText; }
+}
+
+/* Second lines and optional words keep sentence case: caps on two stacked lines, or on "optional", reads as shouting */
+[data-skin] .st-tab .st-who span, [data-skin] .bk-form .label .opt { text-transform: none; letter-spacing: 0; font-family: var(--font-sans); font-style: normal; }
+
+/* Nav: the sign-in pill is a second button in the skin's voice; nav links share the control radius */
+[data-skin] .vnav-login { border: 0; border-radius: var(--s-r); box-shadow: var(--s-ctl-edge);
+  font-family: var(--s-font); font-weight: var(--s-weight); font-style: var(--s-style); text-transform: var(--s-tt); letter-spacing: var(--s-ls); }
+[data-skin]:is([data-type="caps"], [data-type="monocaps"]) .vnav-login { font-size: .75rem; }
+@media (hover: hover) and (pointer: fine) { [data-skin] .vnav-login:hover { --s-line: var(--s-text); } }
+
+/* The nav's floating capsule takes the container radius, so a square skin gets a square bar; a pill skin keeps the capsule */
+[data-skin] .vnav.is-capsule .vnav-bar { border-radius: var(--s-r-box); }
+[data-skin][data-shape="pill"] .vnav.is-capsule .vnav-bar { border-radius: var(--vnav-h); }

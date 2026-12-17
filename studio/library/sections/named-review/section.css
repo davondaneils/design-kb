@@ -1,0 +1,47 @@
+/* named-review: One lead review with staff named, two short reviews under a rule. */
+.review { padding-block: var(--space-section); background: var(--sec-bg, var(--color-bg)); color: var(--color-text); font: var(--weight-regular) var(--text-base)/var(--leading-body) var(--font-sans); }
+.review, .review *, .review *::before, .review *::after { box-sizing: border-box; }
+.review .wrap { max-width: calc(var(--size-content-max) + 2 * var(--space-gutter)); margin-inline: auto; padding-inline: var(--space-gutter); }
+.review :where(h2, p, ul, dl, dt, dd, figure, blockquote) { margin: 0; }
+.review :where(ul) { padding: 0; list-style: none; }
+.review h2 { font: var(--weight-regular) var(--text-section)/var(--leading-section) var(--font-serif); letter-spacing: var(--tracking-heading); text-wrap: balance; margin-bottom: var(--space-8); }
+.review h2 em { font-style: italic; color: var(--color-accent); }
+.review figure { display: grid; gap: var(--space-4); }
+.review .rv-lbl { font: var(--weight-semibold) var(--text-sm)/var(--leading-label) var(--font-sans); letter-spacing: var(--tracking-label); color: var(--color-feature); }
+.review blockquote { font: italic var(--weight-regular) var(--text-lg)/var(--leading-title) var(--font-serif); letter-spacing: var(--tracking-subheading); text-wrap: pretty; }
+.review figcaption { margin-top: var(--space-2); }
+.review .rv-cr { position: relative; display: inline-flex; align-items: center; gap: var(--space-3); font-size: var(--text-sm); line-height: var(--leading-small); color: var(--color-text-muted); }
+.review .rv-g { flex: none; width: 16px; height: 16px; }
+.review .rv-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.review .rv-lead blockquote { font-size: var(--text-2xl); line-height: var(--leading-heading); }
+.review .rv-lead mark { background: none; font-style: normal; font-family: var(--font-sans); font-weight: var(--weight-semibold); font-size: 0.8em; color: var(--color-feature); box-shadow: inset 0 -1px 0 var(--color-feature-soft); }
+.review .rv-key { display: grid; margin-top: var(--space-3); border-top: 1px solid var(--color-border); }
+.review .rv-key > div { display: flex; justify-content: space-between; gap: var(--space-5); padding-block: var(--space-3); border-bottom: 1px solid var(--color-border); font-size: var(--text-sm); line-height: var(--leading-small); }
+.review .rv-key dt { font-weight: var(--weight-semibold); color: var(--color-feature); }
+.review .rv-key dd { color: var(--color-text-muted); text-align: right; }
+.review .rv-pair { display: grid; gap: var(--space-7); margin-top: var(--space-8); padding-top: var(--space-7); border-top: 2px solid var(--color-text); }
+.review .rv-pair blockquote { font-size: var(--text-base); line-height: var(--leading-body); }
+@media (min-width: 768px) {
+  .review .rv-key { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--space-column-gap); margin-top: var(--space-4); }
+  .review .rv-key > div { display: grid; gap: var(--space-1); justify-content: start; padding-block: var(--space-4); }
+  .review .rv-key dd { text-align: left; }
+  .review .rv-pair { gap: var(--space-8); }
+  .review .rv-pair figure { max-inline-size: var(--size-measure); }
+  .review .rv-pair blockquote { font-size: var(--text-lg); line-height: var(--leading-title); }
+}
+@media (min-width: 1024px) {
+  .review h2 { margin-bottom: var(--space-block); }
+  .review .rv-lead { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: var(--space-9); }
+  .review .rv-lead .rv-lbl { grid-area: 1 / 1; }
+  .review .rv-lead blockquote { grid-area: 2 / 1; }
+  .review .rv-lead figcaption { grid-area: 3 / 1; }
+  .review .rv-key { grid-area: 2 / 2 / 4 / 3; align-self: start; grid-template-columns: minmax(0, 1fr); margin-top: 0; }
+  .review .rv-key > div { display: flex; justify-content: space-between; gap: var(--space-5); padding-block: var(--space-4); }
+  .review .rv-key dd { text-align: right; }
+  .review .rv-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-9); margin-top: var(--space-block); padding-top: var(--space-8); }
+}
+@media (min-width: 1280px) {
+  .review .rv-lead { column-gap: var(--space-10); }
+  .review .rv-lead blockquote { font-size: var(--text-heading-3); }
+  .review .rv-pair { column-gap: var(--space-10); }
+}

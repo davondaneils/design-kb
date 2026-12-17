@@ -1,0 +1,7 @@
+{
+  "name": "named-review",
+  "group": "Trust and proof",
+  "what": "One lead review with staff named, two short reviews under a rule.",
+  "id": "pr-09",
+  "script": false
+}
