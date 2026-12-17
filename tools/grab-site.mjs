@@ -317,15 +317,16 @@ try {
       const xml = await r.text();
       const locs = [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => m[1].replace(/&amp;/g, '&'));
       const subs = locs.filter((l) => /\.xml(\?|$)/.test(l)).slice(0, 8);
+      const posts = new Set(); // blog posts from a WordPress post sitemap: read after the site's own pages
       for (const s of subs) {
-        try { const rr = await fetch(s, { headers: { 'User-Agent': UA_DESKTOP }, signal: AbortSignal.timeout(15_000) }); if (rr.ok) locs.push(...[...(await rr.text()).matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => m[1].replace(/&amp;/g, '&'))); } catch { /* skip */ }
+        try { const rr = await fetch(s, { headers: { 'User-Agent': UA_DESKTOP }, signal: AbortSignal.timeout(15_000) }); if (rr.ok) { const got = [...(await rr.text()).matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => m[1].replace(/&amp;/g, '&')); locs.push(...got); if (/post-sitemap|news-sitemap/i.test(s)) got.forEach((g) => posts.add(g)); } } catch { /* skip */ }
       }
       for (const l of locs) {
         if (/\.xml(\?|$)/.test(l)) continue;
         let u; try { u = new URL(l); } catch { continue; }
         const n = normUrl(u.href);
         if (queued.has(n) || SKIP.test(u.pathname)) continue;
-        queued.add(n); queue.push({ url: n, prio: BLOG.test(u.pathname) ? 5 : 3, order: order++, sitemapHost: bare(u.hostname) });
+        queued.add(n); queue.push({ url: n, prio: BLOG.test(u.pathname) ? 5 : posts.has(l) ? 4 : 3, order: order++, sitemapHost: bare(u.hostname) });
       }
       break;
     } catch { /* no sitemap */ }
@@ -371,9 +372,12 @@ try {
         let u; try { u = new URL(l.href); } catch { continue; }
         if (!/^https?:$/.test(u.protocol) || !sameSite(u) || SKIP.test(u.pathname)) continue;
         const nn = normUrl(u.href);
-        if (queued.has(nn)) continue;
+        const prio = BLOG.test(u.pathname) ? 5 : l.nav ? 1 : 2;
+        // A page the sitemap queued first (prio 3 or 4) moves up when the menu or a page links to it: otherwise a
+        // WordPress site's post sitemap (often 100+ posts) is read before the service and About pages the menu shows.
+        if (queued.has(nn)) { const q = queue.find((x) => x.url === nn); if (q && q.prio > prio) q.prio = prio; continue; }
         queued.add(nn);
-        queue.push({ url: nn, prio: BLOG.test(u.pathname) ? 5 : l.nav ? 1 : 2, order: order++ });
+        queue.push({ url: nn, prio, order: order++ });
       }
     } catch (e) {
       if (/HTTP 429/.test(msg(e)) && !next.retried) { politeMs = Math.min(8000, politeMs ? politeMs * 2 : 2500); queue.unshift({ ...next, prio: -1, retried: true }); continue; }

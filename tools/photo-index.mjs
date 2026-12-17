@@ -105,7 +105,9 @@ function check(tags, photos) {
 }
 
 // Small JPEG copies for the page, drawn by the browser so no image library is needed.
+// A big site would push the page past the 16 MiB an artifact page can hold, so thumbnails shrink as the count grows.
 async function thumbs(files) {
+  const big = files.length > 500, side = big ? 280 : 480, q = big ? 0.56 : 0.78;
   const browser = await launch();
   const out = {};
   try {
@@ -116,13 +118,13 @@ async function thumbs(files) {
       const res = await page.evaluate(async (items) => Promise.all(items.map((it) => new Promise((done) => {
         const im = new Image();
         im.onload = () => {
-          const s = Math.min(1, 480 / Math.max(im.naturalWidth, im.naturalHeight));
+          const s = Math.min(1, it.side / Math.max(im.naturalWidth, im.naturalHeight));
           const c = document.createElement('canvas'); c.width = Math.round(im.naturalWidth * s); c.height = Math.round(im.naturalHeight * s);
-          c.getContext('2d').drawImage(im, 0, 0, c.width, c.height); done([it.k, c.toDataURL('image/jpeg', 0.78)]);
+          c.getContext('2d').drawImage(im, 0, 0, c.width, c.height); done([it.k, c.toDataURL('image/jpeg', it.q)]);
         };
         im.onerror = () => done([it.k, null]);
         im.src = it.src;
-      }))), part.map((f) => ({ k: f.k, src: 'data:' + f.mime + ';base64,' + fs.readFileSync(f.path).toString('base64') })));
+      }))), part.map((f) => ({ k: f.k, side, q, src: 'data:' + f.mime + ';base64,' + fs.readFileSync(f.path).toString('base64') })));
       for (const [k, v] of res) out[k] = v;
     }
   } finally { await browser.close(); }
