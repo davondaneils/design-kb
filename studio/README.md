@@ -7,6 +7,7 @@ Public on purpose. Nothing here names a client or holds a client's facts, copy, 
 | File | What it is | When to use it |
 |---|---|---|
 | `site-blueprint.md` | The default sitemap, the rules every page follows, the sections for each page with the copy each section needs, and the day-one checklist | Day one of a build: agree the page list and section lists with the client, then brief the copywriter from it |
+| `../tools/grab-site.mjs` | Reads a client's current site: screenshots of every page on desktop and phone, every photo at full size, logos, contact sheets, a photo list with flags for stock or borrowed photos | Day one, right after the client is confirmed. Run `node tools/grab-site.mjs <site> --out <client's private folder>` (once: `npm ci` in `tools/`). Output never goes in this repo |
 | `library/` | Every section from the first full build, without the brand: HTML, CSS, JS, placeholder copy and photos, on shared tokens and a neutral theme | A reference for layout and behaviour. Section designs are not reused between clients (see below) |
 
 ## How a build uses it
