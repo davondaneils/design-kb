@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Photo index</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&display=swap">
+<!-- Built by tools/photo-index.mjs: the data line below is filled in per client. Layout: projects, then one project
+     (hero and best picks, before and after pairs, every photo), all photos with filters, and picks. -->
+<style>
+/* Layout: one column; project header, picks strip, pairs, then a filterable contact grid like a proof sheet. */
+:root{
+  --bg:#f5f7fa; --surface:#ffffff; --line:#dde3ea; --fg:#15233a; --muted:#566377;
+  --accent:#1f5fbf; --accent-ink:#ffffff; --hero:#b7791f; --skip:#b4413a; --pair:#2f7d5b;
+  --display:"Newsreader",Georgia,"Times New Roman",serif; --text:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1522;--surface:#162132;--line:#26344a;--fg:#e8edf4;--muted:#9aa8bc;--accent:#6ea2ef;--accent-ink:#0e1522;--hero:#e0a64a;--skip:#ef8a82;--pair:#6cc39b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1522;--surface:#162132;--line:#26344a;--fg:#e8edf4;--muted:#9aa8bc;--accent:#6ea2ef;--accent-ink:#0e1522;--hero:#e0a64a;--skip:#ef8a82;--pair:#6cc39b;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 var(--text)}
+.wrap{max-width:1240px;margin:0 auto;padding-block:32px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:40px}
+h1,h2{font-family:var(--display);font-weight:500;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.1}
+h2{font-size:24px}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.muted{color:var(--muted)}
+header{display:grid;gap:12px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 24px;font-variant-numeric:tabular-nums;color:var(--muted)}
+.stats b{color:var(--fg);font-weight:600}
+.svc{display:flex;flex-wrap:wrap;gap:6px}
+.tag{display:inline-flex;align-items:center;gap:4px;font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);white-space:nowrap}
+.q-hero{border-color:var(--hero);color:var(--hero)} .q-skip{border-color:var(--skip);color:var(--skip)} .q-pair{border-color:var(--pair);color:var(--pair)}
+section{display:grid;gap:16px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px}
+.picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.picks figure:first-child{grid-column:span 2;grid-row:span 2}
+figure{margin:0;position:relative;min-width:0}
+.ph{display:block;width:100%;height:100%;object-fit:cover;border-radius:6px;background:var(--line);cursor:zoom-in;border:0;padding:0}
+.ph img.lz{background:var(--line)}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;border-radius:6px}
+.picks figure{aspect-ratio:3/2}
+.badge{position:absolute;left:8px;top:8px;background:rgba(10,18,30,.72);color:#fff;font-size:12px;padding:2px 7px;border-radius:4px;font-variant-numeric:tabular-nums;pointer-events:none}
+.notes{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px 20px;display:grid;gap:8px}
+.notes ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:14px}
+.kv dt{color:var(--muted)} .kv dd{margin:0}
+.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:20px}
+.pair{display:grid;gap:8px;min-width:0}
+.pair-row{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.pair-row figure{aspect-ratio:4/3}
+.pair .befores{display:flex;gap:4px;overflow-x:auto;padding-bottom:2px}
+.pair .befores button{flex:0 0 64px;height:48px}
+.lbl{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:8px}
+.comps{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.comps figure{aspect-ratio:2/1}
+.filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+select{font:inherit;font-size:14px;padding:6px 10px;border-radius:6px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
+select:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.count{margin-left:auto;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.card{display:grid;gap:6px;align-content:start;min-width:0}
+.card figure{aspect-ratio:4/3}
+.card .meta{display:flex;flex-wrap:wrap;gap:4px}
+.card p{margin:0;font-size:13px;line-height:1.4}
+.card .why{color:var(--skip);font-size:12px}
+.card.is-skip figure{opacity:.55}
+dialog{border:0;padding:0;background:var(--surface);color:var(--fg);border-radius:10px;max-width:min(1100px,94vw);width:100%}
+dialog::backdrop{background:rgba(6,12,20,.78)}
+.lb{display:grid;grid-template-columns:minmax(0,2fr) minmax(220px,1fr)}
+.lb img{width:100%;height:100%;max-height:80vh;object-fit:contain;background:#000;display:block}
+.lb .side{padding:20px;display:grid;gap:10px;align-content:start}
+.lb .close{justify-self:end;font:inherit;font-size:14px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:6px;padding:4px 10px;cursor:pointer}
+@media (max-width:700px){.picks{grid-template-columns:1fr 1fr}.picks figure:first-child{grid-column:span 2;grid-row:auto}.lb{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pairs{grid-template-columns:1fr}}
+
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-family:var(--display);font-size:20px}
+nav{display:flex;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:3px}
+nav a{padding:6px 14px;border-radius:6px;color:var(--fg);text-decoration:none;font-size:14px;font-weight:500}
+nav a[aria-current="page"]{background:var(--fg);color:var(--bg)}
+nav a:focus-visible,.pcard:focus-visible,.back:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.pcard{display:grid;gap:10px;text-decoration:none;color:inherit;border-radius:10px;min-width:0}
+.pcard .cover{aspect-ratio:3/2;border-radius:8px;overflow:hidden;background:var(--line)}
+.pcard .cover img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s ease}
+.pcard:hover .cover img{transform:scale(1.02)}
+.pcard h3{font-family:var(--display);font-weight:500;font-size:21px;margin:0;line-height:1.2}
+.pcard .sub{font-size:13px;color:var(--muted)}
+.vid{display:inline-flex;align-items:center;gap:6px;font-size:13px}
+.vid::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--muted)}
+.vid.t::before{background:var(--pair)}
+.back{font-size:14px;color:var(--accent);text-decoration:none}
+.card .proj{font-size:12px;color:var(--muted)}
+.acts{display:flex;flex-wrap:wrap;gap:4px}
+.act{font:inherit;font-size:12px;padding:3px 9px;border-radius:6px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
+.act:hover{border-color:var(--accent)}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.howto{margin:8px 0 0;font-size:13px;color:var(--muted)}
+.howto kbd{font:inherit;font-size:12px;padding:1px 5px;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;background:var(--surface);color:var(--fg)}
+.act[aria-pressed="true"]{background:var(--hero);border-color:var(--hero);color:#fff}
+.card.picked figure{outline:3px solid var(--hero);outline-offset:2px;border-radius:6px}
+.fname{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--muted);word-break:break-all}
+.toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:8px 14px;border-radius:8px;font-size:14px;z-index:20}
+.how{font-size:14px}
+@media (prefers-reduced-motion:reduce){.pcard .cover img{transition:none}}
+.q-flag{border-color:var(--skip);color:var(--skip);border-style:dashed}
+</style>
+
+<div class="wrap" id="app"></div>
+<dialog id="lb"><div class="lb"><img id="lbImg" alt=""><div class="side" id="lbSide"></div></div></dialog>
+
+<script>
+const DATA=/*DATA*/null;
+const P=DATA.projects, $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const SERVICES=DATA.services||[];
+const BY={}; P.forEach(p=>{BY[p.slug]=p;p.idx={};p.rows.forEach(r=>p.idx[r.id]=r)});
+const row=(p,id)=>p.idx[id];
+const BLANK="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==";
+const IMG=(r,alt)=>`<img src="${r.img||BLANK}" alt="${alt}" loading="lazy">`;
+const pathOf=r=>r.web?"photo-index/photos/"+r.web:"site-grab/"+r.file;
+// Picks: saved with the published page when it offers storage (so Claude can read them), else in this browser.
+let db=null; const PICKS=new Map(); const key=(p,id)=>p.slug+"--"+id;
+const LS="photo-index-picks:"+DATA.business;
+function localDb(){let subs=[];const load=()=>{try{return JSON.parse(localStorage.getItem(LS)||"{}")}catch(e){return{}}};
+  const emit=()=>{const o=load();subs.forEach(f=>f({docs:Object.entries(o).map(([id,v])=>({id,data:()=>v}))}))};
+  const save=o=>{try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}emit()};
+  return{collection:()=>({onSnapshot:(f)=>{subs.push(f);setTimeout(emit,0)},doc:k=>({set:async v=>{const o=load();o[k]=v;save(o)},delete:async()=>{const o=load();delete o[k];save(o)}})})}}
+function toast(t){const e=document.createElement("div");e.className="toast";e.setAttribute("role","status");e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),t.length>40?4200:1800)}
+async function copy(t,label){try{await navigator.clipboard.writeText(t);toast(label+" copied")}catch(e){const ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast(label+" copied")}catch(_){toast("Select and copy: "+t)}ta.remove()}}
+const acts=(p,r)=>`<div class="acts">
+  ${db?`<button class="act" data-act="pick" data-p="${p.slug}" data-id="${r.id}" aria-pressed="${PICKS.has(key(p,r.id))}">${PICKS.has(key(p,r.id))?"Picked":"Pick"}</button>`:""}
+  <button class="act" data-act="path" data-p="${p.slug}" data-id="${r.id}">Copy file path</button></div>`;
+let svc=""; try{svc=localStorage.getItem("photo-index-svc")||""}catch(e){}
+if(svc&&!SERVICES.includes(svc))svc="";
+const qTag=r=>(r.quality==="hero"?'<span class="tag q-hero">Hero</span>':r.quality==="skip"?'<span class="tag q-skip">Skip</span>':r.quality==="detail"?'<span class="tag">Detail</span>':'<span class="tag">Usable</span>')+(r.flags?'<span class="tag q-flag">Flagged</span>':"");
+const fig=(p,id)=>{const r=row(p,id);return r?`<figure><button class="ph" data-p="${p.slug}" data-id="${id}" aria-label="Open photo ${id}: ${esc(r.desc)}">${IMG(r,esc(r.desc))}</button><span class="badge">#${id}</span></figure>`:""};
+const cnt=(p,s)=>p.rows.filter(r=>r.stage===s).length;
+const usable=p=>p.rows.filter(r=>r.quality!=="skip").length;
+const multi=P.length>1;
+const topBar=view=>`<div class="top"><div class="brand">${esc(DATA.business)} photo index</div><nav aria-label="Views">${multi?`<a href="#projects" ${view==="projects"?'aria-current="page"':""}>Projects</a>`:""}<a href="#all" ${view==="all"?'aria-current="page"':""}>All photos</a>${db?`<a href="#picks" ${view==="picks"?'aria-current="page"':""}>Picks <span id="pickCount">${PICKS.size||""}</span></a>`:""}</nav></div>`;
+const chips=()=>`<div class="chips" role="group" aria-label="Filter by service"><button class="chip" data-svc="" aria-pressed="${!svc}">All services</button>${SERVICES.map(s=>{const n=P.filter(p=>p.meta.project_services.includes(s)).length;return n?`<button class="chip" data-svc="${esc(s)}" aria-pressed="${svc===s}">${esc(s)} <span class="muted">${n}</span></button>`:""}).join("")}</div>`;
+const svcTags=p=>`<div class="svc">${p.meta.project_services.map(s=>`<span class="tag">${esc(s)}</span>`).join("")}</div>`;
+
+function viewProjects(){
+  const list=P.filter(p=>!svc||p.meta.project_services.includes(svc));
+  const all=P.flatMap(p=>p.rows);
+  return `${topBar("projects")}
+  <header><h1>Projects</h1>
+   <div class="stats"><span><b>${P.length}</b> projects</span><span><b>${all.length}</b> photos from the site</span><span><b>${all.filter(r=>r.quality!=="skip").length}</b> usable</span><span><b>${all.filter(r=>r.befores).length}</b> before and after pairs</span><span class="muted">Made ${esc(DATA.made)}</span></div></header>
+  <section>${chips()}
+  <div class="pgrid">${list.map(p=>{const h=row(p,p.meta.hero)||p.rows[0];return `<a class="pcard" href="#p-${p.slug}">
+    <div class="cover">${IMG(h,esc(h.desc))}</div>
+    <div><h3>${esc(p.public)}</h3>${p.meta.area?`<div class="sub">${esc(p.meta.area)}</div>`:""}</div>
+    ${svcTags(p)}
+    <div class="stats" style="font-size:13px"><span><b>${p.rows.length}</b> photos</span><span><b>${usable(p)}</b> usable</span><span><b>${p.rows.filter(r=>r.quality==="hero").length}</b> hero</span>${cnt(p,"before")?`<span><b>${cnt(p,"before")}</b> before</span>`:""}</div></a>`}).join("")}</div></section>`;
+}
+
+function viewProject(p){
+  const R=p.rows,M=p.meta,picks=[M.hero,...M.best.filter(i=>i!==M.hero)].filter(i=>row(p,i)).slice(0,9);
+  const pairs=R.filter(r=>r.befores&&r.befores.length).sort((a,b)=>a.room.localeCompare(b.room));
+  return `${topBar("")}
+  <header>${multi?`<a class="back" href="#projects">← All projects</a>`:""}
+  <h1>${esc(p.public)}</h1>${M.area?`<div class="muted">${esc(M.area)}</div>`:""}
+  <div class="stats"><span><b>${R.length}</b> photos</span><span><b>${cnt(p,"after")}</b> after</span>${cnt(p,"before")?`<span><b>${cnt(p,"before")}</b> before</span>`:""}${cnt(p,"before/after")?`<span><b>${cnt(p,"before/after")}</b> before/after made by the client</span>`:""}<span><b>${R.filter(r=>r.quality==="skip").length}</b> skipped</span></div>
+  ${svcTags(p)}${M.notes?`<div class="muted" style="font-size:14px">${esc(M.notes)}</div>`:""}</header>
+  ${picks.length?`<section><div class="sec-head"><h2>Suggested hero and best picks</h2><span class="muted">Hero is the large one. Click any photo to see its tags.</span></div>
+  <div class="picks">${picks.map(i=>fig(p,i)).join("")}</div></section>`:""}
+  ${pairs.length?`<section><div class="sec-head"><h2>Before and after, matched by room</h2><span class="muted">Each after photo with the before shots of the same room</span></div>
+  <div class="pairs">${pairs.map(r=>`<div class="pair"><div class="pair-row">${fig(p,r.befores[0])}${fig(p,r.id)}</div>
+    <div class="lbl"><span>${esc(r.room)}</span><span>${r.befores.length} before shot${r.befores.length>1?"s":""}</span></div>
+    ${r.befores.length>1?`<div class="befores">${r.befores.slice(1).map(b=>`<button class="ph" data-p="${p.slug}" data-id="${b}" aria-label="Open before photo ${b}">${IMG(row(p,b),"")}</button>`).join("")}</div>`:""}</div>`).join("")}</div></section>`:""}
+  ${cnt(p,"before/after")?`<section><div class="sec-head"><h2>Before/after images the client already made</h2></div><div class="comps">${R.filter(r=>r.stage==="before/after").map(r=>fig(p,r.id)).join("")}</div></section>`:""}
+  <section><div class="sec-head"><h2>Every photo in this project</h2></div>${filters(false)}<div class="grid" id="grid"></div></section>`;
+}
+function viewPicks(){
+  const list=[...PICKS.values()].sort((a,b)=>(a.at||0)-(b.at||0)).map(v=>({p:BY[v.slug],r:BY[v.slug]&&row(BY[v.slug],v.id)})).filter(x=>x.r);
+  return `${topBar("picks")}<header><h1>Picks</h1><div class="muted how">Photos you picked for the design. Tell Claude "use my picks for section 5" and it places these files. On the published page picks are saved with the page, so Claude can read them; opened as a file, they stay in this browser, so copy the list.</div>
+  <div class="acts"><button class="act" id="copyList">Copy the list</button>${list.length?`<button class="act" id="clearPicks">Clear all picks</button>`:""}</div></header>
+  ${list.length?`<div class="grid">${list.map(({p,r})=>`<div class="card picked">${fig(p,r.id)}<div class="meta"><span class="tag">${esc(r.room)}</span><span class="tag">${r.orient}</span></div>${multi?`<span class="proj">${esc(p.public)}</span>`:""}<div class="fname">${esc(pathOf(r))}</div>${acts(p,r)}</div>`).join("")}</div>`
+   :`<div class="notes"><b>No picks yet.</b><span class="muted">Open All photos and press Pick under any photo. It shows up here.</span></div>`}`;
+}
+function viewAll(){
+  return `${topBar("all")}<header><h1>All photos</h1><div class="muted">Every photo from the site, tagged. Pick a service to see what there is for that page. Skipped photos are greyed out with the reason.</div></header>
+  <section>${filters(true)}<div class="grid" id="grid"></div></section>`;
+}
+function filters(all){
+  const rows=all?P.flatMap(p=>p.rows):cur.rows;
+  const rooms=[...new Set(rows.map(r=>r.room))].sort();
+  const stages=["after","before","during","before/after","other"].filter(s=>rows.some(r=>r.stage===s));
+  return `<div class="filters" role="group" aria-label="Filter photos">
+   ${all&&multi?`<select id="fP" aria-label="Project"><option value="">All projects</option>${P.map(p=>`<option value="${p.slug}">${esc(p.public)}</option>`).join("")}</select>`:""}
+   <select id="fSvc" aria-label="Service"><option value="">All services</option>${SERVICES.filter(s=>rows.some(r=>r.services.includes(s))).map(s=>`<option ${s===svc&&all?"selected":""}>${esc(s)}</option>`).join("")}</select>
+   <select id="fRoom" aria-label="Room"><option value="">All rooms</option>${rooms.map(s=>`<option>${esc(s)}</option>`).join("")}</select>
+   <select id="fStage" aria-label="Stage"><option value="">All stages</option>${stages.map(s=>`<option value="${s}">${s[0].toUpperCase()+s.slice(1)}</option>`).join("")}</select>
+   <select id="fQ" aria-label="Quality"><option value="">Any quality</option><option value="use" ${all?"selected":""}>Not skipped</option><option value="hero">Hero</option><option value="usable">Usable</option><option value="detail">Detail</option><option value="skip">Skip</option><option value="flag">Flagged</option></select>
+   <select id="fO" aria-label="Shape"><option value="">Any shape</option><option>landscape</option><option>portrait</option><option>square</option></select>
+   <span class="count" id="count"></span></div>`;
+}
+const order={"after":0,"before/after":1,"during":2,"before":3,"other":4}, qo={hero:0,usable:1,detail:2,skip:3};
+let cur=null, isAll=false;
+function drawGrid(){
+  const v=id=>{const e=$(id);return e?e.value:""};
+  const f={p:v("#fP"),s:v("#fSvc"),r:v("#fRoom"),st:v("#fStage"),q:v("#fQ"),o:v("#fO")};
+  if(isAll){svc=f.s;try{localStorage.setItem("photo-index-svc",svc)}catch(e){}}
+  const src=isAll?P.filter(p=>!f.p||p.slug===f.p):[cur];
+  const okQ=r=>!f.q||(f.q==="use"?r.quality!=="skip":f.q==="flag"?!!r.flags:r.quality===f.q);
+  const list=src.flatMap(p=>p.rows.map(r=>({p,r}))).filter(({r})=>(!f.s||r.services.includes(f.s))&&(!f.r||r.room===f.r)&&(!f.st||r.stage===f.st)&&okQ(r)&&(!f.o||r.orient===f.o))
+   .sort((a,b)=>order[a.r.stage]-order[b.r.stage]||qo[a.r.quality]-qo[b.r.quality]||a.r.room.localeCompare(b.r.room)||a.r.id-b.r.id);
+  const total=src.reduce((a,p)=>a+p.rows.length,0);
+  $("#count").textContent=`${list.length} of ${total} photos`;
+  $("#grid").innerHTML=list.map(({p,r})=>`<div class="card${r.quality==="skip"?" is-skip":""}${PICKS.has(key(p,r.id))?" picked":""}">${fig(p,r.id)}
+    <div class="meta">${qTag(r)}<span class="tag">${esc(r.room)}</span><span class="tag">${r.orient}</span></div>
+    ${isAll&&multi?`<span class="proj">${esc(p.public)}</span>`:""}<p>${esc(r.desc)}</p>${r.reason?`<span class="why">${esc(r.reason)}</span>`:""}${acts(p,r)}</div>`).join("");
+}
+function route(){
+  const h=location.hash.slice(1)||(multi?"projects":"p-"+P[0].slug);
+  cur=null;isAll=false;
+  if(h.startsWith("p-")&&BY[h.slice(2)]){cur=BY[h.slice(2)];$("#app").innerHTML=viewProject(cur)}
+  else if(h==="all"){isAll=true;$("#app").innerHTML=viewAll()}
+  else if(h==="picks"&&db){$("#app").innerHTML=viewPicks()}
+  else if(multi)$("#app").innerHTML=viewProjects();
+  else{cur=P[0];$("#app").innerHTML=viewProject(cur)}
+  if($("#grid")){document.querySelectorAll(".filters select").forEach(s=>s.addEventListener("change",drawGrid));drawGrid()}
+  window.scrollTo(0,0);
+}
+document.addEventListener("click",e=>{
+  const c=e.target.closest(".chip");if(c){svc=c.dataset.svc;try{localStorage.setItem("photo-index-svc",svc)}catch(_){ }route();return}
+  const a=e.target.closest(".act");
+  if(a){
+    if(a.id==="copyList"){copy([...PICKS.values()].map(v=>"#"+v.id+" "+v.path).join("\n"),"List");return}
+    if(a.id==="clearPicks"){Promise.all([...PICKS.keys()].map(k=>db.collection("picks").doc(k).delete())).catch(()=>toast("Could not clear picks"));return}
+    const p=BY[a.dataset.p],r=row(p,+a.dataset.id);
+    if(a.dataset.act==="path")copy(pathOf(r),"File path");
+    if(a.dataset.act==="pick"){const k=key(p,r.id),ref=db.collection("picks").doc(k);
+      (PICKS.has(k)?ref.delete():ref.set({slug:p.slug,id:r.id,path:pathOf(r),project:p.project,room:r.room,at:Date.now()})).catch(()=>toast("Could not save the pick"))}
+    return}
+  const b=e.target.closest(".ph");if(!b)return;const p=BY[b.dataset.p],r=row(p,+b.dataset.id);
+  $("#lbImg").src=r.img||BLANK;$("#lbImg").alt=r.desc;
+  $("#lbSide").innerHTML=`<button class="close" id="lbClose">Close</button><div class="eyebrow">${esc(p.public)} · Photo #${r.id}</div><div style="font-size:16px">${esc(r.desc)}</div>
+  <div style="display:flex;flex-wrap:wrap;gap:4px">${qTag(r)}<span class="tag">${esc(r.room)}</span><span class="tag">${r.stage}</span><span class="tag">${r.orient}</span></div>
+  <div class="fname">${esc(pathOf(r))}</div>${acts(p,r)}
+  <dl class="kv"><dt>Services</dt><dd>${esc(r.services.join(", ")||"None")}</dd><dt>Full size</dt><dd>${r.w} × ${r.h}</dd><dt>On pages</dt><dd style="word-break:break-all">${esc(r.pages)}</dd>
+  ${r.alt?`<dt>Alt text now</dt><dd>${esc(r.alt)}</dd>`:""}
+  ${r.pair!=null?`<dt>After photo</dt><dd>#${r.pair}</dd>`:""}${r.befores?`<dt>Before photos</dt><dd>${r.befores.map(x=>"#"+x).join(", ")}</dd>`:""}
+  ${r.reason?`<dt>Skipped</dt><dd>${esc(r.reason)}</dd>`:""}${r.flags?`<dt>Flagged</dt><dd>${esc(r.flags)}. Check with the client before using it.</dd>`:""}</dl>`;
+  if(!$("#lb").open)$("#lb").showModal();$("#lbClose").onclick=()=>$("#lb").close();});
+$("#lb").addEventListener("click",e=>{if(e.target.id==="lb")$("#lb").close()});
+window.addEventListener("hashchange",route); route();
+(async()=>{
+ try{db=await window.claude?.use?.("db")}catch(e){}
+ if(!db)db=localDb();
+ db.collection("picks").onSnapshot(s=>{PICKS.clear();s.docs.forEach(d=>PICKS.set(d.id,d.data()));refresh()},()=>{});
+ refresh()})();
+function refresh(){const h=location.hash.slice(1);
+  if(h==="picks"||!$("#grid")){const y=window.scrollY;route();window.scrollTo(0,y);return}
+  const pc=$("#pickCount");if(pc)pc.textContent=PICKS.size||"";
+  if(!document.querySelector('nav a[href="#picks"]')){document.querySelector("nav").insertAdjacentHTML("beforeend",'<a href="#picks">Picks <span id="pickCount">'+(PICKS.size||"")+'</span></a>')}
+  const y=window.scrollY;drawGrid();window.scrollTo(0,y);
+  document.querySelectorAll('#lbSide .act[data-act="pick"]').forEach(b=>{const on=PICKS.has(b.dataset.p+"--"+b.dataset.id);b.setAttribute("aria-pressed",on);b.textContent=on?"Picked":"Pick"})}
+</script>
+</html>
