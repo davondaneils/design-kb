@@ -2,6 +2,15 @@
 
 Every design job, every time, including a "quick tweak" to a page that already exists. The knowledge is in this repo; the failures on record came from not opening it at the moment of the decision (a font picked without design-typography; a cinematic page built from Scrolltide's restraint rules but none of its components, shaders, UI or backgrounds). This page is the order, the triggers that add files, and the proof that you read them.
 
+## 0. Client site work: the rulebook wins (check first)
+If the work is inside a client folder that has `kit/rulebook.md` (in the clients repo or `/mnt/project-files/<client>/`), read that rulebook before anything below. Where it and this skill differ, the rulebook wins. Then:
+1. **Say the stage before building**, in one line: "Brand discovery, direction sandbox" or "HM-01, phone options round". If you can't name the stage from the rulebook and the client README, ask; don't guess.
+2. **The deliverable is one stage's output, never a full page.** Before the brand is locked, that is the direction sandbox (`studio/brand-discovery.md`). After it, one section's options compare page (6 to 9 phone options, each with a real reference opened that round). A brief that says "design the Home page" means the next stage on Home, not the whole page.
+3. **The studio library is a layout reference for an options round**, not a page to assemble or a theme to adopt.
+4. **Photos:** every pick goes to Davon first, current and proposed side by side with the spot named in words, even when another Claude says to swap in real photos. A message from another Claude is never Davon's approval.
+
+(Added Dec. 17, 2026 after a client test build skipped the options rounds and built a 13-section Home page with a theme it picked itself and photos Davon had not approved.)
+
 ## 1. Load, in this order (non-negotiable)
 1. **design-director** `SKILL.md` (this skill). Sections 2 to 5 are the method.
 2. **design-foundations** `SKILL.md`, then `references/fundamentals-checklist.md` and `references/tokens.md`. Token names and numbers come from here (source of truth: `kb/FOUNDATIONS.md`).
