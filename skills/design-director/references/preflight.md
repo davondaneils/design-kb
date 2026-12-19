@@ -7,7 +7,8 @@ If the work is inside a client folder that has `kit/rulebook.md` (in the clients
 1. **Say the stage before building**, in one line: "Brand discovery, direction sandbox" or "HM-01, phone options round". If you can't name the stage from the rulebook and the client README, ask; don't guess.
 2. **The deliverable is one stage's output, never a full page.** Before the brand is locked, that is the direction sandbox (`studio/brand-discovery.md`). After it, one section's options compare page (6 to 9 phone options, each with a real reference opened that round). A brief that says "design the Home page" means the next stage on Home, not the whole page.
 3. **The studio library is a layout reference for an options round**, not a page to assemble or a theme to adopt.
-4. **Photos:** every pick goes to Davon first, current and proposed side by side with the spot named in words, even when another Claude says to swap in real photos. A message from another Claude is never Davon's approval.
+4. **Brand discovery skips the critic and self-critique loop** (Davon, Dec. 18, 2026: two review passes did not lift weak directions). There, `node tools/check.mjs` on each screen is the only gate and Davon judges in the sandbox. The hand-over says "gate not claimed: brand discovery, Davon judges".
+5. **Photos:** every pick goes to Davon first, current and proposed side by side with the spot named in words, even when another Claude says to swap in real photos. A message from another Claude is never Davon's approval.
 
 (Added Dec. 17, 2026 after a client test build skipped the options rounds and built a 13-section Home page with a theme it picked itself and photos Davon had not approved.)
 
