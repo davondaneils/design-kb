@@ -1,0 +1,1976 @@
+{
+ "url": "https://www.eightsleep.com/",
+ "measuredAt": "2026-12-19T20:10:45.459Z",
+ "method": "Playwright Chromium, getComputedStyle on visible elements, light scheme, after scroll-through and fonts.ready",
+ "widths": {
+  "390": {
+   "status": 200,
+   "finalUrl": "https://www.eightsleep.com/",
+   "width": 390,
+   "h1Style": {
+    "font": "\"Bethany Elingston\" 44px/46.2px w500 ls normal",
+    "color": "#ffffff",
+    "top": -11553,
+    "width": 350,
+    "align": "center"
+   },
+   "title": "Eight Sleep Pod 6 | Intelligent Bed Cooling & Heating",
+   "description": "Fall asleep faster and stay asleep longer with personalized cooling and heating for each side of the bed. Pod 6 reduces snoring and works with any mattress.",
+   "pageHeight": 900,
+   "bodyBg": "#ffffff",
+   "htmlBg": "#000000 a0",
+   "fontsLoaded": [
+    "NeueMontreal 200 800 normal",
+    "plexMono 400 normal",
+    "plexMono 500 normal",
+    "Bethany Elingston 400 normal",
+    "oswaldFont 200 700 normal"
+   ],
+   "families": [
+    {
+     "v": "NeueMontreal, \"NeueMontreal Fallback\"",
+     "n": 10228
+    },
+    {
+     "v": "\"Bethany Elingston\", serif",
+     "n": 2898
+    },
+    {
+     "v": "plexMono, \"plexMono Fallback\"",
+     "n": 31
+    },
+    {
+     "v": "oswaldFont, \"oswaldFont Fallback\"",
+     "n": 26
+    }
+   ],
+   "typeScale": [
+    {
+     "v": "14px / lh 21px / w400 / ls 0.18px",
+     "n": 1848,
+     "ex": "blockquote: “My wife was always cold, I’m always warm. Now we can split "
+    },
+    {
+     "v": "12px / lh 14.4px / w400 / ls 0.12px",
+     "n": 1821,
+     "ex": "h2: Disclaimers"
+    },
+    {
+     "v": "15px / lh 19.5px / w400 / ls normal",
+     "n": 1456,
+     "ex": "p: 7-8 hours usually. Really dialed in my sleep with Eight Slee"
+    },
+    {
+     "v": "16px / lh 22.4px / w400 / ls 0.16px",
+     "n": 1156,
+     "ex": "p: Cools, heats, and tracks sleep and health metrics on both si"
+    },
+    {
+     "v": "16px / lh 24px / w400 / ls 0.18px",
+     "n": 1004,
+     "ex": "blockquote: “The Pod ended our thermostat battles and gave us perfect sl"
+    },
+    {
+     "v": "15px / lh 19.6px / w400 / ls 0.014px",
+     "n": 859,
+     "ex": "span: Set your side of the bed to your ideal temperature, from 55°"
+    },
+    {
+     "v": "10px / lh 15px / w400 / ls 0.36px",
+     "n": 588,
+     "ex": "p: Race car driver"
+    },
+    {
+     "v": "16px / lh 22.4px / w400 / ls normal",
+     "n": 541,
+     "ex": "p: Cool or heat your side just how you like it, from 55°F to 11"
+    },
+    {
+     "v": "9.1px / lh 13.65px / w500 / ls -0.273px",
+     "n": 436,
+     "ex": "span: 7:10 PM · Jul 10, 2023"
+    },
+    {
+     "v": "22px / lh 24px / w500 / ls 0.18px",
+     "n": 257,
+     "ex": "h3: An intelligent mattress Cover"
+    },
+    {
+     "v": "14px / lh 21px / w500 / ls 0.36px",
+     "n": 248,
+     "ex": "p: Charles Leclerc"
+    },
+    {
+     "v": "32px / lh 35.2px / w500 / ls 0.44px",
+     "n": 237,
+     "ex": "span: What’s the Pod?"
+    },
+    {
+     "v": "14px / lh 20px / w400 / ls normal",
+     "n": 231,
+     "ex": "span: Clinical research"
+    },
+    {
+     "v": "11.2px / lh 16.8px / w700 / ls -0.336px",
+     "n": 196,
+     "ex": "span: Mark Zuckerberg"
+    },
+    {
+     "v": "11.2px / lh 16.8px / w400 / ls -0.336px",
+     "n": 190,
+     "ex": "span: @zuck"
+    },
+    {
+     "v": "14px / lh 19.6px / w400 / ls normal",
+     "n": 182,
+     "ex": "span: Eight Sleep Member"
+    },
+    {
+     "v": "16px / lh 20.32px / w500 / ls 0.16px",
+     "n": 137,
+     "ex": "h3: The Pod leads to improved sleep quality."
+    },
+    {
+     "v": "16px / lh 19px / w400 / ls 0.121875px",
+     "n": 136,
+     "ex": "h3: Try risk-free for 30 nights"
+    },
+    {
+     "v": "32px / lh 35.2px / w400 / ls 0.44px",
+     "n": 130,
+     "ex": "p: Deep sleep, deeper cooling"
+    },
+    {
+     "v": "18px / lh 25.2px / w500 / ls 0.16px",
+     "n": 104,
+     "ex": "span: Shop the sale"
+    },
+    {
+     "v": "16px / lh 22px / w400 / ls 0.18px",
+     "n": 101,
+     "ex": "span: Same Pod 6 technology, now available for Twin and Twin XL or"
+    },
+    {
+     "v": "12px / lh 20.4px / w400 / ls normal",
+     "n": 100,
+     "ex": "p: By signing up here I agree to receive Eight Sleep's email ne"
+    },
+    {
+     "v": "18px / lh 25.2px / w700 / ls normal",
+     "n": 96,
+     "ex": "span: Marni"
+    },
+    {
+     "v": "22px / lh 26px / w400 / ls 0.22px",
+     "n": 92,
+     "ex": "p: Optimal for one sleeper, on one side of the bed"
+    }
+   ],
+   "textColors": [
+    {
+     "v": "#ffffff",
+     "n": 3947
+    },
+    {
+     "v": "#000000",
+     "n": 2381
+    },
+    {
+     "v": "#878584",
+     "n": 1822
+    },
+    {
+     "v": "#151514",
+     "n": 1643
+    },
+    {
+     "v": "#f0f0f0",
+     "n": 719
+    },
+    {
+     "v": "#8e8e8e",
+     "n": 626
+    },
+    {
+     "v": "#4d4d4d",
+     "n": 492
+    },
+    {
+     "v": "#696765",
+     "n": 369
+    },
+    {
+     "v": "#1862ff",
+     "n": 364
+    },
+    {
+     "v": "#8e8d92",
+     "n": 314
+    },
+    {
+     "v": "oklab(0 0 0 / 0.5)",
+     "n": 206
+    },
+    {
+     "v": "#141414",
+     "n": 96
+    }
+   ],
+   "contrastPairs": [
+    {
+     "v": "#ffffff on #f0f0f0",
+     "n": 2684,
+     "ex": "1.14:1"
+    },
+    {
+     "v": "#878584 on #000000",
+     "n": 1822,
+     "ex": "5.72:1"
+    },
+    {
+     "v": "#000000 on #f4f4f4",
+     "n": 1288,
+     "ex": "19.09:1"
+    },
+    {
+     "v": "#151514 on #ffffff",
+     "n": 1248,
+     "ex": "18.27:1"
+    },
+    {
+     "v": "#000000 on #ffffff",
+     "n": 726,
+     "ex": "21:1"
+    },
+    {
+     "v": "#f0f0f0 on #ffffff",
+     "n": 715,
+     "ex": "1.14:1"
+    },
+    {
+     "v": "#ffffff on #ffffff",
+     "n": 635,
+     "ex": "1:1"
+    },
+    {
+     "v": "#8e8e8e on #f4f4f4",
+     "n": 626,
+     "ex": "2.98:1"
+    },
+    {
+     "v": "#4d4d4d on #ffffff",
+     "n": 492,
+     "ex": "8.45:1"
+    },
+    {
+     "v": "#1862ff on #f4f4f4",
+     "n": 364,
+     "ex": "4.51:1"
+    },
+    {
+     "v": "#151514 on #f0f0f0",
+     "n": 265,
+     "ex": "16.03:1"
+    },
+    {
+     "v": "#000000 on #f7f7f7",
+     "n": 259,
+     "ex": "19.6:1"
+    }
+   ],
+   "backgrounds": [
+    {
+     "v": "#ffffff",
+     "n": 8796
+    },
+    {
+     "v": "linear-gradient(in oklab, rgba(0, 0, 0, 0) 48.699%, rgb(0, 0, 0) 84.228%)",
+     "n": 2304
+    },
+    {
+     "v": "#f7f7f7",
+     "n": 1425
+    },
+    {
+     "v": "#000000",
+     "n": 1323
+    },
+    {
+     "v": "#f4f4f4",
+     "n": 1092
+    },
+    {
+     "v": "#f0f0f0",
+     "n": 652
+    },
+    {
+     "v": "linear-gradient(rgba(0, 0, 0, 0) 50%, oklab(0 0 0 / 0.5) 100%)",
+     "n": 546
+    },
+    {
+     "v": "#1a1a1a",
+     "n": 450
+    },
+    {
+     "v": "#4f7fff",
+     "n": 439
+    },
+    {
+     "v": "linear-gradient(in oklab, rgb(246, 246, 246) 42.75%, rgb(255, 255, 255) 100%)",
+     "n": 398
+    },
+    {
+     "v": "#000000 a0.7",
+     "n": 351
+    },
+    {
+     "v": "linear-gradient(in oklab, rgb(0, 0, 0) 0px, rgb(27, 49, 95) 100%)",
+     "n": 338
+    }
+   ],
+   "borders": [
+    {
+     "v": "1px oklab(0 0 0 / 0.12)",
+     "n": 3
+    },
+    {
+     "v": "1px #f0f0f0",
+     "n": 2
+    },
+    {
+     "v": "1px oklab(0.999994 0.0000455678 0.0000200868 / 0.15)",
+     "n": 2
+    },
+    {
+     "v": "1px oklab(0.999994 0.0000455678 0.0000200868 / 0.4)",
+     "n": 2
+    },
+    {
+     "v": "1px #000000",
+     "n": 1
+    }
+   ],
+   "radii": [
+    {
+     "v": "3.35544e+07px",
+     "n": 63,
+     "ex": "button.absolute right-3 bottom-3 flex"
+    },
+    {
+     "v": "16px",
+     "n": 34,
+     "ex": "div.relative w-full overflow-hidde"
+    },
+    {
+     "v": "20px",
+     "n": 24,
+     "ex": "div.relative h-[375px] w-[300px] s"
+    },
+    {
+     "v": "9.92px",
+     "n": 18,
+     "ex": "div.[--card-scale:0.5] lg:[--card-"
+    },
+    {
+     "v": "15.166px",
+     "n": 16,
+     "ex": "figure.relative m-0 mr-[15px] h-[466p"
+    },
+    {
+     "v": "8px",
+     "n": 11,
+     "ex": "a.Button_base__NYfuD Button_dark"
+    },
+    {
+     "v": "24px",
+     "n": 10,
+     "ex": "figure.relative m-0 flex shrink-0 gap"
+    },
+    {
+     "v": "5px",
+     "n": 7,
+     "ex": "img.Img_img__1JKI7"
+    },
+    {
+     "v": "5.59068px",
+     "n": 4,
+     "ex": "div.[--card-scale:0.5] lg:[--card-"
+    },
+    {
+     "v": "3px",
+     "n": 4,
+     "ex": "span.h-1.5 rounded-[3px] transition"
+    },
+    {
+     "v": "4px",
+     "n": 4,
+     "ex": "button.Button_base__NYfuD Button_whit"
+    },
+    {
+     "v": "0%",
+     "n": 3,
+     "ex": "div.pointer-events-none absolute"
+    }
+   ],
+   "shadows": [
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.45) 0px 16px 32px -12px",
+     "n": 15,
+     "ex": "div"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.55) 0.698418px 0.698418px 22.3622px 0px",
+     "n": 2,
+     "ex": "div"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0.35) 0px 0px 2.15934px 0px",
+     "n": 2,
+     "ex": "span"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0.4) 0px 38.2385px 76.4764px -14.3396px",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "rgb(255, 255, 255) 0px 1px 0px 0px",
+     "n": 1,
+     "ex": "form"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0.03) 0px 6px 9px -3px, rgba(0, 0, 0, 0.08) 0px 18px 24px -6px",
+     "n": 1,
+     "ex": "button"
+    }
+   ],
+   "transitions": [
+    {
+     "v": "all 0.2s ease-out",
+     "n": 16,
+     "ex": "button"
+    },
+    {
+     "v": "color, background-color, border-color, outline-col 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 16,
+     "ex": "button"
+    },
+    {
+     "v": "opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 9,
+     "ex": "li"
+    },
+    {
+     "v": "transform, translate, scale, rotate 0.5s cubic-bezier(0, 0, 0.2, 1)",
+     "n": 8,
+     "ex": "picture"
+    },
+    {
+     "v": "opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 6,
+     "ex": "div"
+    },
+    {
+     "v": "color, background-color, border-color, outline-col 0.52s cubic-bezier(0, 0, 0.2, 1)",
+     "n": 4,
+     "ex": "button"
+    },
+    {
+     "v": "width, background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 4,
+     "ex": "span"
+    },
+    {
+     "v": "opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 2,
+     "ex": "button"
+    },
+    {
+     "v": "background-color, transform 0.3s, 0s ease-in-out, cubic-bezier(0.65, 0, 0.35, 1)",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "min-height, max-height, padding-top, padding-botto 0.5s cubic-bezier(0.65, 0, 0.35, 1)",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "filter 0.3s ease-in-out",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 1,
+     "ex": "button"
+    }
+   ],
+   "animations": [],
+   "maxWidths": [
+    {
+     "v": "100% (rendered 309px)",
+     "n": 16,
+     "ex": "img"
+    },
+    {
+     "v": "100% (rendered 310px)",
+     "n": 12,
+     "ex": "img"
+    },
+    {
+     "v": "100% (rendered 350px)",
+     "n": 11,
+     "ex": "img"
+    },
+    {
+     "v": "100% (rendered 312px)",
+     "n": 10,
+     "ex": "img"
+    },
+    {
+     "v": "100% (rendered 318px)",
+     "n": 8,
+     "ex": "img"
+    },
+    {
+     "v": "1440px (rendered 350px)",
+     "n": 6,
+     "ex": "div"
+    },
+    {
+     "v": "450px (rendered 350px)",
+     "n": 6,
+     "ex": "p"
+    },
+    {
+     "v": "100% (rendered 390px)",
+     "n": 5,
+     "ex": "img"
+    },
+    {
+     "v": "100% (rendered 300px)",
+     "n": 5,
+     "ex": "img"
+    },
+    {
+     "v": "1440px (rendered 390px)",
+     "n": 3,
+     "ex": "div"
+    }
+   ],
+   "sections": [
+    {
+     "v": "pt 0px pb 0px",
+     "n": 15
+    },
+    {
+     "v": "pt 60px pb 60px",
+     "n": 1
+    }
+   ],
+   "gaps": [
+    {
+     "v": "8px",
+     "n": 53
+    },
+    {
+     "v": "2px",
+     "n": 21
+    },
+    {
+     "v": "10.5px",
+     "n": 20
+    },
+    {
+     "v": "7px",
+     "n": 20
+    },
+    {
+     "v": "5.6px",
+     "n": 20
+    },
+    {
+     "v": "3.5px",
+     "n": 20
+    },
+    {
+     "v": "16px",
+     "n": 19
+    },
+    {
+     "v": "6px",
+     "n": 18
+    },
+    {
+     "v": "4px",
+     "n": 16
+    },
+    {
+     "v": "14px",
+     "n": 12
+    },
+    {
+     "v": "1.8px",
+     "n": 9
+    },
+    {
+     "v": "10px",
+     "n": 7
+    },
+    {
+     "v": "12px",
+     "n": 7
+    },
+    {
+     "v": "40px",
+     "n": 6
+    }
+   ],
+   "paddings": [
+    {
+     "v": "16px",
+     "n": 68
+    },
+    {
+     "v": "17.5px",
+     "n": 60
+    },
+    {
+     "v": "20px",
+     "n": 59
+    },
+    {
+     "v": "8px",
+     "n": 37
+    },
+    {
+     "v": "24px",
+     "n": 29
+    },
+    {
+     "v": "64px",
+     "n": 23
+    },
+    {
+     "v": "0.5px",
+     "n": 15
+    },
+    {
+     "v": "12px",
+     "n": 13
+    },
+    {
+     "v": "10px",
+     "n": 11
+    },
+    {
+     "v": "4px",
+     "n": 9
+    },
+    {
+     "v": "9px",
+     "n": 8
+    },
+    {
+     "v": "32px",
+     "n": 7
+    },
+    {
+     "v": "1px",
+     "n": 6
+    },
+    {
+     "v": "48px",
+     "n": 6
+    },
+    {
+     "v": "18px",
+     "n": 4
+    },
+    {
+     "v": "14px",
+     "n": 4
+    },
+    {
+     "v": "19.1964px",
+     "n": 3
+    },
+    {
+     "v": "10.0104px",
+     "n": 3
+    }
+   ],
+   "margins": [
+    {
+     "v": "16px",
+     "n": 8
+    },
+    {
+     "v": "24px",
+     "n": 4
+    },
+    {
+     "v": "2.01562px",
+     "n": 4
+    },
+    {
+     "v": "50.0156px",
+     "n": 4
+    },
+    {
+     "v": "8px",
+     "n": 4
+    },
+    {
+     "v": "40px",
+     "n": 3
+    },
+    {
+     "v": "26.0156px",
+     "n": 2
+    },
+    {
+     "v": "64px",
+     "n": 2
+    },
+    {
+     "v": "12px",
+     "n": 2
+    },
+    {
+     "v": "14px",
+     "n": 1
+    },
+    {
+     "v": "4px",
+     "n": 1
+    },
+    {
+     "v": "32px",
+     "n": 1
+    },
+    {
+     "v": "10px",
+     "n": 1
+    }
+   ],
+   "measure": {
+    "text": "We currently ship to the following regions: Australia, Bahrain, Canada, European Union (excluding Cyprus, Greece and Mal",
+    "chars": 306,
+    "lines": 6,
+    "charsPerLine": 51,
+    "width": 350,
+    "fontSize": "15px",
+    "lineHeight": "19.6px",
+    "color": "#000000"
+   },
+   "rootVars": {
+    "--animate-duration": "1s",
+    "--animate-delay": "1s",
+    "--animate-repeat": "1",
+    "--root-direction": "rtl",
+    "--promo-height": "42px",
+    "--header-spacer-height": "0px"
+   },
+   "blockedSheets": 0,
+   "reducedMotionRules": 7,
+   "h1": [
+    "The holidays, well-rested"
+   ],
+   "h2": [
+    "What’s the Pod?",
+    "For the life you live",
+    "A night on the Pod, personalized to you",
+    "Solo sizes starting at $1,999",
+    "Our members feel the difference",
+    "Backed by industry leaders",
+    "Over one million nights of sleep improved, and counting",
+    "Trusted by top performers.Awarded again and again.",
+    "Shop the Holiday Sale",
+    "Disclaimers",
+    "Unlock our Holiday Sale"
+   ],
+   "h3": [
+    "An intelligent mattress Cover",
+    "Powered by a small Hub",
+    "Personalized to you in the app",
+    "Your side, your temperature. Their side, theirs.",
+    "Built for couples",
+    "Built for women",
+    "Built for athletes",
+    "Built for quieter nights",
+    "Fall asleep faster",
+    "Sleep deeper",
+    "Get higher quality sleep",
+    "The Pod leads to improved sleep quality.",
+    "The Pod improves HRV, HR & deep sleep.",
+    "The Pod accounts for hormonal changes in sleep temperature.",
+    "Andrew Huberman, Ph.D.",
+    "Matthew Walker, Ph.D."
+   ],
+   "nav": [
+    "Main Content",
+    "Footer",
+    "Accessibility Statement",
+    "Shop the sale"
+   ],
+   "ctas": [
+    "Main Content [1x1 bg #000000 a0 fg #000000 r 0px pad 0px 17px/400]",
+    "Footer [1x1 bg #000000 a0 fg #000000 r 0px pad 0px 17px/400]",
+    "Accessibility Statement [1x1 bg #000000 a0 fg #000000 r 0px pad 0px 17px/400]",
+    "Holiday Sale: Up to $400 off the Pod + B [390x18 bg #000000 a0 fg #000000 r 0px pad 0px 17px/500]",
+    "Cools and heats [103x27 bg #000000 a0 fg #151514 r 0px pad 0px 0px 8px 14px/700]",
+    "Tracks sleep and health [151x27 bg #000000 a0 fg #696765 r 0px pad 0px 0px 8px 14px/700]",
+    "Automatically adjusts [139x27 bg #000000 a0 fg #696765 r 0px pad 0px 0px 8px 14px/700]",
+    "Reduces snoring [109x27 bg #000000 a0 fg #696765 r 0px pad 0px 0px 8px 14px/700]",
+    "Couples [95x46 bg #000000 fg #ffffff r 3.35544e+07px pad 12px 18px 16px/400]",
+    "Women [91x46 bg #ffffff fg #000000 r 3.35544e+07px pad 12px 18px 16px/400]",
+    "Athletes [93x46 bg #ffffff fg #000000 r 3.35544e+07px pad 12px 18px 16px/400]",
+    "Snoring [91x46 bg #ffffff fg #000000 r 3.35544e+07px pad 12px 18px 16px/400]",
+    "The Pod leads to improved sleep quality. [350x162 bg #000000 a0 fg #000000 r 16px pad 48px 24px 17px/400]",
+    "The Pod improves HRV, HR & deep sleep.Re [350x162 bg #000000 a0 fg #000000 r 16px pad 48px 24px 17px/400]"
+   ],
+   "media": {
+    "img": 147,
+    "svg": 119,
+    "video": 12,
+    "canvas": 0
+   }
+  },
+  "1440": {
+   "status": 200,
+   "finalUrl": "https://www.eightsleep.com/",
+   "width": 1440,
+   "h1Style": {
+    "font": "\"Bethany Elingston\" 96px/100.8px w500 ls normal",
+    "color": "#ffffff",
+    "top": -11496,
+    "width": 1015,
+    "align": "center"
+   },
+   "title": "Eight Sleep Pod 6 | Intelligent Bed Cooling & Heating",
+   "description": "Fall asleep faster and stay asleep longer with personalized cooling and heating for each side of the bed. Pod 6 reduces snoring and works with any mattress.",
+   "pageHeight": 900,
+   "bodyBg": "#ffffff",
+   "htmlBg": "#000000 a0",
+   "fontsLoaded": [
+    "NeueMontreal 200 800 normal",
+    "plexMono 400 normal",
+    "plexMono 500 normal",
+    "Bethany Elingston 400 normal",
+    "oswaldFont 200 700 normal"
+   ],
+   "families": [
+    {
+     "v": "NeueMontreal, \"NeueMontreal Fallback\"",
+     "n": 12008
+    },
+    {
+     "v": "\"Bethany Elingston\", serif",
+     "n": 2898
+    },
+    {
+     "v": "plexMono, \"plexMono Fallback\"",
+     "n": 47
+    },
+    {
+     "v": "oswaldFont, \"oswaldFont Fallback\"",
+     "n": 26
+    }
+   ],
+   "typeScale": [
+    {
+     "v": "14px / lh 21px / w400 / ls 0.18px",
+     "n": 1848,
+     "ex": "blockquote: “My wife was always cold, I’m always warm. Now we can split "
+    },
+    {
+     "v": "12px / lh 14.4px / w400 / ls 0.12px",
+     "n": 1821,
+     "ex": "h2: Disclaimers"
+    },
+    {
+     "v": "13px / lh 15.6px / w400 / ls 0.14px",
+     "n": 1751,
+     "ex": "p: Cover"
+    },
+    {
+     "v": "15px / lh 19.5px / w400 / ls normal",
+     "n": 1456,
+     "ex": "p: 7-8 hours usually. Really dialed in my sleep with Eight Slee"
+    },
+    {
+     "v": "15px / lh 19.6px / w400 / ls 0.014px",
+     "n": 1272,
+     "ex": "p: Cool or heat your side just how you like it, from 55°F to 11"
+    },
+    {
+     "v": "22px / lh 32px / w400 / ls 0.18px",
+     "n": 1004,
+     "ex": "blockquote: “The Pod ended our thermostat battles and gave us perfect sl"
+    },
+    {
+     "v": "18px / lh 25.2px / w400 / ls 0.16px",
+     "n": 825,
+     "ex": "span: Cools, heats, and tracks sleep and health metrics on both si"
+    },
+    {
+     "v": "22px / lh 24px / w500 / ls 0.18px",
+     "n": 674,
+     "ex": "h3: An intelligent mattress Cover"
+    },
+    {
+     "v": "10px / lh 15px / w400 / ls 0.36px",
+     "n": 588,
+     "ex": "p: Race car driver"
+    },
+    {
+     "v": "9.1px / lh 13.65px / w500 / ls -0.273px",
+     "n": 436,
+     "ex": "span: 7:10 PM · Jul 10, 2023"
+    },
+    {
+     "v": "44px / lh 48.4px / w500 / ls 0.44px",
+     "n": 266,
+     "ex": "span: What’s the Pod?"
+    },
+    {
+     "v": "14px / lh 21px / w500 / ls 0.36px",
+     "n": 248,
+     "ex": "p: Charles Leclerc"
+    },
+    {
+     "v": "36px / lh 39.6px / w500 / ls 0.36px",
+     "n": 222,
+     "ex": "button: Cools and heats"
+    },
+    {
+     "v": "11.2px / lh 16.8px / w700 / ls -0.336px",
+     "n": 196,
+     "ex": "span: Mark Zuckerberg"
+    },
+    {
+     "v": "11.2px / lh 16.8px / w400 / ls -0.336px",
+     "n": 190,
+     "ex": "span: @zuck"
+    },
+    {
+     "v": "14px / lh 19.6px / w400 / ls normal",
+     "n": 182,
+     "ex": "span: Eight Sleep Member"
+    },
+    {
+     "v": "18px / lh 24px / w400 / ls 0.18px",
+     "n": 172,
+     "ex": "span: Set your side of the bed to your ideal temperature, from 55°"
+    },
+    {
+     "v": "18px / lh 25.2px / w500 / ls 0.16px",
+     "n": 147,
+     "ex": "span: Shop the sale"
+    },
+    {
+     "v": "18px / lh 22.86px / w500 / ls 0.16px",
+     "n": 137,
+     "ex": "h3: The Pod leads to improved sleep quality."
+    },
+    {
+     "v": "22px / lh 28px / w400 / ls 0.22px",
+     "n": 136,
+     "ex": "h3: Try risk-free for 30 nights"
+    },
+    {
+     "v": "12px / lh 20.4px / w400 / ls normal",
+     "n": 100,
+     "ex": "p: By signing up here I agree to receive Eight Sleep's email ne"
+    },
+    {
+     "v": "18px / lh 25.2px / w700 / ls normal",
+     "n": 96,
+     "ex": "span: Marni"
+    },
+    {
+     "v": "28px / lh 30.8px / w400 / ls 0.28px",
+     "n": 92,
+     "ex": "p: Optimal for one sleeper, on one side of the bed"
+    },
+    {
+     "v": "14px / lh 16px / w700 / ls 0.14px",
+     "n": 90,
+     "ex": "a: Read more"
+    }
+   ],
+   "textColors": [
+    {
+     "v": "#ffffff",
+     "n": 5911
+    },
+    {
+     "v": "#000000",
+     "n": 2928
+    },
+    {
+     "v": "#f0f0f0",
+     "n": 2240
+    },
+    {
+     "v": "#151514",
+     "n": 1807
+    },
+    {
+     "v": "#8e8e8e",
+     "n": 626
+    },
+    {
+     "v": "#8e8d92",
+     "n": 462
+    },
+    {
+     "v": "#1862ff",
+     "n": 364
+    },
+    {
+     "v": "oklab(0 0 0 / 0.5)",
+     "n": 214
+    },
+    {
+     "v": "#696765",
+     "n": 90
+    },
+    {
+     "v": "#000000 a0",
+     "n": 74
+    },
+    {
+     "v": "#3f3e3d",
+     "n": 71
+    },
+    {
+     "v": "#d3d3d3",
+     "n": 40
+    }
+   ],
+   "contrastPairs": [
+    {
+     "v": "#ffffff on #f0f0f0",
+     "n": 2684,
+     "ex": "1.14:1"
+    },
+    {
+     "v": "#f0f0f0 on #ffffff",
+     "n": 2236,
+     "ex": "1.14:1"
+    },
+    {
+     "v": "#ffffff on #000000",
+     "n": 1988,
+     "ex": "21:1"
+    },
+    {
+     "v": "#151514 on #ffffff",
+     "n": 1412,
+     "ex": "18.27:1"
+    },
+    {
+     "v": "#000000 on #ffffff",
+     "n": 1354,
+     "ex": "21:1"
+    },
+    {
+     "v": "#000000 on #f4f4f4",
+     "n": 1288,
+     "ex": "19.09:1"
+    },
+    {
+     "v": "#ffffff on #ffffff",
+     "n": 770,
+     "ex": "1:1"
+    },
+    {
+     "v": "#8e8e8e on #f4f4f4",
+     "n": 626,
+     "ex": "2.98:1"
+    },
+    {
+     "v": "#8e8d92 on #000000",
+     "n": 462,
+     "ex": "6.38:1"
+    },
+    {
+     "v": "#1862ff on #f4f4f4",
+     "n": 364,
+     "ex": "4.51:1"
+    },
+    {
+     "v": "#ffffff on #f7f7f7",
+     "n": 279,
+     "ex": "1.07:1"
+    },
+    {
+     "v": "#151514 on #f0f0f0",
+     "n": 265,
+     "ex": "16.03:1"
+    }
+   ],
+   "backgrounds": [
+    {
+     "v": "#ffffff",
+     "n": 29455
+    },
+    {
+     "v": "linear-gradient(in oklab, rgb(246, 246, 246) 42.75%, rgb(255, 255, 255) 100%)",
+     "n": 4828
+    },
+    {
+     "v": "#000000",
+     "n": 3843
+    },
+    {
+     "v": "#f7f7f7",
+     "n": 3741
+    },
+    {
+     "v": "linear-gradient(in oklab, rgba(0, 0, 0, 0) 48.699%, rgb(0, 0, 0) 84.228%)",
+     "n": 2304
+    },
+    {
+     "v": "#f0f0f0",
+     "n": 2096
+    },
+    {
+     "v": "radial-gradient(circle at 0px 0px, rgba(255, 255, 255, 0.9) 0px, rgba(255, 255, 255, 0.6) 10%, rgba(255, 255, 255, 0.15) 25%, rgba(255, 255,",
+     "n": 1632
+    },
+    {
+     "v": "linear-gradient(in oklab, rgb(0, 0, 0) 0px, rgb(27, 49, 95) 100%)",
+     "n": 1410
+    },
+    {
+     "v": "#031938",
+     "n": 1393
+    },
+    {
+     "v": "#0e0304",
+     "n": 1296
+    },
+    {
+     "v": "linear-gradient(rgba(0, 0, 0, 0) 58%, rgba(0, 0, 0, 0.45) 78%, rgba(0, 0, 0, 0.55))",
+     "n": 1296
+    },
+    {
+     "v": "#000000 a0.7",
+     "n": 1296
+    }
+   ],
+   "borders": [
+    {
+     "v": "1px oklab(0.999994 0.0000455678 0.0000200868 / 0.14)",
+     "n": 2
+    },
+    {
+     "v": "1px #f0f0f0",
+     "n": 2
+    }
+   ],
+   "radii": [
+    {
+     "v": "3.35544e+07px",
+     "n": 66,
+     "ex": "button.absolute right-3 bottom-3 flex"
+    },
+    {
+     "v": "20px",
+     "n": 57,
+     "ex": "div.absolute top-2 right-2 z-30 fl"
+    },
+    {
+     "v": "16px",
+     "n": 27,
+     "ex": "div.relative aspect-square w-full "
+    },
+    {
+     "v": "24px",
+     "n": 18,
+     "ex": "div.group relative flex min-w-0 fl"
+    },
+    {
+     "v": "9.92px",
+     "n": 18,
+     "ex": "div.[--card-scale:0.5] lg:[--card-"
+    },
+    {
+     "v": "15.166px",
+     "n": 16,
+     "ex": "figure.relative m-0 mr-[15px] h-[466p"
+    },
+    {
+     "v": "8px",
+     "n": 11,
+     "ex": "a.Button_base__NYfuD Button_whit"
+    },
+    {
+     "v": "5px",
+     "n": 7,
+     "ex": "img.Img_img__1JKI7"
+    },
+    {
+     "v": "10.4402px",
+     "n": 4,
+     "ex": "div.[--card-scale:0.5] lg:[--card-"
+    },
+    {
+     "v": "4px",
+     "n": 4,
+     "ex": "button.Button_base__NYfuD Button_whit"
+    },
+    {
+     "v": "2px",
+     "n": 2,
+     "ex": "img.rounded-[2px]"
+    },
+    {
+     "v": "15.172px",
+     "n": 2,
+     "ex": "div.absolute overflow-hidden"
+    }
+   ],
+   "shadows": [
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.4) 0px 55.2px 110.4px -20.7px",
+     "n": 15,
+     "ex": "div"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.55) 1.30425px 1.30425px 41.7599px 0px",
+     "n": 2,
+     "ex": "div"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0.35) 0px 0px 4.99463px 0px",
+     "n": 2,
+     "ex": "span"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.15) 0px 0px 0px 6px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "n": 1,
+     "ex": "span"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0.4) 0px 88.4468px 176.892px -33.168px",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "rgb(255, 255, 255) 0px 1px 0px 0px",
+     "n": 1,
+     "ex": "form"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0.03) 0px 6px 9px -3px, rgba(0, 0, 0, 0.08) 0px 18px 24px -6px",
+     "n": 1,
+     "ex": "button"
+    }
+   ],
+   "transitions": [
+    {
+     "v": "all 0.2s ease-out",
+     "n": 16,
+     "ex": "button"
+    },
+    {
+     "v": "transform, translate, scale, rotate 0.5s cubic-bezier(0, 0, 0.2, 1)",
+     "n": 12,
+     "ex": "picture"
+    },
+    {
+     "v": "opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 9,
+     "ex": "li"
+    },
+    {
+     "v": "opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 5,
+     "ex": "button"
+    },
+    {
+     "v": "opacity 0.2s ease-out",
+     "n": 4,
+     "ex": "a"
+    },
+    {
+     "v": "none 0.52s cubic-bezier(0, 0, 0.2, 1)",
+     "n": 4,
+     "ex": "button"
+    },
+    {
+     "v": "all 0.25s ease",
+     "n": 4,
+     "ex": "ul"
+    },
+    {
+     "v": "object-position, -o-object-position 0.6s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 2,
+     "ex": "img"
+    },
+    {
+     "v": "opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 2,
+     "ex": "button"
+    },
+    {
+     "v": "background-color, transform 0.3s, 0s ease-in-out, cubic-bezier(0.65, 0, 0.35, 1)",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "min-height, max-height, padding-top, padding-botto 0.5s cubic-bezier(0.65, 0, 0.35, 1)",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "border-bottom 0.3s ease-in-out",
+     "n": 1,
+     "ex": "div"
+    }
+   ],
+   "animations": [],
+   "maxWidths": [
+    {
+     "v": "1440px (rendered 1312px)",
+     "n": 6,
+     "ex": "div"
+    },
+    {
+     "v": "1440px (rendered 1440px)",
+     "n": 5,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 640px)",
+     "n": 4,
+     "ex": "img"
+    },
+    {
+     "v": "100% (rendered 1440px)",
+     "n": 3,
+     "ex": "img"
+    },
+    {
+     "v": "1504px (rendered 1376px)",
+     "n": 2,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 615px)",
+     "n": 2,
+     "ex": "img"
+    },
+    {
+     "v": "1029.59px (rendered 1030px)",
+     "n": 2,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 621px)",
+     "n": 2,
+     "ex": "img"
+    },
+    {
+     "v": "100% (rendered 652px)",
+     "n": 2,
+     "ex": "img"
+    },
+    {
+     "v": "1600px (rendered 1440px)",
+     "n": 1,
+     "ex": "div"
+    }
+   ],
+   "sections": [
+    {
+     "v": "pt 0px pb 0px",
+     "n": 15
+    },
+    {
+     "v": "pt 90px pb 90px",
+     "n": 1
+    }
+   ],
+   "gaps": [
+    {
+     "v": "8px",
+     "n": 53
+    },
+    {
+     "v": "2px",
+     "n": 23
+    },
+    {
+     "v": "10.5px",
+     "n": 20
+    },
+    {
+     "v": "7px",
+     "n": 20
+    },
+    {
+     "v": "5.6px",
+     "n": 20
+    },
+    {
+     "v": "3.5px",
+     "n": 20
+    },
+    {
+     "v": "12px",
+     "n": 17
+    },
+    {
+     "v": "16px",
+     "n": 14
+    },
+    {
+     "v": "4px",
+     "n": 13
+    },
+    {
+     "v": "14px",
+     "n": 12
+    },
+    {
+     "v": "20px",
+     "n": 11
+    },
+    {
+     "v": "6px",
+     "n": 10
+    },
+    {
+     "v": "1.8px",
+     "n": 9
+    },
+    {
+     "v": "24px",
+     "n": 6
+    }
+   ],
+   "paddings": [
+    {
+     "v": "16px",
+     "n": 75
+    },
+    {
+     "v": "17.5px",
+     "n": 60
+    },
+    {
+     "v": "1.2px",
+     "n": 45
+    },
+    {
+     "v": "20px",
+     "n": 36
+    },
+    {
+     "v": "24px",
+     "n": 33
+    },
+    {
+     "v": "8px",
+     "n": 33
+    },
+    {
+     "v": "48px",
+     "n": 21
+    },
+    {
+     "v": "32px",
+     "n": 19
+    },
+    {
+     "v": "112px",
+     "n": 15
+    },
+    {
+     "v": "0.5px",
+     "n": 15
+    },
+    {
+     "v": "64px",
+     "n": 14
+    },
+    {
+     "v": "4px",
+     "n": 10
+    },
+    {
+     "v": "2px",
+     "n": 8
+    },
+    {
+     "v": "15px",
+     "n": 8
+    },
+    {
+     "v": "12px",
+     "n": 5
+    },
+    {
+     "v": "80px",
+     "n": 4
+    },
+    {
+     "v": "40px",
+     "n": 4
+    },
+    {
+     "v": "60px",
+     "n": 4
+    }
+   ],
+   "margins": [
+    {
+     "v": "16px",
+     "n": 37
+    },
+    {
+     "v": "32px",
+     "n": 17
+    },
+    {
+     "v": "1px",
+     "n": 7
+    },
+    {
+     "v": "8px",
+     "n": 3
+    },
+    {
+     "v": "20px",
+     "n": 3
+    },
+    {
+     "v": "12px",
+     "n": 2
+    },
+    {
+     "v": "56px",
+     "n": 2
+    },
+    {
+     "v": "24px",
+     "n": 2
+    },
+    {
+     "v": "52.96px",
+     "n": 1
+    },
+    {
+     "v": "22px",
+     "n": 1
+    },
+    {
+     "v": "40px",
+     "n": 1
+    },
+    {
+     "v": "64px",
+     "n": 1
+    },
+    {
+     "v": "112px",
+     "n": 1
+    },
+    {
+     "v": "4px",
+     "n": 1
+    }
+   ],
+   "measure": {
+    "text": "We currently ship to the following regions: Australia, Bahrain, Canada, European Union (excluding Cyprus, Greece and Mal",
+    "chars": 306,
+    "lines": 4,
+    "charsPerLine": 77,
+    "width": 570,
+    "fontSize": "15px",
+    "lineHeight": "19.6px",
+    "color": "#000000"
+   },
+   "rootVars": {
+    "--animate-duration": "1s",
+    "--animate-delay": "1s",
+    "--animate-repeat": "1",
+    "--root-direction": "rtl",
+    "--promo-height": "42px",
+    "--color-component-overlay-bg": "rgba(25, 25, 37, 0.9)",
+    "--color-component-button-primary-bg-default-neutral-inverse-resting": "#ffffff",
+    "--color-component-button-primary-text-default-neutral-inverse-resting": "#0c0c14",
+    "--color-component-button-primary-bg-default-neutral-inverse-hover": "#e5e5e9",
+    "--color-component-button-primary-text-default-neutral-inverse-hover": "#313142",
+    "--color-component-button-secondary-icon-default-neutral-inverse-resting": "#ffffff",
+    "--color-component-button-secondary-text-default-neutral-inverse-resting": "#ffffff",
+    "--color-fill-brand-indigo": "#4a4af4",
+    "--components-spacing-xxxxs": "2px",
+    "--components-spacing-lg": "24px",
+    "--components-spacing-xxl": "40px",
+    "--size-component-button-minWidth-medium": "48px",
+    "--typography-weight-highimp": "600",
+    "--color-primary-light": "#A8A9FC",
+    "--color-primary-dark": "#2F2FC1",
+    "--color-greyscale-black-60": "#6D6E71",
+    "--color-ui-colors-background-neutral-2": "#F0F5F7",
+    "--color-ui-colors-text-100": "#101820",
+    "--time-faster": "0.1s",
+    "--curve": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+    "--header-spacer-height": "0px"
+   },
+   "blockedSheets": 0,
+   "reducedMotionRules": 8,
+   "h1": [
+    "The holidays, well-rested"
+   ],
+   "h2": [
+    "What’s the Pod?",
+    "For the life you live",
+    "A night on the Pod, personalized to you",
+    "Solo sizes starting at $1,999",
+    "Our members feel the difference",
+    "Backed by industry leaders",
+    "Over one million nights of sleep improved, and counting",
+    "Trusted by top performers.Awarded again and again.",
+    "Shop the Holiday Sale",
+    "Disclaimers",
+    "Unlock our Holiday Sale"
+   ],
+   "h3": [
+    "An intelligent mattress Cover",
+    "Powered by a small Hub",
+    "Personalized to you in the app",
+    "Your side, your temperature. Their side, theirs.",
+    "Built for couples",
+    "Built for women",
+    "Built for athletes",
+    "Built for quieter nights",
+    "The Pod sets the scene",
+    "Deep sleep, deeper cooling",
+    "Snoring: detected. Problem: solved.",
+    "Wake up the right way",
+    "Know exactly how you slept",
+    "The Pod sets the scene",
+    "Deep sleep, deeper cooling",
+    "Snoring: detected. Problem: solved."
+   ],
+   "nav": [
+    "Main Content",
+    "Footer",
+    "Accessibility Statement",
+    "How the Pod works",
+    "Accessories",
+    "Reviews",
+    "Shop the sale"
+   ],
+   "ctas": [
+    "Main Content [1x1 bg #000000 a0 fg #000000 r 0px pad 0px 17px/400]",
+    "Footer [1x1 bg #000000 a0 fg #000000 r 0px pad 0px 17px/400]",
+    "Accessibility Statement [1x1 bg #000000 a0 fg #000000 r 0px pad 0px 17px/400]",
+    "Holiday Sale: Up to $400 off the Pod + B [1440x17 bg #000000 a0 fg #000000 r 0px pad 0px 17px/500]",
+    "How the Pod works [154x20 bg #000000 a0 fg #ffffff r 0px pad 2px 0px 12px/500]",
+    "Accessories [100x20 bg #000000 a0 fg #ffffff r 0px pad 2px 0px 12px/500]",
+    "Reviews [63x20 bg #000000 a0 fg #ffffff r 0px pad 2px 0px 12px/500]",
+    "Cools and heats [256x40 bg #000000 a0 fg #151514 r 0px pad 0px 36px/500]",
+    "Tracks sleep and health [372x40 bg #000000 a0 fg #151514 r 0px pad 0px 36px/500]",
+    "Automatically adjusts [336x40 bg #000000 a0 fg #151514 r 0px pad 0px 36px/500]",
+    "Reduces snoring [269x40 bg #000000 a0 fg #151514 r 0px pad 0px 36px/500]",
+    "The Pod leads to improved sleep quality. [421x167 bg #000000 a0 fg #000000 r 16px pad 48px 24px 17px/400]",
+    "The Pod improves HRV, HR & deep sleep.Re [421x167 bg #000000 a0 fg #000000 r 16px pad 48px 24px 17px/400]",
+    "The Pod accounts for hormonal changes in [421x167 bg #000000 a0 fg #000000 r 16px pad 48px 24px 17px/400]"
+   ],
+   "media": {
+    "img": 151,
+    "svg": 118,
+    "video": 12,
+    "canvas": 0
+   }
+  }
+ },
+ "head": {
+  "lang": "en",
+  "title": "Eight Sleep Pod 6 | Intelligent Bed Cooling & Heating",
+  "description": "Fall asleep faster and stay asleep longer with personalized cooling and heating for each side of the bed. Pod 6 reduces snoring and works with any mattress.",
+  "canonical": "https://www.eightsleep.com/",
+  "robots": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "themeColor": [],
+  "colorScheme": null,
+  "og": [
+   {
+    "key": "og:title",
+    "content": "Eight Sleep Pod 6 | Intelligent Bed Cooling & Heating"
+   },
+   {
+    "key": "og:description",
+    "content": "Fall asleep faster and stay asleep longer with personalized cooling and heating for each side of the bed. Pod 6 reduces snoring and works with any mattress."
+   },
+   {
+    "key": "og:url",
+    "content": "https://www.eightsleep.com/"
+   },
+   {
+    "key": "og:image",
+    "content": "https://res.cloudinary.com/eightsleep/image/upload/c_fill,w_1200,h_630,f_jpg,q_auto/v1790000179/og-pod6-home.png"
+   },
+   {
+    "key": "og:image:width",
+    "content": "1200"
+   },
+   {
+    "key": "og:image:height",
+    "content": "630"
+   },
+   {
+    "key": "og:type",
+    "content": "website"
+   }
+  ],
+  "twitter": [
+   {
+    "key": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "key": "twitter:title",
+    "content": "Eight Sleep Pod 6 | Intelligent Bed Cooling & Heating"
+   },
+   {
+    "key": "twitter:description",
+    "content": "Fall asleep faster and stay asleep longer with personalized cooling and heating for each side of the bed. Pod 6 reduces snoring and works with any mattress."
+   },
+   {
+    "key": "twitter:image",
+    "content": "https://res.cloudinary.com/eightsleep/image/upload/c_fill,w_1200,h_630,f_jpg,q_auto/v1790000179/og-pod6-home.png"
+   },
+   {
+    "key": "twitter:image:width",
+    "content": "1200"
+   },
+   {
+    "key": "twitter:image:height",
+    "content": "630"
+   }
+  ],
+  "jsonld": [],
+  "icons": [
+   {
+    "rel": "shortcut icon",
+    "type": "image/x-icon",
+    "sizes": "",
+    "media": "",
+    "href": "https://www.eightsleep.com/favicon.ico"
+   },
+   {
+    "rel": "apple-touch-icon",
+    "type": "",
+    "sizes": "180x180",
+    "media": "",
+    "href": "https://www.eightsleep.com/apple-touch-icon.png"
+   },
+   {
+    "rel": "icon",
+    "type": "image/png",
+    "sizes": "32x32",
+    "media": "",
+    "href": "https://www.eightsleep.com/favicon-32x32.png"
+   },
+   {
+    "rel": "icon",
+    "type": "image/png",
+    "sizes": "16x16",
+    "media": "",
+    "href": "https://www.eightsleep.com/favicon-16x16.png"
+   }
+  ],
+  "order": [
+   "0 meta charset",
+   "1 meta charset",
+   "2 meta viewport",
+   "3 link preload as=font",
+   "4 link preload as=font",
+   "5 link preload as=font",
+   "6 link preload as=font",
+   "7 link preload as=font",
+   "8 link preload as=font",
+   "9 link preload as=image",
+   "10 link stylesheet",
+   "11 link stylesheet",
+   "12 link stylesheet",
+   "13 link stylesheet",
+   "14 link stylesheet",
+   "15 link stylesheet",
+   "16 link stylesheet",
+   "17 link stylesheet",
+   "18 link stylesheet",
+   "19 link stylesheet",
+   "20 link stylesheet",
+   "21 link preload as=script",
+   "22 script src async",
+   "23 script src async",
+   "24 script src async",
+   "25 script src",
+   "26 script src async",
+   "27 script src async",
+   "28 script src async",
+   "29 script src async",
+   "30 script src async",
+   "31 script src async",
+   "32 script src async",
+   "33 script src async",
+   "34 script src async",
+   "35 script src async",
+   "36 script src async",
+   "37 script src async",
+   "38 script src async",
+   "39 script src async",
+   "40 script src async",
+   "41 script src async",
+   "42 script src async",
+   "43 script src async",
+   "44 script src async",
+   "45 script src async",
+   "46 script src async",
+   "47 script src async",
+   "48 script src async",
+   "49 script src async defer",
+   "50 script src async",
+   "51 script src async",
+   "52 script src async",
+   "53 script src async",
+   "54 script src async",
+   "55 script src async",
+   "56 script src async",
+   "57 script src async",
+   "58 script src async",
+   "59 script src async",
+   "60 script src async",
+   "61 script src async",
+   "62 script src async",
+   "63 script src async",
+   "64 script src async",
+   "65 script src async",
+   "66 script src async",
+   "67 script src async",
+   "68 script src async",
+   "69 script src async",
+   "70 script src async",
+   "71 script src async",
+   "72 script src async",
+   "73 script src async",
+   "74 script src async",
+   "75 script src async",
+   "76 script src async",
+   "77 script src async",
+   "78 script src async",
+   "79 script src async"
+  ],
+  "positions": {
+   "count": 226,
+   "title": 117,
+   "description": 118,
+   "canonical": 119,
+   "firstOg": 171,
+   "firstJsonLd": null,
+   "firstStylesheet": 10,
+   "firstScript": 22,
+   "firstLargeInline": 217
+  },
+  "headBytes": 169159,
+  "htmlBytes": 1461464,
+  "served": {
+   "bytes": 1208048,
+   "headBytes": 19589,
+   "order": [
+    "0 meta charset",
+    "1 meta charset",
+    "2 meta viewport",
+    "3 link preload",
+    "4 link preload",
+    "5 link preload",
+    "6 link preload",
+    "7 link preload",
+    "8 link preload",
+    "9 link preload",
+    "10 link stylesheet",
+    "11 link stylesheet",
+    "12 link stylesheet",
+    "13 link stylesheet",
+    "14 link stylesheet",
+    "15 link stylesheet",
+    "16 link stylesheet",
+    "17 link stylesheet",
+    "18 link stylesheet",
+    "19 link preload",
+    "20 script src",
+    "21 script src",
+    "22 script src",
+    "23 script src",
+    "24 script src",
+    "25 script src",
+    "26 script src",
+    "27 script src",
+    "28 script src",
+    "29 script src",
+    "30 script src",
+    "31 script src",
+    "32 script src",
+    "33 script src",
+    "34 script src",
+    "35 script src",
+    "36 script src",
+    "37 script src",
+    "38 script src",
+    "39 script src",
+    "40 script src",
+    "41 script src",
+    "42 script src",
+    "43 script src",
+    "44 script src",
+    "45 script src",
+    "46 script src",
+    "47 script src",
+    "48 script src",
+    "49 script src",
+    "50 script src",
+    "51 script src",
+    "52 script src",
+    "53 script src",
+    "54 script src",
+    "55 script src",
+    "56 script src",
+    "57 script src",
+    "58 script src",
+    "59 script src",
+    "60 script src",
+    "61 script src",
+    "62 script src",
+    "63 script src",
+    "64 script src",
+    "65 script src",
+    "66 meta next-size-adjust",
+    "67 link preconnect",
+    "68 link preconnect",
+    "69 link preconnect",
+    "70 meta google-site-verification",
+    "71 meta msvalidate.01",
+    "72 meta zapier-domain-verification-challenge",
+    "73 link shortcut icon",
+    "74 link apple-touch-icon",
+    "75 link icon",
+    "76 link icon",
+    "77 title",
+    "78 meta description",
+    "79 link canonical"
+   ],
+   "over2MB": false
+  }
+ }
+}

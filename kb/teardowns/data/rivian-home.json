@@ -1,0 +1,1985 @@
+{
+ "url": "https://rivian.com/en-CA",
+ "measuredAt": "2026-12-19T20:10:45.455Z",
+ "method": "Playwright Chromium, getComputedStyle on visible elements, light scheme, after scroll-through and fonts.ready",
+ "widths": {
+  "390": {
+   "status": 200,
+   "finalUrl": "https://rivian.com/en-CA",
+   "width": 390,
+   "h1Style": {
+    "font": "adventureFont 16px/24px w400 ls normal",
+    "color": "#ffffff",
+    "top": 102,
+    "width": 358,
+    "align": "center"
+   },
+   "title": "Rivian: Electric Vehicles Designed For Adventure",
+   "description": "Discover Rivian's long-range electric vehicles, innovative EV trucks, SUVs and vans built for adventure. Join the movement towards a sustainable future.",
+   "pageHeight": 11792,
+   "bodyBg": "#ffffff",
+   "htmlBg": "#000000 a0",
+   "fontsLoaded": [
+    "adventureFont 400 normal",
+    "adventureFont 600 normal"
+   ],
+   "families": [
+    {
+     "v": "adventureFont, \"adventureFont Fallback\"",
+     "n": 5060
+    }
+   ],
+   "typeScale": [
+    {
+     "v": "14px / lh 20px / w400 / ls -0.14px",
+     "n": 1750,
+     "ex": "span: From $155,107²"
+    },
+    {
+     "v": "16px / lh 24px / w400 / ls -0.16px",
+     "n": 886,
+     "ex": "p: From intuitive software to smart headlights to mobile app, R"
+    },
+    {
+     "v": "16px / lh 24px / w400 / ls normal",
+     "n": 409,
+     "ex": "span: Have a question?"
+    },
+    {
+     "v": "16px / lh 18px / w600 / ls -0.16px",
+     "n": 369,
+     "ex": "a: Explore"
+    },
+    {
+     "v": "24px / lh 24px / w600 / ls -0.48px",
+     "n": 325,
+     "ex": "p: All-electric, 7-seat SUV built for making memories."
+    },
+    {
+     "v": "14px / lh 20px / w400 / ls -0.13px",
+     "n": 289,
+     "ex": "p: We use first and third-party cookies and other similar techn"
+    },
+    {
+     "v": "44px / lh 44px / w600 / ls -0.88px",
+     "n": 200,
+     "ex": "span: Point to Point is here"
+    },
+    {
+     "v": "20px / lh 28px / w600 / ls -0.2px",
+     "n": 187,
+     "ex": "b: Access to over 50,000 chargers — including Tesla Supercharge"
+    },
+    {
+     "v": "20px / lh 22px / w600 / ls -0.2px",
+     "n": 161,
+     "ex": "p: See where technology and design are taking us."
+    },
+    {
+     "v": "12px / lh 16px / w400 / ls -0.12px",
+     "n": 92,
+     "ex": "p: © 2026 Rivian. All Rights Reserved."
+    },
+    {
+     "v": "16px / lh 24px / w600 / ls -0.16px",
+     "n": 86,
+     "ex": "a: Explore the latest"
+    },
+    {
+     "v": "14.0066px / lh 20.085px / w600 / ls -0.140066px",
+     "n": 70,
+     "ex": "span: Learn More"
+    },
+    {
+     "v": "14px / lh 16px / w600 / ls -0.14px",
+     "n": 67,
+     "ex": "button: Accept All"
+    },
+    {
+     "v": "36px / lh 36px / w600 / ls -0.72px",
+     "n": 53,
+     "ex": "h3: We respect your privacy"
+    },
+    {
+     "v": "44px / lh 42.24px / w600 / ls -1.1px",
+     "n": 48,
+     "ex": "h2: Keep exploring"
+    },
+    {
+     "v": "16px / lh 16px / w400 / ls -0.16px",
+     "n": 18,
+     "ex": "label: Email*"
+    },
+    {
+     "v": "16px / lh 24px / w600 / ls normal",
+     "n": 17,
+     "ex": "a: See all locations"
+    },
+    {
+     "v": "20px / lh 28px / w400 / ls -0.2px",
+     "n": 17,
+     "ex": "a: Spaces"
+    },
+    {
+     "v": "72px / lh 72px / w400 / ls -1.8px",
+     "n": 8,
+     "ex": "h2: r1s"
+    },
+    {
+     "v": "32px / lh 32px / w600 / ls -0.64px",
+     "n": 8,
+     "ex": "a: R1T"
+    }
+   ],
+   "textColors": [
+    {
+     "v": "#ffffff",
+     "n": 3318
+    },
+    {
+     "v": "#000000",
+     "n": 1511
+    },
+    {
+     "v": "oklch(0.783 0 0)",
+     "n": 231
+    }
+   ],
+   "contrastPairs": [
+    {
+     "v": "#ffffff on #000000",
+     "n": 2202,
+     "ex": "21:1"
+    },
+    {
+     "v": "#000000 on #ffffff",
+     "n": 1317,
+     "ex": "21:1"
+    },
+    {
+     "v": "#ffffff on #ffffff",
+     "n": 1116,
+     "ex": "1:1"
+    },
+    {
+     "v": "#000000 on #f7f6f3",
+     "n": 169,
+     "ex": "19.43:1"
+    },
+    {
+     "v": "#000000 on #000000",
+     "n": 25,
+     "ex": "1:1"
+    }
+   ],
+   "backgrounds": [
+    {
+     "v": "#000000",
+     "n": 1716
+    },
+    {
+     "v": "linear-gradient(rgba(0, 0, 0, 0) 0%, oklab(0 none none / 0.25) 50%, rgba(0, 0, 0, 0) 100%)",
+     "n": 842
+    },
+    {
+     "v": "#000000 a0.4",
+     "n": 351
+    },
+    {
+     "v": "linear-gradient(oklch(0.961 0 0) 0%, oklch(0.717 0.044 239.7) 100%)",
+     "n": 331
+    },
+    {
+     "v": "#ffffff",
+     "n": 329
+    },
+    {
+     "v": "linear-gradient(oklch(0.273 0.006 156.839) 0%, rgb(0, 0, 0) 400px)",
+     "n": 273
+    },
+    {
+     "v": "linear-gradient(oklch(0.343 0.017 220) 0%, oklch(0.549 0.031 216.7) 100%)",
+     "n": 253
+    },
+    {
+     "v": "linear-gradient(in oklab, rgb(0, 0, 0) 0%, rgb(47, 59, 63) 100%)",
+     "n": 226
+    },
+    {
+     "v": "#f7f6f3",
+     "n": 213
+    },
+    {
+     "v": "linear-gradient(to top, oklab(0 none none / 0.6) 0%, rgba(0, 0, 0, 0) 50%, oklab(0 none none / 0.3) 100%)",
+     "n": 213
+    },
+    {
+     "v": "linear-gradient(oklch(0.717 0.044 239.7) 0%, rgba(0, 0, 0, 0) 100%)",
+     "n": 46
+    },
+    {
+     "v": "linear-gradient(oklch(0.549 0.031 216.7) 0%, rgba(0, 0, 0, 0) 100%)",
+     "n": 46
+    }
+   ],
+   "borders": [
+    {
+     "v": "2px #ffffff",
+     "n": 2
+    },
+    {
+     "v": "2px oklch(0.281 0 0)",
+     "n": 2
+    },
+    {
+     "v": "1px oklab(0.861 0 0 / 0.5)",
+     "n": 1
+    }
+   ],
+   "radii": [
+    {
+     "v": "3.35544e+07px",
+     "n": 47,
+     "ex": "button.inline-flex shrink-0 items-cen"
+    },
+    {
+     "v": "12px",
+     "n": 17,
+     "ex": "header.min-h-[var(--consumer-ui-navba"
+    },
+    {
+     "v": "20px",
+     "n": 8,
+     "ex": "div.ketch-w-full ketch-flex ketch-"
+    },
+    {
+     "v": "36px",
+     "n": 4,
+     "ex": "button.ketch-relative ketch-inline-fl"
+    },
+    {
+     "v": "9999px",
+     "n": 4,
+     "ex": "span.group/segmented-item relative "
+    },
+    {
+     "v": "50%",
+     "n": 3,
+     "ex": "input."
+    },
+    {
+     "v": "4px",
+     "n": 2,
+     "ex": "button.group/checkbox size-6 shrink-0"
+    }
+   ],
+   "shadows": [
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "n": 9,
+     "ex": "button"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(7, 26, 36, 0.24) 0px 3px 10px 1px",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "rgb(255, 255, 255) 0px 24px 0px 0px",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.15) 0px 2px 8px 0px",
+     "n": 1,
+     "ex": "header"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+     "n": 1,
+     "ex": "article"
+    }
+   ],
+   "transitions": [
+    {
+     "v": "color, background-color, border-color, outline-col 0.15s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 26,
+     "ex": "button"
+    },
+    {
+     "v": "color, background-color, border-color, outline-col 0.075s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 5,
+     "ex": "div"
+    },
+    {
+     "v": "color, background-color, border-color, text-decora 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 4,
+     "ex": "button"
+    },
+    {
+     "v": "scale, background-color 0.075s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 4,
+     "ex": "a"
+    },
+    {
+     "v": "color, background-color, border-color, outline-col 0.2s cubic-bezier(0.5, 0, 0.5, 1)",
+     "n": 3,
+     "ex": "span"
+    },
+    {
+     "v": "color, opacity, translate, scale 0.1s cubic-bezier(0.5, 0, 0.5, 1)",
+     "n": 3,
+     "ex": "label"
+    },
+    {
+     "v": "color, background-color, border-color, outline-col 0.05s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 2,
+     "ex": "button"
+    },
+    {
+     "v": "all 0.15s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 2,
+     "ex": "label"
+    },
+    {
+     "v": "color, background-color, border-color, outline-col 0.25s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 2,
+     "ex": "input"
+    },
+    {
+     "v": "border-radius 0.3s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 1,
+     "ex": "header"
+    },
+    {
+     "v": "opacity 0.1s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 1,
+     "ex": "span"
+    },
+    {
+     "v": "transform, width, height 0.2s cubic-bezier(0.5, 0, 0.5, 1)",
+     "n": 1,
+     "ex": "div"
+    }
+   ],
+   "animations": [
+    {
+     "v": "ketch-bannerMobileBottomAnimate 0.4s ease x1",
+     "n": 1
+    },
+    {
+     "v": "fadeIn, sierra-pulse 0.3s, 1s ease-out, ease x1, 1",
+     "n": 1
+    }
+   ],
+   "maxWidths": [
+    {
+     "v": "100% (rendered 358px)",
+     "n": 17,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 390px)",
+     "n": 13,
+     "ex": "video"
+    },
+    {
+     "v": "1920px (rendered 358px)",
+     "n": 4,
+     "ex": "div"
+    },
+    {
+     "v": "1440px (rendered 390px)",
+     "n": 3,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 351px)",
+     "n": 3,
+     "ex": "video"
+    },
+    {
+     "v": "574.08px (rendered 358px)",
+     "n": 3,
+     "ex": "p"
+    },
+    {
+     "v": "3840px (rendered 390px)",
+     "n": 2,
+     "ex": "img"
+    },
+    {
+     "v": "375px (rendered 375px)",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "80% (rendered 262px)",
+     "n": 1,
+     "ex": "h3"
+    },
+    {
+     "v": "1920px (rendered 366px)",
+     "n": 1,
+     "ex": "header"
+    }
+   ],
+   "sections": [
+    {
+     "v": "pt 0px pb 0px",
+     "n": 10
+    },
+    {
+     "v": "pt 80px pb 80px",
+     "n": 3
+    },
+    {
+     "v": "pt 24px pb 24px",
+     "n": 2
+    },
+    {
+     "v": "pt 32px pb 32px",
+     "n": 1
+    }
+   ],
+   "gaps": [
+    {
+     "v": "8px",
+     "n": 42
+    },
+    {
+     "v": "12px",
+     "n": 13
+    },
+    {
+     "v": "16px",
+     "n": 9
+    },
+    {
+     "v": "24px",
+     "n": 8
+    },
+    {
+     "v": "32px",
+     "n": 6
+    },
+    {
+     "v": "4px",
+     "n": 2
+    },
+    {
+     "v": "2px",
+     "n": 2
+    },
+    {
+     "v": "20px",
+     "n": 1
+    },
+    {
+     "v": "6px",
+     "n": 1
+    },
+    {
+     "v": "56px",
+     "n": 1
+    },
+    {
+     "v": "64px",
+     "n": 1
+    },
+    {
+     "v": "48px",
+     "n": 1
+    },
+    {
+     "v": "32px / col normal",
+     "n": 1
+    },
+    {
+     "v": "56px / col 40px",
+     "n": 1
+    }
+   ],
+   "paddings": [
+    {
+     "v": "16px",
+     "n": 67
+    },
+    {
+     "v": "24px",
+     "n": 27
+    },
+    {
+     "v": "8px",
+     "n": 25
+    },
+    {
+     "v": "80px",
+     "n": 13
+    },
+    {
+     "v": "12px",
+     "n": 12
+    },
+    {
+     "v": "20px",
+     "n": 10
+    },
+    {
+     "v": "40px",
+     "n": 10
+    },
+    {
+     "v": "4px",
+     "n": 7
+    },
+    {
+     "v": "1px",
+     "n": 6
+    },
+    {
+     "v": "48px",
+     "n": 4
+    },
+    {
+     "v": "32px",
+     "n": 3
+    },
+    {
+     "v": "102px",
+     "n": 3
+    },
+    {
+     "v": "2px",
+     "n": 2
+    },
+    {
+     "v": "23px",
+     "n": 2
+    },
+    {
+     "v": "56px",
+     "n": 2
+    },
+    {
+     "v": "22px",
+     "n": 1
+    },
+    {
+     "v": "6px",
+     "n": 1
+    },
+    {
+     "v": "19.5px",
+     "n": 1
+    }
+   ],
+   "margins": [
+    {
+     "v": "16px",
+     "n": 11
+    },
+    {
+     "v": "20px",
+     "n": 8
+    },
+    {
+     "v": "40px",
+     "n": 6
+    },
+    {
+     "v": "8px",
+     "n": 5
+    },
+    {
+     "v": "4px",
+     "n": 3
+    },
+    {
+     "v": "317.859px",
+     "n": 2
+    },
+    {
+     "v": "1px",
+     "n": 2
+    },
+    {
+     "v": "361.859px",
+     "n": 1
+    },
+    {
+     "v": "2px",
+     "n": 1
+    },
+    {
+     "v": "422.141px",
+     "n": 1
+    },
+    {
+     "v": "394px",
+     "n": 1
+    },
+    {
+     "v": "48px",
+     "n": 1
+    },
+    {
+     "v": "32px",
+     "n": 1
+    }
+   ],
+   "measure": {
+    "text": "As software-defined vehicles, Rivians are designed to evolve. We can add new features with software updates (just like a",
+    "chars": 172,
+    "lines": 4,
+    "charsPerLine": 43,
+    "width": 358,
+    "fontSize": "16px",
+    "lineHeight": "24px",
+    "color": "#ffffff"
+   },
+   "rootVars": {
+    "--font-sans": "var(--font-adventure), ui-sans-serif, system-ui, sans-serif",
+    "--font-mono": "var(--font-adventure-mono), ui-monospace, monospace",
+    "--color-gray-300": "oklch(87.2% .01 258.338)",
+    "--color-gray-800": "oklch(27.8% .033 256.848)",
+    "--color-zinc-200": "oklch(92% .004 286.32)",
+    "--color-zinc-300": "oklch(87.1% .006 286.286)",
+    "--color-neutral-400": "oklch(70.8% 0 0)",
+    "--color-neutral-500": "oklch(55.6% 0 0)",
+    "--color-neutral-600": "oklch(43.9% 0 0)",
+    "--color-neutral-800": "oklch(26.9% 0 0)",
+    "--color-black": "#000",
+    "--color-white": "#fff",
+    "--spacing": ".25rem",
+    "--breakpoint-md": "48rem",
+    "--breakpoint-lg": "64rem",
+    "--breakpoint-xl": "80rem",
+    "--breakpoint-2xl": "96rem",
+    "--container-xs": "20rem",
+    "--container-sm": "24rem",
+    "--container-md": "28rem",
+    "--container-lg": "32rem",
+    "--container-xl": "36rem",
+    "--container-2xl": "42rem",
+    "--container-3xl": "48rem",
+    "--container-4xl": "56rem",
+    "--container-5xl": "64rem",
+    "--container-6xl": "72rem",
+    "--container-7xl": "80rem",
+    "--text-xs": ".75rem",
+    "--text-xs--line-height": "1rem",
+    "--text-sm": ".875rem",
+    "--text-sm--line-height": "1.25rem",
+    "--text-base": "1rem",
+    "--text-base--line-height": "1.5rem",
+    "--text-lg": "1.25rem",
+    "--text-lg--line-height": "1.75rem",
+    "--text-xl": "1.5rem",
+    "--text-2xl": "2rem",
+    "--text-3xl": "2.25rem",
+    "--text-4xl": "2.75rem",
+    "--text-5xl": "3.5rem",
+    "--text-6xl": "4.5rem",
+    "--text-7xl": "6rem",
+    "--text-8xl": "7.5rem",
+    "--text-9xl": "12.5rem",
+    "--font-weight-light": "300",
+    "--font-weight-normal": "400",
+    "--font-weight-medium": "500",
+    "--font-weight-semibold": "600",
+    "--font-weight-bold": "700",
+    "--font-weight-black": "900",
+    "--tracking-tight": "-.025em",
+    "--tracking-normal": "0em",
+    "--tracking-wider": ".05em",
+    "--tracking-widest": ".1em",
+    "--leading-snug": "1.375",
+    "--leading-relaxed": "1.625",
+    "--leading-loose": "2",
+    "--radius-xs": ".125rem",
+    "--radius-sm": ".25rem",
+    "--radius-md": ".375rem",
+    "--radius-lg": ".5rem",
+    "--radius-xl": ".75rem",
+    "--radius-2xl": "1rem",
+    "--radius-3xl": "1.5rem",
+    "--drop-shadow-sm": "0 1px 2px #00000026",
+    "--drop-shadow-md": "0 3px 3px #0000001f",
+    "--drop-shadow-lg": "0 4px 4px #00000026",
+    "--ease-out": "cubic-bezier(0, 0, .2, 1)",
+    "--ease-in-out": "cubic-bezier(.4, 0, .2, 1)",
+    "--animate-spin": "spin 1s linear infinite",
+    "--animate-pulse": "pulse 2s cubic-bezier(.4, 0, .6, 1) infinite",
+    "--blur-xs": "4px",
+    "--blur-sm": "8px",
+    "--blur-md": "12px",
+    "--aspect-video": "16 / 9",
+    "--default-transition-duration": ".15s",
+    "--default-font-family": "var(--font-adventure), ui-sans-serif, system-ui, sans-serif",
+    "--default-mono-font-family": "var(--font-adventure-mono), ui-monospace, monospace",
+    "--stone-50": "oklch(97.3% 0 0)",
+    "--stone-100": "oklch(96.1% 0 0)",
+    "--stone-200": "oklch(92.2% 0 0)",
+    "--stone-300": "oklch(86.1% 0 0)",
+    "--stone-400": "oklch(78.3% 0 0)",
+    "--stone-500": "oklch(58% 0 0)",
+    "--stone-600": "oklch(48.9% 0 0)",
+    "--stone-700": "oklch(32.1% 0 0)",
+    "--stone-800": "oklch(28.1% 0 0)",
+    "--stone-900": "oklch(23.9% 0 0)",
+    "--stone-950": "oklch(19.1% 0 0)",
+    "--yellow-200": "oklch(87% .141 84.568)",
+    "--yellow-300": "oklch(83.6% .162 80.599)",
+    "--yellow-400": "oklch(80.5% .17 74.308)",
+    "--orange-400": "oklch(68.3% .166 36.225)",
+    "--orange-500": "oklch(62.6% .202 33.52)",
+    "--red-300": "oklch(56% .23 29.234)",
+    "--red-400": "oklch(49.5% .203 29.234)",
+    "--blue-100": "oklch(78.8% .092 246.245)",
+    "--blue-200": "oklch(71.1% .128 247.377)",
+    "--blue-400": "oklch(55.9% .154 251.146)",
+    "--blue-500": "oklch(51.1% .149 252.174)",
+    "--blue-800": "oklch(32.8% .09 250.906)",
+    "--teal-500": "oklch(67.7% .11 206.564)",
+    "--teal-600": "oklch(61.2% .099 212.755)",
+    "--teal-800": "oklch(43.7% .062 217.116)",
+    "--mint-400": "oklch(60.4% .022 142.963)",
+    "--mint-500": "oklch(51.7% .024 145.223)",
+    "--mint-600": "oklch(44% .015 156.553)",
+    "--mint-700": "oklch(38.6% .012 154.681)",
+    "--mint-900": "oklch(27.3% .006 156.839)",
+    "--mint-950": "oklch(21.8% .006 156.698)",
+    "--green-400": "oklch(71.9% .204 139.803)",
+    "--green-500": "oklch(63% .176 139.715)",
+    "--green-700": "oklch(43.9% .118 139.756)",
+    "--font-heading": "var(--font-sans)",
+    "--leading-display": ".96",
+    "--leading-headline": "1",
+    "--tracking-display": "-.025em",
+    "--tracking-headline": "-.02em",
+    "--tracking-label": "-.01em",
+    "--tracking-body": "-.01em",
+    "--text-display-lg--line-height": "var(--leading-display)",
+    "--text-display-lg--letter-spacing": "var(--tracking-display)",
+    "--text-display-lg--font-weight": "600",
+    "--text-display-base--line-height": "var(--leading-display)",
+    "--text-display-base--letter-spacing": "var(--tracking-display)",
+    "--text-display-base--font-weight": "600",
+    "--text-display-sm": "clamp(var(--text-4xl), 3.65vi + 1.58rem, var(--text-6xl))",
+    "--text-display-sm--line-height": "var(--leading-display)",
+    "--text-display-sm--letter-spacing": "var(--tracking-display)",
+    "--text-display-sm--font-weight": "600",
+    "--text-headline-xl--line-height": "var(--leading-headline)",
+    "--text-headline-xl--letter-spacing": "var(--tracking-headline)",
+    "--text-headline-xl--font-weight": "600",
+    "--text-headline-lg": "clamp(var(--text-3xl), 1.04vi + 1.92rem, var(--text-4xl))",
+    "--text-headline-lg--line-height": "var(--leading-headline)",
+    "--text-headline-lg--letter-spacing": "var(--tracking-headline)",
+    "--text-headline-lg--font-weight": "600",
+    "--text-headline-base--line-height": "var(--leading-headline)",
+    "--text-headline-base--letter-spacing": "var(--tracking-headline)",
+    "--text-headline-base--font-weight": "600",
+    "--text-headline-sm": "clamp(var(--text-xl), 1.04vi + 1.17rem, var(--text-2xl))",
+    "--text-headline-sm--line-height": "var(--leading-headline)",
+    "--text-headline-sm--letter-spacing": "var(--tracking-headline)",
+    "--text-headline-sm--font-weight": "600",
+    "--text-headline-xs": "clamp(var(--text-lg), .52vi + 1.08rem, var(--text-xl))",
+    "--text-headline-xs--line-height": "var(--leading-headline)",
+    "--text-headline-xs--letter-spacing": "var(--tracking-headline)",
+    "--text-headline-xs--font-weight": "600",
+    "--radius-nano": ".25rem",
+    "--ease-shift-magnetic": "cubic-bezier(.83, 0, .17, 1)",
+    "--ease-attract-enter": "cubic-bezier(0, 0, .2, 1)",
+    "--color-green-500": "var(--green-500)",
+    "--color-green-400": "var(--green-400)",
+    "--color-mint-950": "var(--mint-950)",
+    "--color-mint-900": "var(--mint-900)",
+    "--color-mint-700": "var(--mint-700)",
+    "--color-mint-400": "var(--mint-400)",
+    "--color-teal-500": "var(--teal-500)",
+    "--color-blue-500": "var(--blue-500)"
+   },
+   "blockedSheets": 0,
+   "reducedMotionRules": 15,
+   "h1": [
+    "Point to Point is here"
+   ],
+   "h2": [
+    "Meet R2",
+    "Experience Rivian on the road",
+    "r1s",
+    "r2",
+    "r1t",
+    "Electric vehicles designed for adventure",
+    "Award‑winning safety",
+    "Ready for electric exploration",
+    "Designed to get better with time",
+    "Keep exploring",
+    "More fully electric adventure is on the way. Sign up to follow along.",
+    "Keep the world adventurous forever"
+   ],
+   "h3": [
+    "We respect your privacy",
+    "Toronto, ON",
+    "Keep up with Rivian"
+   ],
+   "nav": [
+    "Shop",
+    "Get Updates",
+    "Trade in",
+    "Service",
+    "US - English",
+    "Canada - English",
+    "Canada - Français",
+    "United Kingdom - English",
+    "Deutschland - Deutsch",
+    "France - Français",
+    "Italia - Italiano",
+    "España - Español",
+    "Suisse - Français",
+    "Schweiz - Deutsch",
+    "Svizzera - Italiano",
+    "Österreich - Deutsch"
+   ],
+   "ctas": [
+    "Data Privacy Notice [119x19 bg #000000 a0 fg #000000 r 0px pad 0px 14px/400]",
+    "Accept All [327x40 bg #000000 fg #ffffff r 36px pad 0px 16px 14px/600]",
+    "Reject All [327x40 bg #000000 fg #ffffff r 36px pad 0px 16px 14px/600]",
+    "Have a question? [32x32 bg #ffffff fg #000000 r 3.35544e+07px pad 0px 16px/400]",
+    "Learn More [112x40 bg oklch(0.805 0.17 74.308) fg #000000 r 3.35544e+07px pad 8px 16px 14.0066px/600]",
+    "Watch the event [129x40 bg #000000 fg #ffffff r 3.35544e+07px pad 8px 16px 14.0066px/600]",
+    "Reserve [112x40 bg oklch(0.805 0.17 74.308) fg #000000 r 3.35544e+07px pad 8px 16px 14.0066px/600]",
+    "Explore [112x40 bg #000000 fg #ffffff r 3.35544e+07px pad 8px 16px 14.0066px/600]",
+    "Book a drive [112x40 bg oklch(0.961 0 0) fg #000000 r 3.35544e+07px pad 8px 16px 14.0066px/600]",
+    "previous [32x32 bg #000000 fg #ffffff r 3.35544e+07px pad 0px 16px/400]",
+    "next [32x32 bg #000000 fg #ffffff r 3.35544e+07px pad 0px 16px/400]",
+    "Explore [176x56 bg #000000 fg #ffffff r 3.35544e+07px pad 16px 24px 16px/600]",
+    "Design yours [176x56 bg #ffffff fg #000000 r 3.35544e+07px pad 16px 24px 16px/600]",
+    "Explore [176x56 bg #000000 fg #ffffff r 3.35544e+07px pad 16px 24px 16px/600]"
+   ],
+   "media": {
+    "img": 30,
+    "svg": 19,
+    "video": 6,
+    "canvas": 3
+   }
+  },
+  "1440": {
+   "status": 200,
+   "finalUrl": "https://rivian.com/en-CA",
+   "width": 1440,
+   "h1Style": {
+    "font": "adventureFont 16px/24px w400 ls normal",
+    "color": "#ffffff",
+    "top": 256,
+    "width": 1360,
+    "align": "left"
+   },
+   "title": "Rivian: Electric Vehicles Designed For Adventure",
+   "description": "Discover Rivian's long-range electric vehicles, innovative EV trucks, SUVs and vans built for adventure. Join the movement towards a sustainable future.",
+   "pageHeight": 17014,
+   "bodyBg": "#ffffff",
+   "htmlBg": "#000000 a0",
+   "fontsLoaded": [
+    "adventureFont 400 normal",
+    "adventureFont 600 normal"
+   ],
+   "families": [
+    {
+     "v": "adventureFont, \"adventureFont Fallback\"",
+     "n": 5110
+    }
+   ],
+   "typeScale": [
+    {
+     "v": "14px / lh 20px / w400 / ls -0.14px",
+     "n": 1522,
+     "ex": "label: I agree to receive marketing communications from Rivian."
+    },
+    {
+     "v": "16px / lh 24px / w400 / ls -0.16px",
+     "n": 839,
+     "ex": "p: From $155,107² | EPA est. range 660 km³"
+    },
+    {
+     "v": "16px / lh 24px / w400 / ls normal",
+     "n": 409,
+     "ex": "span: Have a question?"
+    },
+    {
+     "v": "20px / lh 28px / w600 / ls -0.2px",
+     "n": 328,
+     "ex": "p: 3401 Dufferin St,"
+    },
+    {
+     "v": "32px / lh 32px / w600 / ls -0.64px",
+     "n": 325,
+     "ex": "p: All-electric, 7-seat SUV built for making memories."
+    },
+    {
+     "v": "20px / lh 28px / w400 / ls -0.2px",
+     "n": 298,
+     "ex": "p: With up to 676 kilometers of range and a NACS charge port so"
+    },
+    {
+     "v": "14px / lh 20px / w400 / ls -0.13px",
+     "n": 289,
+     "ex": "p: We use first and third-party cookies and other similar techn"
+    },
+    {
+     "v": "20px / lh 22px / w600 / ls -0.2px",
+     "n": 277,
+     "ex": "p: See where technology and design are taking us."
+    },
+    {
+     "v": "72px / lh 69.12px / w600 / ls -1.8px",
+     "n": 170,
+     "ex": "h2: Electric vehicles designed for adventure"
+    },
+    {
+     "v": "16px / lh 18px / w600 / ls -0.16px",
+     "n": 112,
+     "ex": "a: Explore"
+    },
+    {
+     "v": "14px / lh 16px / w600 / ls -0.14px",
+     "n": 111,
+     "ex": "button: Accept All"
+    },
+    {
+     "v": "12px / lh 16px / w400 / ls -0.12px",
+     "n": 92,
+     "ex": "p: © 2026 Rivian. All Rights Reserved."
+    },
+    {
+     "v": "20px / lh 28px / w700 / ls -0.2px",
+     "n": 86,
+     "ex": "a: Explore the latest"
+    },
+    {
+     "v": "56px / lh 56px / w600 / ls -1.12px",
+     "n": 78,
+     "ex": "span: Point to Point is here"
+    },
+    {
+     "v": "15.8336px / lh 23.76px / w600 / ls -0.158336px",
+     "n": 70,
+     "ex": "span: Learn More"
+    },
+    {
+     "v": "44px / lh 44px / w600 / ls -0.88px",
+     "n": 53,
+     "ex": "h3: We respect your privacy"
+    },
+    {
+     "v": "16px / lh 16px / w400 / ls -0.16px",
+     "n": 18,
+     "ex": "label: Email*"
+    },
+    {
+     "v": "16px / lh 24px / w600 / ls normal",
+     "n": 17,
+     "ex": "a: See all locations"
+    },
+    {
+     "v": "360px / lh 360px / w400 / ls -9px",
+     "n": 8,
+     "ex": "h2: r1s"
+    },
+    {
+     "v": "36px / lh 36px / w600 / ls -0.72px",
+     "n": 8,
+     "ex": "a: R1T"
+    }
+   ],
+   "textColors": [
+    {
+     "v": "#ffffff",
+     "n": 3318
+    },
+    {
+     "v": "#000000",
+     "n": 1561
+    },
+    {
+     "v": "oklch(0.783 0 0)",
+     "n": 231
+    }
+   ],
+   "contrastPairs": [
+    {
+     "v": "#ffffff on #000000",
+     "n": 2202,
+     "ex": "21:1"
+    },
+    {
+     "v": "#000000 on #ffffff",
+     "n": 1367,
+     "ex": "21:1"
+    },
+    {
+     "v": "#ffffff on #ffffff",
+     "n": 1116,
+     "ex": "1:1"
+    },
+    {
+     "v": "#000000 on #f7f6f3",
+     "n": 169,
+     "ex": "19.43:1"
+    },
+    {
+     "v": "#000000 on #000000",
+     "n": 25,
+     "ex": "1:1"
+    }
+   ],
+   "backgrounds": [
+    {
+     "v": "#000000",
+     "n": 3986
+    },
+    {
+     "v": "linear-gradient(oklch(0.273 0.006 156.839) 0%, rgb(0, 0, 0) 400px)",
+     "n": 2136
+    },
+    {
+     "v": "linear-gradient(to right, oklab(0 none none / 0.5) 0%, oklab(0 none none / 0.4) 20%, rgba(0, 0, 0, 0) 50%)",
+     "n": 2074
+    },
+    {
+     "v": "linear-gradient(oklch(0.961 0 0) 0%, oklch(0.717 0.044 239.7) 100%)",
+     "n": 1625
+    },
+    {
+     "v": "#000000 a0.4",
+     "n": 1296
+    },
+    {
+     "v": "linear-gradient(oklch(0.343 0.017 220) 0%, oklch(0.549 0.031 216.7) 100%)",
+     "n": 979
+    },
+    {
+     "v": "linear-gradient(in oklab, rgb(0, 0, 0) 0%, rgb(47, 59, 63) 100%)",
+     "n": 687
+    },
+    {
+     "v": "linear-gradient(oklch(0.717 0.044 239.7) 0%, rgba(0, 0, 0, 0) 100%)",
+     "n": 622
+    },
+    {
+     "v": "#f7f6f3",
+     "n": 467
+    },
+    {
+     "v": "linear-gradient(oklch(0.549 0.031 216.7) 0%, rgba(0, 0, 0, 0) 100%)",
+     "n": 415
+    },
+    {
+     "v": "#ffffff",
+     "n": 402
+    },
+    {
+     "v": "linear-gradient(to top, oklab(0 none none / 0.6) 0%, rgba(0, 0, 0, 0) 50%, oklab(0 none none / 0.3) 100%)",
+     "n": 369
+    }
+   ],
+   "borders": [
+    {
+     "v": "2px #ffffff",
+     "n": 2
+    },
+    {
+     "v": "2px oklch(0.281 0 0)",
+     "n": 2
+    },
+    {
+     "v": "1px oklab(0.861 0 0 / 0.5)",
+     "n": 1
+    }
+   ],
+   "radii": [
+    {
+     "v": "3.35544e+07px",
+     "n": 52,
+     "ex": "button.inline-flex w-fit shrink-0 ite"
+    },
+    {
+     "v": "12px",
+     "n": 17,
+     "ex": "header.min-h-[var(--consumer-ui-navba"
+    },
+    {
+     "v": "20px",
+     "n": 8,
+     "ex": "div.ketch-w-full ketch-flex ketch-"
+    },
+    {
+     "v": "36px",
+     "n": 4,
+     "ex": "button.ketch-relative ketch-inline-fl"
+    },
+    {
+     "v": "9999px",
+     "n": 4,
+     "ex": "span.group/segmented-item relative "
+    },
+    {
+     "v": "50%",
+     "n": 3,
+     "ex": "input."
+    },
+    {
+     "v": "4px",
+     "n": 2,
+     "ex": "button.group/checkbox size-6 shrink-0"
+    }
+   ],
+   "shadows": [
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "n": 9,
+     "ex": "button"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(7, 26, 36, 0.24) 0px 3px 10px 1px",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "rgb(255, 255, 255) 0px 24px 0px 0px",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.15) 0px 2px 8px 0px",
+     "n": 1,
+     "ex": "header"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+     "n": 1,
+     "ex": "article"
+    }
+   ],
+   "transitions": [
+    {
+     "v": "color, background-color, border-color, outline-col 0.15s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 31,
+     "ex": "button"
+    },
+    {
+     "v": "color, background-color, border-color, outline-col 0.075s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 5,
+     "ex": "div"
+    },
+    {
+     "v": "color, background-color, border-color, text-decora 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 4,
+     "ex": "button"
+    },
+    {
+     "v": "scale, background-color 0.075s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 4,
+     "ex": "a"
+    },
+    {
+     "v": "color, background-color, border-color, outline-col 0.2s cubic-bezier(0.5, 0, 0.5, 1)",
+     "n": 3,
+     "ex": "span"
+    },
+    {
+     "v": "color, opacity, translate, scale 0.1s cubic-bezier(0.5, 0, 0.5, 1)",
+     "n": 3,
+     "ex": "label"
+    },
+    {
+     "v": "color, background-color, border-color, outline-col 0.05s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 2,
+     "ex": "button"
+    },
+    {
+     "v": "all 0.15s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 2,
+     "ex": "label"
+    },
+    {
+     "v": "color, background-color, border-color, outline-col 0.25s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 2,
+     "ex": "input"
+    },
+    {
+     "v": "border-radius 0.3s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 1,
+     "ex": "header"
+    },
+    {
+     "v": "opacity 0.1s cubic-bezier(0.83, 0, 0.17, 1)",
+     "n": 1,
+     "ex": "span"
+    },
+    {
+     "v": "transform, width, height 0.2s cubic-bezier(0.5, 0, 0.5, 1)",
+     "n": 1,
+     "ex": "div"
+    }
+   ],
+   "animations": [
+    {
+     "v": "ketch-bannerDesktopAnimate 0.4s ease x1",
+     "n": 1
+    },
+    {
+     "v": "fadeIn, sierra-pulse 0.3s, 1s ease-out, ease x1, 1",
+     "n": 1
+    }
+   ],
+   "maxWidths": [
+    {
+     "v": "100% (rendered 1440px)",
+     "n": 13,
+     "ex": "video"
+    },
+    {
+     "v": "100% (rendered 632px)",
+     "n": 9,
+     "ex": "img"
+    },
+    {
+     "v": "1440px (rendered 1440px)",
+     "n": 4,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 800px)",
+     "n": 3,
+     "ex": "video"
+    },
+    {
+     "v": "1920px (rendered 1280px)",
+     "n": 3,
+     "ex": "div"
+    },
+    {
+     "v": "3840px (rendered 1440px)",
+     "n": 2,
+     "ex": "img"
+    },
+    {
+     "v": "1920px (rendered 1216px)",
+     "n": 2,
+     "ex": "div"
+    },
+    {
+     "v": "1920px (rendered 1416px)",
+     "n": 1,
+     "ex": "header"
+    },
+    {
+     "v": "1400px (rendered 1400px)",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "741.744px (rendered 742px)",
+     "n": 1,
+     "ex": "h2"
+    }
+   ],
+   "sections": [
+    {
+     "v": "pt 0px pb 0px",
+     "n": 10
+    },
+    {
+     "v": "pt 128px pb 128px",
+     "n": 2
+    },
+    {
+     "v": "pt 80px pb 80px",
+     "n": 2
+    },
+    {
+     "v": "pt 40px pb 40px",
+     "n": 1
+    },
+    {
+     "v": "pt 128px pb 40px",
+     "n": 1
+    }
+   ],
+   "gaps": [
+    {
+     "v": "8px",
+     "n": 40
+    },
+    {
+     "v": "12px",
+     "n": 13
+    },
+    {
+     "v": "20px",
+     "n": 11
+    },
+    {
+     "v": "16px",
+     "n": 9
+    },
+    {
+     "v": "4px",
+     "n": 8
+    },
+    {
+     "v": "32px",
+     "n": 7
+    },
+    {
+     "v": "24px",
+     "n": 5
+    },
+    {
+     "v": "48px",
+     "n": 2
+    },
+    {
+     "v": "6px",
+     "n": 1
+    },
+    {
+     "v": "2px",
+     "n": 1
+    },
+    {
+     "v": "56px",
+     "n": 1
+    },
+    {
+     "v": "40px / col 64px",
+     "n": 1
+    },
+    {
+     "v": "64px",
+     "n": 1
+    },
+    {
+     "v": "32px / col normal",
+     "n": 1
+    }
+   ],
+   "paddings": [
+    {
+     "v": "16px",
+     "n": 38
+    },
+    {
+     "v": "20px",
+     "n": 23
+    },
+    {
+     "v": "80px",
+     "n": 20
+    },
+    {
+     "v": "8px",
+     "n": 18
+    },
+    {
+     "v": "12px",
+     "n": 15
+    },
+    {
+     "v": "15.216px",
+     "n": 14
+    },
+    {
+     "v": "24px",
+     "n": 12
+    },
+    {
+     "v": "48px",
+     "n": 11
+    },
+    {
+     "v": "40px",
+     "n": 10
+    },
+    {
+     "v": "23.216px",
+     "n": 7
+    },
+    {
+     "v": "1px",
+     "n": 6
+    },
+    {
+     "v": "4px",
+     "n": 6
+    },
+    {
+     "v": "128px",
+     "n": 6
+    },
+    {
+     "v": "120px",
+     "n": 3
+    },
+    {
+     "v": "2px",
+     "n": 2
+    },
+    {
+     "v": "64px",
+     "n": 2
+    },
+    {
+     "v": "112px",
+     "n": 2
+    },
+    {
+     "v": "23px",
+     "n": 2
+    }
+   ],
+   "margins": [
+    {
+     "v": "16px",
+     "n": 12
+    },
+    {
+     "v": "20px",
+     "n": 6
+    },
+    {
+     "v": "40px",
+     "n": 6
+    },
+    {
+     "v": "32px",
+     "n": 6
+    },
+    {
+     "v": "8px",
+     "n": 5
+    },
+    {
+     "v": "4px",
+     "n": 3
+    },
+    {
+     "v": "1px",
+     "n": 2
+    },
+    {
+     "v": "2px",
+     "n": 1
+    },
+    {
+     "v": "510.734px",
+     "n": 1
+    },
+    {
+     "v": "80px",
+     "n": 1
+    }
+   ],
+   "measure": {
+    "text": "As software-defined vehicles, Rivians are designed to evolve. We can add new features with software updates (just like a",
+    "chars": 172,
+    "lines": 3,
+    "charsPerLine": 57,
+    "width": 512,
+    "fontSize": "16px",
+    "lineHeight": "24px",
+    "color": "#ffffff"
+   },
+   "rootVars": {
+    "--font-sans": "var(--font-adventure), ui-sans-serif, system-ui, sans-serif",
+    "--font-mono": "var(--font-adventure-mono), ui-monospace, monospace",
+    "--color-gray-300": "oklch(87.2% .01 258.338)",
+    "--color-gray-800": "oklch(27.8% .033 256.848)",
+    "--color-zinc-200": "oklch(92% .004 286.32)",
+    "--color-zinc-300": "oklch(87.1% .006 286.286)",
+    "--color-neutral-400": "oklch(70.8% 0 0)",
+    "--color-neutral-500": "oklch(55.6% 0 0)",
+    "--color-neutral-600": "oklch(43.9% 0 0)",
+    "--color-neutral-800": "oklch(26.9% 0 0)",
+    "--color-black": "#000",
+    "--color-white": "#fff",
+    "--spacing": ".25rem",
+    "--breakpoint-md": "48rem",
+    "--breakpoint-lg": "64rem",
+    "--breakpoint-xl": "80rem",
+    "--breakpoint-2xl": "96rem",
+    "--container-xs": "20rem",
+    "--container-sm": "24rem",
+    "--container-md": "28rem",
+    "--container-lg": "32rem",
+    "--container-xl": "36rem",
+    "--container-2xl": "42rem",
+    "--container-3xl": "48rem",
+    "--container-4xl": "56rem",
+    "--container-5xl": "64rem",
+    "--container-6xl": "72rem",
+    "--container-7xl": "80rem",
+    "--text-xs": ".75rem",
+    "--text-xs--line-height": "1rem",
+    "--text-sm": ".875rem",
+    "--text-sm--line-height": "1.25rem",
+    "--text-base": "1rem",
+    "--text-base--line-height": "1.5rem",
+    "--text-lg": "1.25rem",
+    "--text-lg--line-height": "1.75rem",
+    "--text-xl": "1.5rem",
+    "--text-2xl": "2rem",
+    "--text-3xl": "2.25rem",
+    "--text-4xl": "2.75rem",
+    "--text-5xl": "3.5rem",
+    "--text-6xl": "4.5rem",
+    "--text-7xl": "6rem",
+    "--text-8xl": "7.5rem",
+    "--text-9xl": "12.5rem",
+    "--font-weight-light": "300",
+    "--font-weight-normal": "400",
+    "--font-weight-medium": "500",
+    "--font-weight-semibold": "600",
+    "--font-weight-bold": "700",
+    "--font-weight-black": "900",
+    "--tracking-tight": "-.025em",
+    "--tracking-normal": "0em",
+    "--tracking-wider": ".05em",
+    "--tracking-widest": ".1em",
+    "--leading-snug": "1.375",
+    "--leading-relaxed": "1.625",
+    "--leading-loose": "2",
+    "--radius-xs": ".125rem",
+    "--radius-sm": ".25rem",
+    "--radius-md": ".375rem",
+    "--radius-lg": ".5rem",
+    "--radius-xl": ".75rem",
+    "--radius-2xl": "1rem",
+    "--radius-3xl": "1.5rem",
+    "--drop-shadow-sm": "0 1px 2px #00000026",
+    "--drop-shadow-md": "0 3px 3px #0000001f",
+    "--drop-shadow-lg": "0 4px 4px #00000026",
+    "--ease-out": "cubic-bezier(0, 0, .2, 1)",
+    "--ease-in-out": "cubic-bezier(.4, 0, .2, 1)",
+    "--animate-spin": "spin 1s linear infinite",
+    "--animate-pulse": "pulse 2s cubic-bezier(.4, 0, .6, 1) infinite",
+    "--blur-xs": "4px",
+    "--blur-sm": "8px",
+    "--blur-md": "12px",
+    "--aspect-video": "16 / 9",
+    "--default-transition-duration": ".15s",
+    "--default-font-family": "var(--font-adventure), ui-sans-serif, system-ui, sans-serif",
+    "--default-mono-font-family": "var(--font-adventure-mono), ui-monospace, monospace",
+    "--stone-50": "oklch(97.3% 0 0)",
+    "--stone-100": "oklch(96.1% 0 0)",
+    "--stone-200": "oklch(92.2% 0 0)",
+    "--stone-300": "oklch(86.1% 0 0)",
+    "--stone-400": "oklch(78.3% 0 0)",
+    "--stone-500": "oklch(58% 0 0)",
+    "--stone-600": "oklch(48.9% 0 0)",
+    "--stone-700": "oklch(32.1% 0 0)",
+    "--stone-800": "oklch(28.1% 0 0)",
+    "--stone-900": "oklch(23.9% 0 0)",
+    "--stone-950": "oklch(19.1% 0 0)",
+    "--yellow-200": "oklch(87% .141 84.568)",
+    "--yellow-300": "oklch(83.6% .162 80.599)",
+    "--yellow-400": "oklch(80.5% .17 74.308)",
+    "--orange-400": "oklch(68.3% .166 36.225)",
+    "--orange-500": "oklch(62.6% .202 33.52)",
+    "--red-300": "oklch(56% .23 29.234)",
+    "--red-400": "oklch(49.5% .203 29.234)",
+    "--blue-100": "oklch(78.8% .092 246.245)",
+    "--blue-200": "oklch(71.1% .128 247.377)",
+    "--blue-400": "oklch(55.9% .154 251.146)",
+    "--blue-500": "oklch(51.1% .149 252.174)",
+    "--blue-800": "oklch(32.8% .09 250.906)",
+    "--teal-500": "oklch(67.7% .11 206.564)",
+    "--teal-600": "oklch(61.2% .099 212.755)",
+    "--teal-800": "oklch(43.7% .062 217.116)",
+    "--mint-400": "oklch(60.4% .022 142.963)",
+    "--mint-500": "oklch(51.7% .024 145.223)",
+    "--mint-600": "oklch(44% .015 156.553)",
+    "--mint-700": "oklch(38.6% .012 154.681)",
+    "--mint-900": "oklch(27.3% .006 156.839)",
+    "--mint-950": "oklch(21.8% .006 156.698)",
+    "--green-400": "oklch(71.9% .204 139.803)",
+    "--green-500": "oklch(63% .176 139.715)",
+    "--green-700": "oklch(43.9% .118 139.756)",
+    "--font-heading": "var(--font-sans)",
+    "--leading-display": ".96",
+    "--leading-headline": "1",
+    "--tracking-display": "-.025em",
+    "--tracking-headline": "-.02em",
+    "--tracking-label": "-.01em",
+    "--tracking-body": "-.01em",
+    "--text-display-lg--line-height": "var(--leading-display)",
+    "--text-display-lg--letter-spacing": "var(--tracking-display)",
+    "--text-display-lg--font-weight": "600",
+    "--text-display-base--line-height": "var(--leading-display)",
+    "--text-display-base--letter-spacing": "var(--tracking-display)",
+    "--text-display-base--font-weight": "600",
+    "--text-display-sm": "clamp(var(--text-4xl), 3.65vi + 1.58rem, var(--text-6xl))",
+    "--text-display-sm--line-height": "var(--leading-display)",
+    "--text-display-sm--letter-spacing": "var(--tracking-display)",
+    "--text-display-sm--font-weight": "600",
+    "--text-headline-xl--line-height": "var(--leading-headline)",
+    "--text-headline-xl--letter-spacing": "var(--tracking-headline)",
+    "--text-headline-xl--font-weight": "600",
+    "--text-headline-lg": "clamp(var(--text-3xl), 1.04vi + 1.92rem, var(--text-4xl))",
+    "--text-headline-lg--line-height": "var(--leading-headline)",
+    "--text-headline-lg--letter-spacing": "var(--tracking-headline)",
+    "--text-headline-lg--font-weight": "600",
+    "--text-headline-base--line-height": "var(--leading-headline)",
+    "--text-headline-base--letter-spacing": "var(--tracking-headline)",
+    "--text-headline-base--font-weight": "600",
+    "--text-headline-sm": "clamp(var(--text-xl), 1.04vi + 1.17rem, var(--text-2xl))",
+    "--text-headline-sm--line-height": "var(--leading-headline)",
+    "--text-headline-sm--letter-spacing": "var(--tracking-headline)",
+    "--text-headline-sm--font-weight": "600",
+    "--text-headline-xs": "clamp(var(--text-lg), .52vi + 1.08rem, var(--text-xl))",
+    "--text-headline-xs--line-height": "var(--leading-headline)",
+    "--text-headline-xs--letter-spacing": "var(--tracking-headline)",
+    "--text-headline-xs--font-weight": "600",
+    "--radius-nano": ".25rem",
+    "--ease-shift-magnetic": "cubic-bezier(.83, 0, .17, 1)",
+    "--ease-attract-enter": "cubic-bezier(0, 0, .2, 1)",
+    "--color-green-500": "var(--green-500)",
+    "--color-green-400": "var(--green-400)",
+    "--color-mint-950": "var(--mint-950)",
+    "--color-mint-900": "var(--mint-900)",
+    "--color-mint-700": "var(--mint-700)",
+    "--color-mint-400": "var(--mint-400)",
+    "--color-teal-500": "var(--teal-500)",
+    "--color-blue-500": "var(--blue-500)"
+   },
+   "blockedSheets": 0,
+   "reducedMotionRules": 15,
+   "h1": [
+    "Point to Point is here"
+   ],
+   "h2": [
+    "Meet R2",
+    "Experience Rivian on the road",
+    "r1s",
+    "r2",
+    "r1t",
+    "Electric vehicles designed for adventure",
+    "Award‑winning safety",
+    "Ready for electric exploration",
+    "Designed to get better with time",
+    "Keep exploring",
+    "More fully electric adventure is on the way. Sign up to follow along.",
+    "Keep the world adventurous forever"
+   ],
+   "h3": [
+    "We respect your privacy",
+    "Toronto, ON",
+    "Keep up with Rivian"
+   ],
+   "nav": [
+    "Demo drive",
+    "Shop",
+    "Get Updates",
+    "Trade in",
+    "Service",
+    "US - English",
+    "Canada - English",
+    "Canada - Français",
+    "United Kingdom - English",
+    "Deutschland - Deutsch",
+    "France - Français",
+    "Italia - Italiano",
+    "España - Español",
+    "Suisse - Français",
+    "Schweiz - Deutsch",
+    "Svizzera - Italiano"
+   ],
+   "ctas": [
+    "Data Privacy Notice [119x19 bg #000000 a0 fg #000000 r 0px pad 0px 14px/400]",
+    "Accept All [335x40 bg #000000 fg #ffffff r 36px pad 0px 16px 14px/600]",
+    "Reject All [335x40 bg #000000 fg #ffffff r 36px pad 0px 16px 14px/600]",
+    "Vehicles [75x32 bg #000000 a0 fg #000000 r 3.35544e+07px pad 8px 12px 14px/600]",
+    "Charging [80x32 bg #000000 a0 fg #000000 r 3.35544e+07px pad 8px 12px 14px/600]",
+    "Technology [95x32 bg #000000 a0 fg #000000 r 3.35544e+07px pad 8px 12px 14px/600]",
+    "Discover [77x32 bg #000000 a0 fg #000000 r 3.35544e+07px pad 8px 12px 14px/600]",
+    "Demo drive [102x32 bg oklch(0.805 0.17 74.308) fg #000000 r 3.35544e+07px pad 8px 16px 14px/600]",
+    "Have a question? [32x32 bg oklch(0.96 0 0) fg #000000 r 3.35544e+07px pad 0px 16px/400]",
+    "Learn More [171x55 bg oklch(0.805 0.17 74.308) fg #000000 r 3.35544e+07px pad 15.216px 23.216px 15.8336px/600]",
+    "Watch the event [171x55 bg #000000 fg #ffffff r 3.35544e+07px pad 15.216px 23.216px 15.8336px/600]",
+    "Reserve [171x55 bg oklch(0.805 0.17 74.308) fg #000000 r 3.35544e+07px pad 15.216px 23.216px 15.8336px/600]",
+    "Explore [171x55 bg #000000 fg #ffffff r 3.35544e+07px pad 15.216px 23.216px 15.8336px/600]",
+    "Book a drive [171x55 bg oklch(0.961 0 0) fg #000000 r 3.35544e+07px pad 15.216px 23.216px 15.8336px/600]"
+   ],
+   "media": {
+    "img": 30,
+    "svg": 19,
+    "video": 6,
+    "canvas": 3
+   }
+  }
+ },
+ "head": {
+  "lang": "en-CA",
+  "title": "Rivian: Electric Vehicles Designed For Adventure",
+  "description": "Discover Rivian's long-range electric vehicles, innovative EV trucks, SUVs and vans built for adventure. Join the movement towards a sustainable future.",
+  "canonical": "https://rivian.com/en-CA",
+  "robots": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "themeColor": [],
+  "colorScheme": null,
+  "og": [
+   {
+    "key": "og:title",
+    "content": "Rivian: Electric Vehicles Designed For Adventure"
+   },
+   {
+    "key": "og:description",
+    "content": "Discover Rivian's long-range electric vehicles, innovative EV trucks, SUVs and vans built for adventure. Join the movement towards a sustainable future."
+   },
+   {
+    "key": "og:image",
+    "content": "https://media.rivian.com/image/upload/f_auto/q_auto:good/c_limit,w_1280/v1/rivian-com/eu_r1s_card_gdxicg"
+   },
+   {
+    "key": "og:image:width",
+    "content": "1280"
+   },
+   {
+    "key": "og:image:height",
+    "content": "801"
+   },
+   {
+    "key": "og:image:alt",
+    "content": "rivian-homepage-image-placeholder"
+   }
+  ],
+  "twitter": [
+   {
+    "key": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "key": "twitter:creator",
+    "content": "@rivian"
+   },
+   {
+    "key": "twitter:title",
+    "content": "Rivian: Electric Vehicles Designed For Adventure"
+   },
+   {
+    "key": "twitter:description",
+    "content": "Discover Rivian's long-range electric vehicles, innovative EV trucks, SUVs and vans built for adventure. Join the movement towards a sustainable future."
+   },
+   {
+    "key": "twitter:image",
+    "content": "https://media.rivian.com/image/upload/f_auto/q_auto:good/c_limit,w_1280/v1/rivian-com/eu_r1s_card_gdxicg"
+   },
+   {
+    "key": "twitter:image:alt",
+    "content": "rivian-homepage-image-placeholder"
+   },
+   {
+    "key": "twitter:image:width",
+    "content": "1280"
+   },
+   {
+    "key": "twitter:image:height",
+    "content": "801"
+   }
+  ],
+  "jsonld": [],
+  "icons": [
+   {
+    "rel": "icon",
+    "type": "image/x-icon",
+    "sizes": "64x64",
+    "media": "",
+    "href": "https://rivian.com/favicon.ico?favicon.2kctx7024sphl.ico"
+   }
+  ],
+  "order": [
+   "0 meta charset",
+   "1 meta viewport",
+   "2 link stylesheet",
+   "3 link stylesheet",
+   "4 style 107B",
+   "5 link preload as=script",
+   "6 script src async",
+   "7 script src async",
+   "8 script src async",
+   "9 script src async",
+   "10 script src async",
+   "11 script src async",
+   "12 script src async",
+   "13 script src async",
+   "14 script src async",
+   "15 script src async",
+   "16 script src async",
+   "17 script src async",
+   "18 script src async",
+   "19 script src async",
+   "20 script src async",
+   "21 script src async",
+   "22 script src async",
+   "23 script src async",
+   "24 script src async",
+   "25 script src async",
+   "26 script src async",
+   "27 script src async",
+   "28 script src async",
+   "29 script src async",
+   "30 script src async",
+   "31 script src async",
+   "32 script src async",
+   "33 script src async",
+   "34 script src async",
+   "35 script src async",
+   "36 script src async",
+   "37 script src async",
+   "38 script src async",
+   "39 script src async",
+   "40 script src async",
+   "41 script src async",
+   "42 script src async",
+   "43 script src async",
+   "44 script src async",
+   "45 script src async",
+   "46 script src async",
+   "47 script src async",
+   "48 script src async",
+   "49 script src async",
+   "50 script src async",
+   "51 script src async",
+   "52 script src async",
+   "53 script src async",
+   "54 script src async",
+   "55 script src async",
+   "56 script src async",
+   "57 script src async",
+   "58 script src async",
+   "59 script src async",
+   "60 script src async",
+   "61 script src async",
+   "62 script src async",
+   "63 script src async",
+   "64 script src async",
+   "65 script src async",
+   "66 script src async",
+   "67 link preload as=script",
+   "68 link preload as=script",
+   "69 meta next-size-adjust",
+   "70 title",
+   "71 meta description",
+   "72 meta keywords",
+   "73 link canonical",
+   "74 link alternate",
+   "75 link alternate",
+   "76 link alternate",
+   "77 link alternate",
+   "78 link alternate",
+   "79 link alternate"
+  ],
+  "positions": {
+   "count": 136,
+   "title": 70,
+   "description": 71,
+   "canonical": 73,
+   "firstOg": 96,
+   "firstJsonLd": null,
+   "firstStylesheet": 2,
+   "firstScript": 6,
+   "firstLargeInline": 118
+  },
+  "headBytes": 209687,
+  "htmlBytes": 863524,
+  "served": {
+   "bytes": 642720,
+   "headBytes": 8387,
+   "order": [
+    "0 meta charset",
+    "1 meta viewport",
+    "2 link stylesheet",
+    "3 link stylesheet",
+    "4 style",
+    "5 link preload",
+    "6 script src",
+    "7 script src",
+    "8 script src",
+    "9 script src",
+    "10 script src",
+    "11 script src",
+    "12 script src",
+    "13 script src",
+    "14 script src",
+    "15 script src",
+    "16 script src",
+    "17 script src",
+    "18 script src",
+    "19 script src",
+    "20 script src",
+    "21 script src",
+    "22 script src",
+    "23 script src",
+    "24 script src",
+    "25 script src",
+    "26 script src",
+    "27 script src",
+    "28 script src",
+    "29 script src",
+    "30 script src",
+    "31 script src",
+    "32 script src",
+    "33 script src",
+    "34 script src",
+    "35 script src",
+    "36 script src",
+    "37 script src",
+    "38 script src",
+    "39 script src",
+    "40 script src",
+    "41 script src",
+    "42 script src",
+    "43 script src",
+    "44 script src",
+    "45 script src",
+    "46 script src",
+    "47 script src",
+    "48 script src",
+    "49 script src",
+    "50 script src",
+    "51 script src",
+    "52 script src",
+    "53 script src",
+    "54 script src",
+    "55 script src",
+    "56 script src",
+    "57 script src",
+    "58 script src",
+    "59 script src",
+    "60 script src",
+    "61 link preload",
+    "62 link preload",
+    "63 meta next-size-adjust",
+    "64 title",
+    "65 meta description",
+    "66 meta keywords",
+    "67 link canonical",
+    "68 link alternate",
+    "69 link alternate",
+    "70 link alternate",
+    "71 link alternate",
+    "72 link alternate",
+    "73 link alternate",
+    "74 link alternate",
+    "75 link alternate",
+    "76 link alternate",
+    "77 link alternate",
+    "78 link alternate",
+    "79 link alternate"
+   ],
+   "over2MB": false
+  }
+ }
+}

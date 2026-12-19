@@ -1,0 +1,1980 @@
+{
+ "url": "https://leica-camera.com/en-US",
+ "measuredAt": "2026-12-19T20:10:45.466Z",
+ "method": "Playwright Chromium, getComputedStyle on visible elements, light scheme, after scroll-through and fonts.ready",
+ "widths": {
+  "390": {
+   "status": 200,
+   "finalUrl": "https://leica-camera.com/en-US",
+   "width": 390,
+   "h1Style": {
+    "font": "Outfit 44px/52.8px w400 ls normal",
+    "color": "#ffffff",
+    "top": 518,
+    "width": 350,
+    "align": "start"
+   },
+   "title": "Leica Camera – Official | USA",
+   "description": "Global manufacturer of high-end cameras and lenses, observation, and fine mechanical instruments and high-tech devices of the best standards in imaging quality.",
+   "pageHeight": 13450,
+   "bodyBg": "#000000 a0",
+   "htmlBg": "#000000 a0",
+   "fontsLoaded": [
+    "Outfit 600 normal",
+    "Outfit 300 normal",
+    "Outfit 400 normal"
+   ],
+   "families": [
+    {
+     "v": "Outfit, sans-serif",
+     "n": 10032
+    }
+   ],
+   "typeScale": [
+    {
+     "v": "18px / lh 28px / w300 / ls 0.025px",
+     "n": 2775,
+     "ex": "p: The art of photography starts with seeing. It requires a kee"
+    },
+    {
+     "v": "18px / lh 32px / w600 / ls normal",
+     "n": 1425,
+     "ex": "p: “MEET BOB“ - Jasper Doest"
+    },
+    {
+     "v": "16px / lh 24px / w300 / ls normal",
+     "n": 1314,
+     "ex": "div: 01/16/2027 - 04/10/2027"
+    },
+    {
+     "v": "12px / lh 16px / w400 / ls normal",
+     "n": 990,
+     "ex": "span: Leica Gallery Constance"
+    },
+    {
+     "v": "20px / lh 28px / w400 / ls normal",
+     "n": 468,
+     "ex": "a: Discover more"
+    },
+    {
+     "v": "20px / lh 28px / w600 / ls normal",
+     "n": 453,
+     "ex": "a: Q3 43 Monochrom"
+    },
+    {
+     "v": "14px / lh 20px / w400 / ls normal",
+     "n": 381,
+     "ex": "p: Jasper Doest"
+    },
+    {
+     "v": "16px / lh 22px / w400 / ls normal",
+     "n": 341,
+     "ex": "span: M11-P & M-A Hammertone"
+    },
+    {
+     "v": "20px / lh 25px / w400 / ls normal",
+     "n": 301,
+     "ex": "div: The Art of Lifestyle Photography"
+    },
+    {
+     "v": "14px / lh 20px / w300 / ls normal",
+     "n": 293,
+     "ex": "p: Explore Leica Akademie Courses"
+    },
+    {
+     "v": "12px / lh 16px / w300 / ls normal",
+     "n": 272,
+     "ex": "div: The Art of Leica"
+    },
+    {
+     "v": "40px / lh 48px / w400 / ls normal",
+     "n": 244,
+     "ex": "h2: The Art of Leica"
+    },
+    {
+     "v": "18px / lh 28px / w400 / ls normal",
+     "n": 213,
+     "ex": "h3: Leica Q3 43 Monochrom"
+    },
+    {
+     "v": "14px / lh 17.5px / w400 / ls normal",
+     "n": 175,
+     "ex": "div: Explore Cameras"
+    },
+    {
+     "v": "44px / lh 52.8px / w400 / ls normal",
+     "n": 79,
+     "ex": "p: Leica Q3 43 Monochrom"
+    },
+    {
+     "v": "16px / lh 24px / w400 / ls normal",
+     "n": 60,
+     "ex": "a: Skip to main content"
+    },
+    {
+     "v": "18px / lh 24px / w400 / ls normal",
+     "n": 57,
+     "ex": "p: Stay connected to the world of Leica with our Leica News:"
+    },
+    {
+     "v": "0px / lh 28px / w600 / ls normal",
+     "n": 57,
+     "ex": "button: Continue your subscription to the Leica Camera newsletter"
+    },
+    {
+     "v": "0px / lh 0px / w400 / ls normal",
+     "n": 40,
+     "ex": "button: Open search form"
+    },
+    {
+     "v": "20px / lh 28px / w300 / ls normal",
+     "n": 26,
+     "ex": "div: Find a Store or Dealer in:"
+    },
+    {
+     "v": "28px / lh 33.6px / w400 / ls normal",
+     "n": 24,
+     "ex": "div: Leica Stores and Dealers"
+    },
+    {
+     "v": "16px / lh 22px / w600 / ls normal",
+     "n": 15,
+     "ex": "span: Q3 43 Monochrom"
+    },
+    {
+     "v": "36px / lh 43.2px / w400 / ls normal",
+     "n": 15,
+     "ex": "span: Das Wesentliche"
+    },
+    {
+     "v": "32px / lh 38.4px / w400 / ls normal",
+     "n": 10,
+     "ex": "h2: Leica News"
+    }
+   ],
+   "textColors": [
+    {
+     "v": "#222222",
+     "n": 7214
+    },
+    {
+     "v": "#6c6c6c",
+     "n": 1397
+    },
+    {
+     "v": "#ffffff",
+     "n": 521
+    },
+    {
+     "v": "#333333",
+     "n": 458
+    },
+    {
+     "v": "#1f1f1f",
+     "n": 381
+    },
+    {
+     "v": "#a6a6a6",
+     "n": 61
+    }
+   ],
+   "contrastPairs": [
+    {
+     "v": "#222222 on #f5f5f5",
+     "n": 3239,
+     "ex": "14.59:1"
+    },
+    {
+     "v": "#222222 on #ffffff",
+     "n": 1693,
+     "ex": "15.91:1"
+    },
+    {
+     "v": "#222222 on #d7d2cb",
+     "n": 1372,
+     "ex": "10.58:1"
+    },
+    {
+     "v": "#6c6c6c on #f5f5f5",
+     "n": 1324,
+     "ex": "4.82:1"
+    },
+    {
+     "v": "#222222 on #f2efeb",
+     "n": 706,
+     "ex": "13.88:1"
+    },
+    {
+     "v": "#1f1f1f on #f5f5f5",
+     "n": 381,
+     "ex": "15.12:1"
+    },
+    {
+     "v": "#ffffff on #f2efeb",
+     "n": 288,
+     "ex": "1.15:1"
+    },
+    {
+     "v": "#ffffff on #ffffff",
+     "n": 206,
+     "ex": "1:1"
+    },
+    {
+     "v": "#222222 on #d1d4d3",
+     "n": 204,
+     "ex": "10.66:1"
+    },
+    {
+     "v": "#333333 on #d1d4d3",
+     "n": 160,
+     "ex": "8.46:1"
+    },
+    {
+     "v": "#333333 on #ffffff",
+     "n": 126,
+     "ex": "12.63:1"
+    },
+    {
+     "v": "#333333 on #f2efeb",
+     "n": 104,
+     "ex": "11.02:1"
+    }
+   ],
+   "backgrounds": [
+    {
+     "v": "#f5f5f5",
+     "n": 7164
+    },
+    {
+     "v": "#ffffff",
+     "n": 5659
+    },
+    {
+     "v": "#f2efeb",
+     "n": 1346
+    },
+    {
+     "v": "#d1d4d3",
+     "n": 660
+    },
+    {
+     "v": "#d7d2cb",
+     "n": 522
+    },
+    {
+     "v": "#ffffff a0.8",
+     "n": 93
+    },
+    {
+     "v": "#ffffff a0.2",
+     "n": 28
+    },
+    {
+     "v": "#222222",
+     "n": 27
+    },
+    {
+     "v": "linear-gradient(0deg, rgba(0, 0, 0, 0.16), rgba(0, 0, 0, 0.16)), radial-gradient(85.59% 100% at 50% 100%, rgb(34, 34, 34), rgba(34, 34, 34, ",
+     "n": 22
+    }
+   ],
+   "borders": [
+    {
+     "v": "1px #222222",
+     "n": 36
+    },
+    {
+     "v": "1px #d1d1d1",
+     "n": 12
+    },
+    {
+     "v": "2px #222222",
+     "n": 10
+    },
+    {
+     "v": "1px #b5b4b4",
+     "n": 4
+    },
+    {
+     "v": "2px #ffffff",
+     "n": 2
+    },
+    {
+     "v": "2px #333333",
+     "n": 1
+    }
+   ],
+   "radii": [
+    {
+     "v": "4px 4px 0px 0px",
+     "n": 36,
+     "ex": "article.event-card group rounded-t ove"
+    },
+    {
+     "v": "4px",
+     "n": 36,
+     "ex": "span.rounded border border-warm-bla"
+    },
+    {
+     "v": "8px",
+     "n": 18,
+     "ex": "div.inline-flex\n    items-center\n "
+    },
+    {
+     "v": "24px",
+     "n": 16,
+     "ex": "a.button button--primary py-2.5 "
+    },
+    {
+     "v": "9999px",
+     "n": 7,
+     "ex": "a.inline-block\n      p-2.5\n     "
+    },
+    {
+     "v": "2px",
+     "n": 1,
+     "ex": "a.product-card__link pr-6 pl-4 m"
+    },
+    {
+     "v": "256px",
+     "n": 1,
+     "ex": "button.btn-search-auto"
+    },
+    {
+     "v": "1px",
+     "n": 1,
+     "ex": "input.email-newsletter-subscription "
+    },
+    {
+     "v": "64px",
+     "n": 1,
+     "ex": "button.open-subscription-form button "
+    }
+   ],
+   "shadows": [
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(154, 153, 153) 0px 2px 0px -1px",
+     "n": 1,
+     "ex": "input"
+    }
+   ],
+   "transitions": [
+    {
+     "v": "color, background-color, border-color, text-decora 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 73,
+     "ex": "article"
+    },
+    {
+     "v": "all 0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 40,
+     "ex": "img"
+    },
+    {
+     "v": "all 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 37,
+     "ex": "button"
+    },
+    {
+     "v": "background-color, height, backdrop-filter, color,  0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s ease-in-out, ease-in-out, ease-in-out, ease-in-out, ease-in-out, linear",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "width 0.3s ease-in-out",
+     "n": 1,
+     "ex": "a"
+    },
+    {
+     "v": "opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "color, background-color, border-color, text-decora 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 1,
+     "ex": "button"
+    }
+   ],
+   "animations": [
+    {
+     "v": "go-unsticky 0.3s ease-in-out x1",
+     "n": 1
+    }
+   ],
+   "maxWidths": [
+    {
+     "v": "100% (rendered 295px)",
+     "n": 54,
+     "ex": "div"
+    },
+    {
+     "v": "1920px (rendered 390px)",
+     "n": 26,
+     "ex": "div"
+    },
+    {
+     "v": "880px (rendered 350px)",
+     "n": 15,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 343px)",
+     "n": 12,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 348px)",
+     "n": 10,
+     "ex": "img"
+    },
+    {
+     "v": "100% (rendered 159px)",
+     "n": 10,
+     "ex": "img"
+    },
+    {
+     "v": "100% (rendered 390px)",
+     "n": 8,
+     "ex": "div"
+    },
+    {
+     "v": "1920px (rendered 343px)",
+     "n": 6,
+     "ex": "div"
+    },
+    {
+     "v": "289px (rendered 263px)",
+     "n": 5,
+     "ex": "img"
+    },
+    {
+     "v": "100% (rendered 331px)",
+     "n": 5,
+     "ex": "img"
+    }
+   ],
+   "sections": [
+    {
+     "v": "pt 0px pb 0px",
+     "n": 2
+    }
+   ],
+   "gaps": [
+    {
+     "v": "8px",
+     "n": 39
+    },
+    {
+     "v": "40px",
+     "n": 12
+    },
+    {
+     "v": "12px",
+     "n": 12
+    },
+    {
+     "v": "20px",
+     "n": 12
+    },
+    {
+     "v": "2px",
+     "n": 11
+    },
+    {
+     "v": "24px",
+     "n": 6
+    },
+    {
+     "v": "16px",
+     "n": 4
+    },
+    {
+     "v": "4px",
+     "n": 1
+    },
+    {
+     "v": "56px / col normal",
+     "n": 1
+    },
+    {
+     "v": "32px",
+     "n": 1
+    },
+    {
+     "v": "32px / col 16px",
+     "n": 1
+    }
+   ],
+   "paddings": [
+    {
+     "v": "8px",
+     "n": 213
+    },
+    {
+     "v": "20px",
+     "n": 97
+    },
+    {
+     "v": "1px",
+     "n": 72
+    },
+    {
+     "v": "32px",
+     "n": 49
+    },
+    {
+     "v": "4px",
+     "n": 49
+    },
+    {
+     "v": "40px",
+     "n": 37
+    },
+    {
+     "v": "16px",
+     "n": 35
+    },
+    {
+     "v": "12px",
+     "n": 34
+    },
+    {
+     "v": "2px",
+     "n": 30
+    },
+    {
+     "v": "10px",
+     "n": 13
+    },
+    {
+     "v": "24px",
+     "n": 10
+    },
+    {
+     "v": "56px",
+     "n": 8
+    },
+    {
+     "v": "48px",
+     "n": 7
+    },
+    {
+     "v": "228.781px",
+     "n": 6
+    },
+    {
+     "v": "64px",
+     "n": 2
+    },
+    {
+     "v": "23.3906px",
+     "n": 1
+    }
+   ],
+   "margins": [
+    {
+     "v": "16px",
+     "n": 45
+    },
+    {
+     "v": "8px",
+     "n": 37
+    },
+    {
+     "v": "4px",
+     "n": 36
+    },
+    {
+     "v": "24px",
+     "n": 18
+    },
+    {
+     "v": "32px",
+     "n": 15
+    },
+    {
+     "v": "90px",
+     "n": 12
+    },
+    {
+     "v": "58px",
+     "n": 12
+    },
+    {
+     "v": "12px",
+     "n": 10
+    },
+    {
+     "v": "110px",
+     "n": 6
+    },
+    {
+     "v": "26px",
+     "n": 6
+    },
+    {
+     "v": "14.7812px",
+     "n": 4
+    },
+    {
+     "v": "15px",
+     "n": 4
+    },
+    {
+     "v": "14.4531px",
+     "n": 2
+    },
+    {
+     "v": "40px",
+     "n": 1
+    }
+   ],
+   "measure": {
+    "text": "The art of photography starts with seeing. It requires a keen sense for spotting the right moment, light and contrasts. ",
+    "chars": 342,
+    "lines": 9,
+    "charsPerLine": 38,
+    "width": 350,
+    "fontSize": "18px",
+    "lineHeight": "28px",
+    "color": "#222222"
+   },
+   "rootVars": {
+    "--color-absolutezero": "var(--color-blue-600)",
+    "--color-white": "255 255 255",
+    "--color-text": "var(--color-gray)",
+    "--color-text-light": "var(--color-gray-500)",
+    "--color-gray-050-o-40": "rgb(243,244,249,0.4)",
+    "--color-gray-200-o-80": "rgb(212,212,218,0.8)",
+    "--color-maximumred": "var(--color-red-500)",
+    "--color-sunglow": "#ffd23f",
+    "--color-sunglow-shaded": "#977405",
+    "--color-lightninggreen": "#26a769",
+    "--color-focus": "108 108 108",
+    "--color-absolutezero-hover": "var(--color-blue-650)",
+    "--color-absolutezero-active": "var(--color-blue-700)",
+    "--color-maximumred-hover": "var(--color-red-550)",
+    "--color-maximumred-active": "var(--color-red-600)",
+    "--color-bgblue-hover": "var(--color-blue-020)",
+    "--color-bgblue-active": "var(--color-blue-050)",
+    "--color-bgred-hover": "var(--color-red-020)",
+    "--color-bgred-active": "var(--color-red-050)",
+    "--color-gray": "#232429",
+    "--color-gray-900": "#393a3f",
+    "--color-gray-800": "#55565b",
+    "--color-gray-700": "#75767b",
+    "--color-gray-600": "#828388",
+    "--color-gray-500": "#919297",
+    "--color-gray-400": "#adaeb3",
+    "--color-gray-300": "#c1c2c7",
+    "--color-gray-200": "#d3d4d9",
+    "--color-gray-100": "#dedfe4",
+    "--color-gray-050": "#f3f4f9",
+    "--color-gray-025": "#f9faff",
+    "--color-blue": "var(--color-blue-600)",
+    "--color-blue-900": "#000f33",
+    "--color-blue-800": "#001f66",
+    "--color-blue-700": "#002e9a",
+    "--color-blue-650": "#0036b1",
+    "--color-blue-600": "#003ecc",
+    "--color-blue-500": "#004eff",
+    "--color-blue-400": "#3371ff",
+    "--color-blue-300": "#6694ff",
+    "--color-blue-200": "#99b8ff",
+    "--color-blue-100": "#ccdbff",
+    "--color-blue-070": "#dbe6ff",
+    "--color-blue-050": "#e5edff",
+    "--color-blue-020": "#f5f8ff",
+    "--color-red": "var(--color-red-500)",
+    "--color-red-900": "#2c0707",
+    "--color-red-800": "#580e0e",
+    "--color-red-700": "#841515",
+    "--color-red-600": "#b01c1c",
+    "--color-red-550": "#c61f1f",
+    "--color-red-500": "#dc2323",
+    "--color-red-400": "#e34f4f",
+    "--color-red-300": "#ea7b7b",
+    "--color-red-200": "#f1a7a7",
+    "--color-red-100": "#f8d3d3",
+    "--color-red-070": "#fae0e0",
+    "--color-red-050": "#fce9e9",
+    "--color-red-020": "#fdf5f5",
+    "--color-fg": "var(--color-text)",
+    "--color-bg": "var(--color-white)",
+    "--color-link": "var(--color-absolutezero)",
+    "--color-link-hover": "var(--color-absolutezero-hover)",
+    "--color-link-active": "var(--color-absolutezero-active)",
+    "--color-divider": "rgb(142,146,156,0.5)",
+    "--font-family": "BlinkMacSystemFont,-apple-system,\"Segoe UI\",Roboto,Oxygen-Sans,Ubuntu,Cantarell,\"Helvetica Neue\",sans-serif",
+    "--font-family-serif": "\"Times New Roman\",times,serif",
+    "--line-height": "1.5",
+    "--line-height-heading": "1.3",
+    "--line-height-form-label": "calc(18rem / 16)",
+    "--font-size-base": "1rem",
+    "--font-size-xl": "2.25rem",
+    "--font-size-h1": "2.027rem",
+    "--font-size-h2": "1.802rem",
+    "--font-size-h3": "1.602rem",
+    "--font-size-h4": "1.424rem",
+    "--font-size-h5": "1.266rem",
+    "--font-size-h6": "1.125rem",
+    "--font-size-s": "0.889rem",
+    "--font-size-xs": "0.79rem",
+    "--font-size-xxs": "0.702rem",
+    "--font-size-label": "var(--font-size-s)",
+    "--font-size-description": "var(--font-size-xs)",
+    "--space-xl": "3rem",
+    "--space-l": "1.5rem",
+    "--space-m": "1rem",
+    "--space-s": "0.75rem",
+    "--space-xs": "0.5rem",
+    "--speed-transition": "0.2s",
+    "--transition": "all var(--speed-transition) ease-out",
+    "--base-border-radius": "2px",
+    "--focus-border-size": "0.1875rem",
+    "--focus-border-offset-size": "2px",
+    "--outline-size": "2px",
+    "--focus-outline": "var(--outline-size) dotted transparent",
+    "--focus-box-shadow": "0 0 0 var(--focus-border-offset-size) var(--color-white),0 0 0 calc(var(--focus-border-size) + var(--focus-border-offset",
+    "--shadow-z3": "0 0.875rem 1.875rem rgb(0,0,0,0.1)",
+    "--input-fg-color": "var(--color-fg)",
+    "--input-bg-color": "var(--color-bg)",
+    "--input-fg-color--description": "var(--color-gray-800)",
+    "--input-fg-color--placeholder": "var(--color-gray-700)",
+    "--input-border-color": "var(--color-gray-500)",
+    "--input--hover-border-color": "var(--color-text)",
+    "--input--focus-border-color": "var(--color-absolutezero)",
+    "--input--error-color": "var(--color-maximumred)",
+    "--input--error-border-color": "var(--color-maximumred)",
+    "--input--disabled-color": "rgb(84,85,96,0.6)",
+    "--input--disabled-fg-color": "var(--color-gray-800)",
+    "--input--disabled-bg-color": "#f2f2f3",
+    "--input--disabled-border-color": "#bababf",
+    "--input--disabled-border-opacity": "0.5",
+    "--input-border-radius-size": "0.125rem",
+    "--input-border-size": "1px",
+    "--input--error-border-size": "2px",
+    "--input-padding-vertical": "calc(var(--space-s) - var(--input-border-size))",
+    "--input-padding-horizontal": "calc(var(--space-m) - var(--input-border-size))",
+    "--input-font-size": "var(--font-size-base)",
+    "--input-line-height": "var(--space-l)",
+    "--input-padding-vertical--small": "calc(var(--space-xs) - (var(--input-border-size) * 2))",
+    "--input-padding-horizontal--small": "calc(var(--space-m) - var(--input-border-size))",
+    "--input-font-size--small": "var(--font-size-xs)",
+    "--input-line-height--small": "1.3125rem",
+    "--input--extrasmall-padding-vertical": "calc(0.15rem - var(--input-border-size))",
+    "--input--extrasmall-padding-horizontal": "calc(var(--space-xs) - var(--input-border-size))",
+    "--input--extrasmall-font-size": "var(--font-size-s)",
+    "--input--extrasmall-line-height": "calc(var(--space-m) + 0.2rem)",
+    "--input--required-mark-size": "0.4375rem",
+    "--input--label-spacing": "1.6875rem",
+    "--details-border-color": "var(--color-gray-100)",
+    "--details-summary-shadow-color": "var(--color-focus)",
+    "--details-summary-focus-border-size": "var(--focus-border-size)",
+    "--details-desktop-wrapper-padding-start": "calc(var(--space-m) + var(--space-s) + var(--space-xs))",
+    "--details-box-shadow": "0 2px 0.25rem rgb(0,0,0,0.1)",
+    "--details-border-size": "1px",
+    "--details-border-size-radius": "2px",
+    "--details-accordion-border-size-radius": "var(--base-border-radius)",
+    "--details-spread-box-shadow-radius": "2px",
+    "--details-bg-color-transition-duration": "0.12s",
+    "--details-box-shadow-transition-duration": "0.2s",
+    "--details-transform-transition-duration": "0.12s",
+    "--details-line-height": "1.295rem",
+    "--button--focus-border-color": "var(--color-blue-300)",
+    "--button-border-radius-size": "var(--base-border-radius)",
+    "--button-fg-color": "var(--color-text)",
+    "--button-bg-color": "var(--color-gray-200)",
+    "--button--hover-bg-color": "var(--color-gray-300)",
+    "--button--active-bg-color": "var(--color-gray-400)",
+    "--button--disabled-bg-color": "#ebebed",
+    "--button--disabled-fg-color": "var(--color-gray-500)",
+    "--button-fg-color--primary": "var(--color-white)",
+    "--button-bg-color--primary": "var(--color-absolutezero)",
+    "--button--hover-bg-color--primary": "var(--color-absolutezero-hover)",
+    "--button--active-bg-color--primary": "var(--color-absolutezero-active)",
+    "--button--focus-bg-color--primary": "var(--button-bg-color--primary)",
+    "--button--disabled-bg-color--primary": "var(--color-gray-200)",
+    "--button--disabled-fg-color--primary": "var(--color-gray-600)",
+    "--button-fg-color--danger": "var(--color-white)",
+    "--button-bg-color--danger": "var(--color-maximumred)",
+    "--button--hover-bg-color--danger": "var(--color-maximumred-hover)",
+    "--button--active-bg-color--danger": "var(--color-maximumred-active)"
+   },
+   "blockedSheets": 0,
+   "reducedMotionRules": 1,
+   "h1": [
+    "Leica Q3 43 Monochrom",
+    "Leica M11-P & M-A Hammertone",
+    "Leica Q3 43 Formula 1® Edition"
+   ],
+   "h2": [
+    "The Art of Leica",
+    "One Brand, Many Product Ranges",
+    "The latest Products",
+    "Personal Advice",
+    "Always with you. Leica.",
+    "Experience Leica",
+    "Leica Gallery",
+    "Leica Akademie",
+    "Leica Gallery",
+    "Leica Akademie",
+    "Leica Gallery",
+    "Leica Akademie",
+    "The World of Leica",
+    "The Leica Blog",
+    "Leica Events",
+    "Leica Stores and Dealers"
+   ],
+   "h3": [
+    "Leica Q3 43 Monochrom",
+    "Leica M11-P Hammertone",
+    "Leica M-A Hammertone",
+    "System bag BILLINGHAM for Leica",
+    "Leica Q3 43 Formula 1® Edition",
+    "Leica SL3-P"
+   ],
+   "nav": [
+    "Leica logo - Home",
+    "Open Flying Account card",
+    "Contact",
+    "Repair & Maintenance",
+    "Leica Account",
+    "Leica Stores",
+    "Leica Akademie",
+    "Leica Welt",
+    "The Leica Blog",
+    "Newsletter",
+    "Corporate",
+    "Press & News",
+    "Careers",
+    "Leica on Social Media",
+    "Imprint",
+    "Data Protection"
+   ],
+   "ctas": [
+    "Skip to main content [1x1 bg #000000 a0 fg #222222 r 0px pad 0px 16px/400]",
+    "Menu [94x72 bg #000000 a0 fg #a6a6a6 r 0px pad 16px 0px 20px/600]",
+    "Leica logo - Home [40x40 bg #000000 a0 fg #a6a6a6 r 0px pad 0px 16px/400]",
+    "Open search form [40x72 bg #000000 a0 fg #a6a6a6 r 0px pad 24px 8px 0px/400]",
+    "Open Flying Account card [40x72 bg #000000 a0 fg #a6a6a6 r 0px pad 24px 8px 0px/400]",
+    "Q3 43 Monochrom [350x48 bg #ffffff fg #222222 r 24px pad 10px 32px 20px/600]",
+    "Q3 43 Monochrom Daniel Arsham Edition [350x76 bg #000000 a0 fg #ffffff r 24px pad 8px 32px 20px/600]",
+    "M11-P Hammertone [350x48 bg #ffffff fg #222222 r 24px pad 10px 32px 20px/600]",
+    "M-A Hammertone [350x48 bg #ffffff fg #222222 r 24px pad 10px 32px 20px/600]",
+    "See the camera [350x48 bg #ffffff fg #222222 r 24px pad 10px 32px 20px/600]",
+    "More about Leica x Formula 1® [350x48 bg #000000 a0 fg #ffffff r 24px pad 8px 32px 20px/600]",
+    "Image [350x233 bg #000000 a0 fg #222222 r 0px pad 0px 16px/400]",
+    "Experience The Art of Leica [350x76 bg #222222 fg #ffffff r 24px pad 10px 64px 20px/600]",
+    "Explore Cameras [159x300 bg #000000 a0 fg #222222 r 0px pad 0px 16px/400]"
+   ],
+   "media": {
+    "img": 481,
+    "svg": 524,
+    "video": 0,
+    "canvas": 0
+   }
+  },
+  "1440": {
+   "status": 200,
+   "finalUrl": "https://leica-camera.com/en-US",
+   "width": 1440,
+   "h1Style": {
+    "font": "Outfit 76px/85.12px w400 ls normal",
+    "color": "#ffffff",
+    "top": 615,
+    "width": 880,
+    "align": "start"
+   },
+   "title": "Leica Camera – Official | USA",
+   "description": "Global manufacturer of high-end cameras and lenses, observation, and fine mechanical instruments and high-tech devices of the best standards in imaging quality.",
+   "pageHeight": 15058,
+   "bodyBg": "#000000 a0",
+   "htmlBg": "#000000 a0",
+   "fontsLoaded": [
+    "Outfit 600 normal",
+    "Outfit 300 normal",
+    "Outfit 400 normal"
+   ],
+   "families": [
+    {
+     "v": "Outfit, sans-serif",
+     "n": 10166
+    }
+   ],
+   "typeScale": [
+    {
+     "v": "18px / lh 28px / w300 / ls 0.025px",
+     "n": 2775,
+     "ex": "p: The art of photography starts with seeing. It requires a kee"
+    },
+    {
+     "v": "18px / lh 32px / w600 / ls normal",
+     "n": 1425,
+     "ex": "p: “MEET BOB“ - Jasper Doest"
+    },
+    {
+     "v": "16px / lh 24px / w300 / ls normal",
+     "n": 1314,
+     "ex": "div: 01/16/2027 - 04/10/2027"
+    },
+    {
+     "v": "12px / lh 16px / w400 / ls normal",
+     "n": 990,
+     "ex": "span: Leica Gallery Constance"
+    },
+    {
+     "v": "20px / lh 28px / w400 / ls normal",
+     "n": 691,
+     "ex": "div: Explore Cameras"
+    },
+    {
+     "v": "24px / lh 32px / w400 / ls normal",
+     "n": 549,
+     "ex": "div: The Art of Lifestyle Photography"
+    },
+    {
+     "v": "20px / lh 28px / w600 / ls normal",
+     "n": 453,
+     "ex": "a: Q3 43 Monochrom"
+    },
+    {
+     "v": "14px / lh 20px / w400 / ls normal",
+     "n": 397,
+     "ex": "div: Francesco Grasso"
+    },
+    {
+     "v": "16px / lh 22px / w400 / ls normal",
+     "n": 247,
+     "ex": "span: Contact"
+    },
+    {
+     "v": "54px / lh 59.4px / w400 / ls normal",
+     "n": 244,
+     "ex": "h2: The Art of Leica"
+    },
+    {
+     "v": "14px / lh 20px / w300 / ls normal",
+     "n": 240,
+     "ex": "div: The Art of Leica"
+    },
+    {
+     "v": "18px / lh 28px / w300 / ls normal",
+     "n": 188,
+     "ex": "a: Products"
+    },
+    {
+     "v": "16px / lh 22px / w300 / ls normal",
+     "n": 104,
+     "ex": "p: Explore the World of Leica"
+    },
+    {
+     "v": "20px / lh 28px / w300 / ls normal",
+     "n": 96,
+     "ex": "p: Explore Leica Akademie Courses"
+    },
+    {
+     "v": "76px / lh 85.12px / w400 / ls normal",
+     "n": 79,
+     "ex": "p: Leica Q3 43 Monochrom"
+    },
+    {
+     "v": "16px / lh 24px / w400 / ls normal",
+     "n": 60,
+     "ex": "a: Skip to main content"
+    },
+    {
+     "v": "18px / lh 24px / w400 / ls normal",
+     "n": 57,
+     "ex": "p: Stay connected to the world of Leica with our Leica News:"
+    },
+    {
+     "v": "0px / lh 28px / w600 / ls normal",
+     "n": 57,
+     "ex": "button: Continue your subscription to the Leica Camera newsletter"
+    },
+    {
+     "v": "18px / lh 24.75px / w400 / ls normal",
+     "n": 46,
+     "ex": "span: M11-P & M-A Hammertone"
+    },
+    {
+     "v": "0px / lh 0px / w400 / ls normal",
+     "n": 40,
+     "ex": "button: Open search form"
+    },
+    {
+     "v": "28px / lh 28px / w400 / ls normal",
+     "n": 26,
+     "ex": "div: Leica Akademie"
+    },
+    {
+     "v": "32px / lh 38px / w400 / ls normal",
+     "n": 24,
+     "ex": "div: Leica Stores and Dealers"
+    },
+    {
+     "v": "18px / lh 24.75px / w600 / ls normal",
+     "n": 15,
+     "ex": "span: Q3 43 Monochrom"
+    },
+    {
+     "v": "46px / lh 51.98px / w400 / ls normal",
+     "n": 15,
+     "ex": "span: Das Wesentliche"
+    }
+   ],
+   "textColors": [
+    {
+     "v": "#222222",
+     "n": 7343
+    },
+    {
+     "v": "#6c6c6c",
+     "n": 1464
+    },
+    {
+     "v": "#333333",
+     "n": 530
+    },
+    {
+     "v": "#1f1f1f",
+     "n": 381
+    },
+    {
+     "v": "#ffffff",
+     "n": 329
+    },
+    {
+     "v": "#cccccc",
+     "n": 119
+    }
+   ],
+   "contrastPairs": [
+    {
+     "v": "#222222 on #f5f5f5",
+     "n": 3298,
+     "ex": "14.59:1"
+    },
+    {
+     "v": "#222222 on #ffffff",
+     "n": 1763,
+     "ex": "15.91:1"
+    },
+    {
+     "v": "#222222 on #d7d2cb",
+     "n": 1372,
+     "ex": "10.58:1"
+    },
+    {
+     "v": "#6c6c6c on #f5f5f5",
+     "n": 1329,
+     "ex": "4.82:1"
+    },
+    {
+     "v": "#222222 on #f2efeb",
+     "n": 706,
+     "ex": "13.88:1"
+    },
+    {
+     "v": "#1f1f1f on #f5f5f5",
+     "n": 381,
+     "ex": "15.12:1"
+    },
+    {
+     "v": "#ffffff on #ffffff",
+     "n": 206,
+     "ex": "1:1"
+    },
+    {
+     "v": "#222222 on #d1d4d3",
+     "n": 204,
+     "ex": "10.66:1"
+    },
+    {
+     "v": "#333333 on #ffffff",
+     "n": 185,
+     "ex": "12.63:1"
+    },
+    {
+     "v": "#333333 on #d1d4d3",
+     "n": 160,
+     "ex": "8.46:1"
+    },
+    {
+     "v": "#6c6c6c on #ffffff",
+     "n": 135,
+     "ex": "5.25:1"
+    },
+    {
+     "v": "#cccccc on #ffffff",
+     "n": 119,
+     "ex": "1.61:1"
+    }
+   ],
+   "backgrounds": [
+    {
+     "v": "#ffffff",
+     "n": 23036
+    },
+    {
+     "v": "#f5f5f5",
+     "n": 12141
+    },
+    {
+     "v": "#f2efeb",
+     "n": 5856
+    },
+    {
+     "v": "#d1d4d3",
+     "n": 1415
+    },
+    {
+     "v": "#d7d2cb",
+     "n": 1413
+    },
+    {
+     "v": "#ffffff a0.12",
+     "n": 115
+    },
+    {
+     "v": "linear-gradient(0deg, rgba(0, 0, 0, 0.16), rgba(0, 0, 0, 0.16)), radial-gradient(85.59% 100% at 50% 100%, rgb(34, 34, 34), rgba(34, 34, 34, ",
+     "n": 104
+    },
+    {
+     "v": "#ffffff a0.8",
+     "n": 100
+    },
+    {
+     "v": "#d1d1d1 a0.3",
+     "n": 34
+    },
+    {
+     "v": "#222222",
+     "n": 18
+    }
+   ],
+   "borders": [
+    {
+     "v": "1px #222222",
+     "n": 36
+    },
+    {
+     "v": "1px #d1d1d1",
+     "n": 20
+    },
+    {
+     "v": "2px #222222",
+     "n": 11
+    },
+    {
+     "v": "1px #ffffff a0.4",
+     "n": 8
+    },
+    {
+     "v": "1px #b5b4b4",
+     "n": 4
+    },
+    {
+     "v": "2px #ffffff",
+     "n": 2
+    },
+    {
+     "v": "2px #cccccc",
+     "n": 1
+    },
+    {
+     "v": "2px #333333",
+     "n": 1
+    }
+   ],
+   "radii": [
+    {
+     "v": "4px 4px 0px 0px",
+     "n": 36,
+     "ex": "article.event-card group rounded-t ove"
+    },
+    {
+     "v": "4px",
+     "n": 36,
+     "ex": "span.rounded border border-warm-bla"
+    },
+    {
+     "v": "9999px",
+     "n": 18,
+     "ex": "a.block py-2 px-3 text-none w-fu"
+    },
+    {
+     "v": "24px",
+     "n": 16,
+     "ex": "a.button button--primary py-2.5 "
+    },
+    {
+     "v": "8px",
+     "n": 16,
+     "ex": "div.inline-flex\n    items-center\n "
+    },
+    {
+     "v": "2px",
+     "n": 1,
+     "ex": "a.product-card__link pr-6 pl-4 m"
+    },
+    {
+     "v": "256px",
+     "n": 1,
+     "ex": "button.btn-search-auto"
+    },
+    {
+     "v": "1px",
+     "n": 1,
+     "ex": "input.email-newsletter-subscription "
+    },
+    {
+     "v": "64px",
+     "n": 1,
+     "ex": "button.open-subscription-form button "
+    }
+   ],
+   "shadows": [
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(154, 153, 153) 0px 2px 0px -1px",
+     "n": 1,
+     "ex": "input"
+    }
+   ],
+   "transitions": [
+    {
+     "v": "color, background-color, border-color, text-decora 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 83,
+     "ex": "span"
+    },
+    {
+     "v": "all 0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 47,
+     "ex": "img"
+    },
+    {
+     "v": "all 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 32,
+     "ex": "button"
+    },
+    {
+     "v": "background-color, height, backdrop-filter, color,  0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s ease-in-out, ease-in-out, ease-in-out, ease-in-out, ease-in-out, linear",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "width 0.3s ease-in-out",
+     "n": 1,
+     "ex": "a"
+    },
+    {
+     "v": "opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "color, background-color, border-color, text-decora 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+     "n": 1,
+     "ex": "button"
+    }
+   ],
+   "animations": [
+    {
+     "v": "go-unsticky 0.3s ease-in-out x1",
+     "n": 1
+    },
+    {
+     "v": "scale-up 0.7s ease x1",
+     "n": 1
+    }
+   ],
+   "maxWidths": [
+    {
+     "v": "1920px (rendered 1440px)",
+     "n": 26,
+     "ex": "div"
+    },
+    {
+     "v": "880px (rendered 880px)",
+     "n": 15,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 1080px)",
+     "n": 14,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 1440px)",
+     "n": 9,
+     "ex": "div"
+    },
+    {
+     "v": "1920px (rendered 1152px)",
+     "n": 6,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 1082px)",
+     "n": 4,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 1280px)",
+     "n": 4,
+     "ex": "div"
+    },
+    {
+     "v": "2560px (rendered 1440px)",
+     "n": 3,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 662px)",
+     "n": 2,
+     "ex": "img"
+    },
+    {
+     "v": "100% (rendered 720px)",
+     "n": 2,
+     "ex": "img"
+    }
+   ],
+   "sections": [
+    {
+     "v": "pt 0px pb 0px",
+     "n": 2
+    }
+   ],
+   "gaps": [
+    {
+     "v": "8px",
+     "n": 40
+    },
+    {
+     "v": "12px",
+     "n": 12
+    },
+    {
+     "v": "2px",
+     "n": 11
+    },
+    {
+     "v": "32px",
+     "n": 9
+    },
+    {
+     "v": "56px",
+     "n": 7
+    },
+    {
+     "v": "20px",
+     "n": 6
+    },
+    {
+     "v": "24px",
+     "n": 5
+    },
+    {
+     "v": "40px",
+     "n": 5
+    },
+    {
+     "v": "16px",
+     "n": 4
+    },
+    {
+     "v": "48px",
+     "n": 1
+    },
+    {
+     "v": "56px / col 80px",
+     "n": 1
+    }
+   ],
+   "paddings": [
+    {
+     "v": "8px",
+     "n": 165
+    },
+    {
+     "v": "1px",
+     "n": 72
+    },
+    {
+     "v": "56px",
+     "n": 67
+    },
+    {
+     "v": "32px",
+     "n": 50
+    },
+    {
+     "v": "4px",
+     "n": 48
+    },
+    {
+     "v": "24px",
+     "n": 47
+    },
+    {
+     "v": "20px",
+     "n": 42
+    },
+    {
+     "v": "16px",
+     "n": 38
+    },
+    {
+     "v": "2px",
+     "n": 30
+    },
+    {
+     "v": "96px",
+     "n": 19
+    },
+    {
+     "v": "48px",
+     "n": 14
+    },
+    {
+     "v": "10px",
+     "n": 13
+    },
+    {
+     "v": "80px",
+     "n": 9
+    },
+    {
+     "v": "88px",
+     "n": 8
+    },
+    {
+     "v": "72px",
+     "n": 7
+    },
+    {
+     "v": "64px",
+     "n": 6
+    },
+    {
+     "v": "383.953px",
+     "n": 6
+    },
+    {
+     "v": "12px",
+     "n": 4
+    }
+   ],
+   "margins": [
+    {
+     "v": "8px",
+     "n": 51
+    },
+    {
+     "v": "16px",
+     "n": 47
+    },
+    {
+     "v": "4px",
+     "n": 36
+    },
+    {
+     "v": "24px",
+     "n": 17
+    },
+    {
+     "v": "32px",
+     "n": 14
+    },
+    {
+     "v": "56px",
+     "n": 10
+    },
+    {
+     "v": "12px",
+     "n": 2
+    },
+    {
+     "v": "98.5938px",
+     "n": 2
+    },
+    {
+     "v": "98.9219px",
+     "n": 2
+    },
+    {
+     "v": "98.9062px",
+     "n": 2
+    },
+    {
+     "v": "98.9531px",
+     "n": 2
+    },
+    {
+     "v": "98.9375px",
+     "n": 2
+    },
+    {
+     "v": "82.9219px",
+     "n": 1
+    },
+    {
+     "v": "82.9062px",
+     "n": 1
+    }
+   ],
+   "measure": {
+    "text": "The art of photography starts with seeing. It requires a keen sense for spotting the right moment, light and contrasts. ",
+    "chars": 342,
+    "lines": 4,
+    "charsPerLine": 86,
+    "width": 880,
+    "fontSize": "18px",
+    "lineHeight": "28px",
+    "color": "#222222"
+   },
+   "rootVars": {
+    "--color-absolutezero": "var(--color-blue-600)",
+    "--color-white": "255 255 255",
+    "--color-text": "var(--color-gray)",
+    "--color-text-light": "var(--color-gray-500)",
+    "--color-gray-050-o-40": "rgb(243,244,249,0.4)",
+    "--color-gray-200-o-80": "rgb(212,212,218,0.8)",
+    "--color-maximumred": "var(--color-red-500)",
+    "--color-sunglow": "#ffd23f",
+    "--color-sunglow-shaded": "#977405",
+    "--color-lightninggreen": "#26a769",
+    "--color-focus": "108 108 108",
+    "--color-absolutezero-hover": "var(--color-blue-650)",
+    "--color-absolutezero-active": "var(--color-blue-700)",
+    "--color-maximumred-hover": "var(--color-red-550)",
+    "--color-maximumred-active": "var(--color-red-600)",
+    "--color-bgblue-hover": "var(--color-blue-020)",
+    "--color-bgblue-active": "var(--color-blue-050)",
+    "--color-bgred-hover": "var(--color-red-020)",
+    "--color-bgred-active": "var(--color-red-050)",
+    "--color-gray": "#232429",
+    "--color-gray-900": "#393a3f",
+    "--color-gray-800": "#55565b",
+    "--color-gray-700": "#75767b",
+    "--color-gray-600": "#828388",
+    "--color-gray-500": "#919297",
+    "--color-gray-400": "#adaeb3",
+    "--color-gray-300": "#c1c2c7",
+    "--color-gray-200": "#d3d4d9",
+    "--color-gray-100": "#dedfe4",
+    "--color-gray-050": "#f3f4f9",
+    "--color-gray-025": "#f9faff",
+    "--color-blue": "var(--color-blue-600)",
+    "--color-blue-900": "#000f33",
+    "--color-blue-800": "#001f66",
+    "--color-blue-700": "#002e9a",
+    "--color-blue-650": "#0036b1",
+    "--color-blue-600": "#003ecc",
+    "--color-blue-500": "#004eff",
+    "--color-blue-400": "#3371ff",
+    "--color-blue-300": "#6694ff",
+    "--color-blue-200": "#99b8ff",
+    "--color-blue-100": "#ccdbff",
+    "--color-blue-070": "#dbe6ff",
+    "--color-blue-050": "#e5edff",
+    "--color-blue-020": "#f5f8ff",
+    "--color-red": "var(--color-red-500)",
+    "--color-red-900": "#2c0707",
+    "--color-red-800": "#580e0e",
+    "--color-red-700": "#841515",
+    "--color-red-600": "#b01c1c",
+    "--color-red-550": "#c61f1f",
+    "--color-red-500": "#dc2323",
+    "--color-red-400": "#e34f4f",
+    "--color-red-300": "#ea7b7b",
+    "--color-red-200": "#f1a7a7",
+    "--color-red-100": "#f8d3d3",
+    "--color-red-070": "#fae0e0",
+    "--color-red-050": "#fce9e9",
+    "--color-red-020": "#fdf5f5",
+    "--color-fg": "var(--color-text)",
+    "--color-bg": "var(--color-white)",
+    "--color-link": "var(--color-absolutezero)",
+    "--color-link-hover": "var(--color-absolutezero-hover)",
+    "--color-link-active": "var(--color-absolutezero-active)",
+    "--color-divider": "rgb(142,146,156,0.5)",
+    "--font-family": "BlinkMacSystemFont,-apple-system,\"Segoe UI\",Roboto,Oxygen-Sans,Ubuntu,Cantarell,\"Helvetica Neue\",sans-serif",
+    "--font-family-serif": "\"Times New Roman\",times,serif",
+    "--line-height": "1.5",
+    "--line-height-heading": "1.3",
+    "--line-height-form-label": "calc(18rem / 16)",
+    "--font-size-base": "1rem",
+    "--font-size-xl": "2.25rem",
+    "--font-size-h1": "2.027rem",
+    "--font-size-h2": "1.802rem",
+    "--font-size-h3": "1.602rem",
+    "--font-size-h4": "1.424rem",
+    "--font-size-h5": "1.266rem",
+    "--font-size-h6": "1.125rem",
+    "--font-size-s": "0.889rem",
+    "--font-size-xs": "0.79rem",
+    "--font-size-xxs": "0.702rem",
+    "--font-size-label": "var(--font-size-s)",
+    "--font-size-description": "var(--font-size-xs)",
+    "--space-xl": "3rem",
+    "--space-l": "1.5rem",
+    "--space-m": "1rem",
+    "--space-s": "0.75rem",
+    "--space-xs": "0.5rem",
+    "--speed-transition": "0.2s",
+    "--transition": "all var(--speed-transition) ease-out",
+    "--base-border-radius": "2px",
+    "--focus-border-size": "0.1875rem",
+    "--focus-border-offset-size": "2px",
+    "--outline-size": "2px",
+    "--focus-outline": "var(--outline-size) dotted transparent",
+    "--focus-box-shadow": "0 0 0 var(--focus-border-offset-size) var(--color-white),0 0 0 calc(var(--focus-border-size) + var(--focus-border-offset",
+    "--shadow-z3": "0 0.875rem 1.875rem rgb(0,0,0,0.1)",
+    "--input-fg-color": "var(--color-fg)",
+    "--input-bg-color": "var(--color-bg)",
+    "--input-fg-color--description": "var(--color-gray-800)",
+    "--input-fg-color--placeholder": "var(--color-gray-700)",
+    "--input-border-color": "var(--color-gray-500)",
+    "--input--hover-border-color": "var(--color-text)",
+    "--input--focus-border-color": "var(--color-absolutezero)",
+    "--input--error-color": "var(--color-maximumred)",
+    "--input--error-border-color": "var(--color-maximumred)",
+    "--input--disabled-color": "rgb(84,85,96,0.6)",
+    "--input--disabled-fg-color": "var(--color-gray-800)",
+    "--input--disabled-bg-color": "#f2f2f3",
+    "--input--disabled-border-color": "#bababf",
+    "--input--disabled-border-opacity": "0.5",
+    "--input-border-radius-size": "0.125rem",
+    "--input-border-size": "1px",
+    "--input--error-border-size": "2px",
+    "--input-padding-vertical": "calc(var(--space-s) - var(--input-border-size))",
+    "--input-padding-horizontal": "calc(var(--space-m) - var(--input-border-size))",
+    "--input-font-size": "var(--font-size-base)",
+    "--input-line-height": "var(--space-l)",
+    "--input-padding-vertical--small": "calc(var(--space-xs) - (var(--input-border-size) * 2))",
+    "--input-padding-horizontal--small": "calc(var(--space-m) - var(--input-border-size))",
+    "--input-font-size--small": "var(--font-size-xs)",
+    "--input-line-height--small": "1.3125rem",
+    "--input--extrasmall-padding-vertical": "calc(0.15rem - var(--input-border-size))",
+    "--input--extrasmall-padding-horizontal": "calc(var(--space-xs) - var(--input-border-size))",
+    "--input--extrasmall-font-size": "var(--font-size-s)",
+    "--input--extrasmall-line-height": "calc(var(--space-m) + 0.2rem)",
+    "--input--required-mark-size": "0.4375rem",
+    "--input--label-spacing": "1.6875rem",
+    "--details-border-color": "var(--color-gray-100)",
+    "--details-summary-shadow-color": "var(--color-focus)",
+    "--details-summary-focus-border-size": "var(--focus-border-size)",
+    "--details-desktop-wrapper-padding-start": "calc(var(--space-m) + var(--space-s) + var(--space-xs))",
+    "--details-box-shadow": "0 2px 0.25rem rgb(0,0,0,0.1)",
+    "--details-border-size": "1px",
+    "--details-border-size-radius": "2px",
+    "--details-accordion-border-size-radius": "var(--base-border-radius)",
+    "--details-spread-box-shadow-radius": "2px",
+    "--details-bg-color-transition-duration": "0.12s",
+    "--details-box-shadow-transition-duration": "0.2s",
+    "--details-transform-transition-duration": "0.12s",
+    "--details-line-height": "1.295rem",
+    "--button--focus-border-color": "var(--color-blue-300)",
+    "--button-border-radius-size": "var(--base-border-radius)",
+    "--button-fg-color": "var(--color-text)",
+    "--button-bg-color": "var(--color-gray-200)",
+    "--button--hover-bg-color": "var(--color-gray-300)",
+    "--button--active-bg-color": "var(--color-gray-400)",
+    "--button--disabled-bg-color": "#ebebed",
+    "--button--disabled-fg-color": "var(--color-gray-500)",
+    "--button-fg-color--primary": "var(--color-white)",
+    "--button-bg-color--primary": "var(--color-absolutezero)",
+    "--button--hover-bg-color--primary": "var(--color-absolutezero-hover)",
+    "--button--active-bg-color--primary": "var(--color-absolutezero-active)",
+    "--button--focus-bg-color--primary": "var(--button-bg-color--primary)",
+    "--button--disabled-bg-color--primary": "var(--color-gray-200)",
+    "--button--disabled-fg-color--primary": "var(--color-gray-600)",
+    "--button-fg-color--danger": "var(--color-white)",
+    "--button-bg-color--danger": "var(--color-maximumred)",
+    "--button--hover-bg-color--danger": "var(--color-maximumred-hover)",
+    "--button--active-bg-color--danger": "var(--color-maximumred-active)"
+   },
+   "blockedSheets": 0,
+   "reducedMotionRules": 1,
+   "h1": [
+    "Leica Q3 43 Monochrom",
+    "Leica M11-P & M-A Hammertone",
+    "Leica Q3 43 Formula 1® Edition"
+   ],
+   "h2": [
+    "The Art of Leica",
+    "One Brand, Many Product Ranges",
+    "The latest Products",
+    "Personal Advice",
+    "Always with you. Leica.",
+    "Experience Leica",
+    "Leica Gallery",
+    "Leica Akademie",
+    "Leica Gallery",
+    "Leica Akademie",
+    "Leica Gallery",
+    "Leica Akademie",
+    "The World of Leica",
+    "The Leica Blog",
+    "Leica Events",
+    "Leica Stores and Dealers"
+   ],
+   "h3": [
+    "Leica Q3 43 Monochrom",
+    "Leica M11-P Hammertone",
+    "Leica M-A Hammertone",
+    "System bag BILLINGHAM for Leica",
+    "Leica Q3 43 Formula 1® Edition",
+    "Leica SL3-P"
+   ],
+   "nav": [
+    "Products",
+    "Experience Leica",
+    "Company",
+    "Service",
+    "Leica logo - Home",
+    "Open Flying Account card",
+    "Find a store",
+    "Online Store",
+    "Contact",
+    "Repair & Maintenance",
+    "Leica Account",
+    "Leica Stores",
+    "Leica Akademie",
+    "Leica Welt",
+    "The Leica Blog",
+    "Newsletter"
+   ],
+   "ctas": [
+    "Skip to main content [1x1 bg #000000 a0 fg #222222 r 0px pad 0px 16px/400]",
+    "Products [70x76 bg #000000 a0 fg #cccccc r 0px pad 24px 0px 18px/300]",
+    "Experience Leica [135x76 bg #000000 a0 fg #cccccc r 0px pad 24px 0px 18px/300]",
+    "Company [78x76 bg #000000 a0 fg #cccccc r 0px pad 24px 0px 18px/300]",
+    "Service [58x76 bg #000000 a0 fg #cccccc r 0px pad 24px 0px 18px/300]",
+    "Leica logo - Home [56x56 bg #000000 a0 fg #cccccc r 0px pad 0px 16px/400]",
+    "Open search form [40x56 bg #000000 a0 fg #cccccc r 0px pad 16px 8px 0px/400]",
+    "Open Flying Account card [40x56 bg #000000 a0 fg #cccccc r 0px pad 16px 8px 0px/400]",
+    "Online Store [136x40 bg #000000 a0 fg #cccccc r 9999px pad 4px 16px 14px/300]",
+    "Q3 43 Monochrom [295x48 bg #ffffff fg #222222 r 24px pad 10px 64px 20px/600]",
+    "Q3 43 Monochrom Daniel Arsham Edition [441x48 bg #000000 a0 fg #ffffff r 24px pad 8px 32px 20px/600]",
+    "M11-P Hammertone [306x48 bg #ffffff fg #222222 r 24px pad 10px 64px 20px/600]",
+    "M-A Hammertone [292x48 bg #ffffff fg #222222 r 24px pad 10px 64px 20px/600]",
+    "See the camera [268x48 bg #ffffff fg #222222 r 24px pad 10px 64px 20px/600]"
+   ],
+   "media": {
+    "img": 483,
+    "svg": 522,
+    "video": 0,
+    "canvas": 0
+   }
+  }
+ },
+ "head": {
+  "lang": "en-US",
+  "title": "Leica Camera – Official | USA",
+  "description": "Global manufacturer of high-end cameras and lenses, observation, and fine mechanical instruments and high-tech devices of the best standards in imaging quality.",
+  "canonical": "https://leica-camera.com/en-US",
+  "robots": null,
+  "viewport": "width=device-width, initial-scale=1.0",
+  "themeColor": [],
+  "colorScheme": null,
+  "og": [
+   {
+    "key": "og:title",
+    "content": "Homepage | Leica Camera US"
+   }
+  ],
+  "twitter": [],
+  "jsonld": [
+   {
+    "index": 0,
+    "inHead": true,
+    "bytes": 748,
+    "types": [
+     "Organization",
+     "ImageObject"
+    ],
+    "context": "https://schema.org"
+   }
+  ],
+  "icons": [
+   {
+    "rel": "icon",
+    "type": "image/vnd.microsoft.icon",
+    "sizes": "",
+    "media": "",
+    "href": "https://leica-camera.com/themes/custom/leica_redesign_theme/favicon.ico"
+   }
+  ],
+  "order": [
+   "0 style 50B",
+   "1 script src",
+   "2 script src async",
+   "3 script src async",
+   "4 script src async",
+   "5 script src async",
+   "6 script src async",
+   "7 script src async",
+   "8 script src async",
+   "9 script src async",
+   "10 script src async",
+   "11 script src async",
+   "12 script src async",
+   "13 script src async",
+   "14 script src async",
+   "15 script src async",
+   "16 script src async",
+   "17 script src async",
+   "18 script src async",
+   "19 script src async",
+   "20 script src async",
+   "21 script src async",
+   "22 script src async",
+   "23 script src async",
+   "24 script src async",
+   "25 script src async",
+   "26 script src async",
+   "27 script src async",
+   "28 script src async",
+   "29 script src async",
+   "30 script src async",
+   "31 script inline 125B",
+   "32 script inline text/javascript 1443B",
+   "33 meta charset",
+   "34 script inline text/javascript 2157B",
+   "35 style 229B",
+   "36 script src",
+   "37 script inline text/javascript 273B",
+   "38 script inline 375B",
+   "39 meta description",
+   "40 link canonical",
+   "41 link shortlink",
+   "42 meta og:title",
+   "43 meta MobileOptimized",
+   "44 meta HandheldFriendly",
+   "45 meta viewport",
+   "46 script inline application/ld+json 748B",
+   "47 link icon",
+   "48 link alternate",
+   "49 link alternate",
+   "50 link alternate",
+   "51 link alternate",
+   "52 link alternate",
+   "53 link alternate",
+   "54 link alternate",
+   "55 link alternate",
+   "56 link alternate",
+   "57 link alternate",
+   "58 link alternate",
+   "59 link alternate",
+   "60 link alternate",
+   "61 link alternate",
+   "62 link alternate",
+   "63 link alternate",
+   "64 link alternate",
+   "65 link alternate",
+   "66 link alternate",
+   "67 link alternate",
+   "68 link alternate",
+   "69 link alternate",
+   "70 link alternate",
+   "71 link alternate",
+   "72 link alternate",
+   "73 script inline text/javascript 250B",
+   "74 title",
+   "75 link preload as=font",
+   "76 link preload as=font",
+   "77 link preload as=font",
+   "78 link stylesheet",
+   "79 link stylesheet"
+  ],
+  "positions": {
+   "count": 101,
+   "title": 74,
+   "description": 39,
+   "canonical": 40,
+   "firstOg": 42,
+   "firstJsonLd": 46,
+   "firstStylesheet": 0,
+   "firstScript": 1,
+   "firstLargeInline": 81
+  },
+  "headBytes": 195254,
+  "htmlBytes": 1800440,
+  "served": {
+   "bytes": 1424695,
+   "headBytes": 59620,
+   "order": [
+    "0 style",
+    "1 script inline",
+    "2 script inline text/javascript",
+    "3 meta charset",
+    "4 script inline text/javascript",
+    "5 style",
+    "6 script src text/javascript",
+    "7 script inline text/javascript",
+    "8 script inline",
+    "9 meta description",
+    "10 link canonical",
+    "11 link shortlink",
+    "12 meta og:title",
+    "13 meta MobileOptimized",
+    "14 meta HandheldFriendly",
+    "15 meta viewport",
+    "16 script inline application/ld+json",
+    "17 link icon",
+    "18 link alternate",
+    "19 link alternate",
+    "20 link alternate",
+    "21 link alternate",
+    "22 link alternate",
+    "23 link alternate",
+    "24 link alternate",
+    "25 link alternate",
+    "26 link alternate",
+    "27 link alternate",
+    "28 link alternate",
+    "29 link alternate",
+    "30 link alternate",
+    "31 link alternate",
+    "32 link alternate",
+    "33 link alternate",
+    "34 link alternate",
+    "35 link alternate",
+    "36 link alternate",
+    "37 link alternate",
+    "38 link alternate",
+    "39 link alternate",
+    "40 link alternate",
+    "41 link alternate",
+    "42 link alternate",
+    "43 script inline text/javascript",
+    "44 title",
+    "45 link preload",
+    "46 link preload",
+    "47 link preload",
+    "48 link stylesheet",
+    "49 link stylesheet",
+    "50 link stylesheet",
+    "51 script inline application/json",
+    "52 script src",
+    "53 script src",
+    "54 script src"
+   ],
+   "over2MB": false
+  }
+ }
+}

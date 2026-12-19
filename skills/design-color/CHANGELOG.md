@@ -1,5 +1,8 @@
 # Changelog: design-color
 
+## 0.2.2 (2026-12-19, taste teardowns)
+- Palette building: loud palettes, one ink (Othership, `kb/teardowns/othership-home.md`).
+
 ## 0.2.1 (2026-10-09, editor-in-chief)
 - State overlays: focus and pressed 12% changed to 10% (Material 3 tokens; FOUNDATIONS v0.3, design-polish). Pressed names `--color-primary-active` and must differ from hover.
 - Stale "(planned)" hand-offs removed.
