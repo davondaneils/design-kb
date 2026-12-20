@@ -1,5 +1,9 @@
 # Changelog: design-layout
 
+## 0.2.1 draft (2026-12-15, from a correction on the Flagship sales page)
+- Reference 06, signature move 10: in a section of picture rows each row is one point with one picture; two points beside one picture, or a point with no picture, both read as broken (both tried and rejected the same day); merge in the copy.
+- Reference 06, signature move 9: when a row's content changes, re-fit the row to the section's columns (subgrid, shared column lines, measure every edge); a leftover width cap in a column made for other content leaves an edge on no line.
+
 ## 0.2 (2026-10-10, wave 2, rendered test)
 - New reference 06, page pacing, signature moves, phone editing and dashboard grids: flatplan with kinds of loudness, the margin column, one directed grid break, data drawn into rules, ruled index over cards, proof next to claim, supporting pane at 2:1 with a 320px floor, alerts as rows, a phone edit verb list (keep, reorder, crop, thumbnail, merge duplicate, shorten label, collapse, defer; never cut a unique fact), tablet and container query rules, the `gap` versus `column-gap` pitfall.
 - SKILL.md: gate rules 18 (phone is edited, not shrunk; source order; no unique fact cut) and 19 (next section peeks at 1440 x 900; one page grid); workflow step 2b (flatplan) and wider test widths; expert moves 14 to 20; expert move 13 now says to re-run the lint after compressing rows; dashboard skeleton row order; reference map row for 06; measure note that `ch` resolves on the element's own font (52ch re-measured: 63 to 68 characters).

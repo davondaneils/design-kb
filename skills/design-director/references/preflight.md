@@ -45,6 +45,8 @@ Read these even when the playbook did not reach that step yet, and even inside a
 | Shadows, borders, radius, finish, "looks cheap" | design-polish `SKILL.md`, `references/06-polish-checklist.md` |
 | A resource, site or library Davon names | `references/resource-index.md` first: it may be mined already. If it is new, mine it into a research note and the skill it belongs to; never use it once and lose it |
 
+**Showing options (owner direction 2026-12-12, opinion, one project).** Before a first round of options for a section, read the reference pages for that kind of section (open the galleries and the live pages behind them, not only the index) and the copy frameworks that apply, and build each option from a different idea found there. Name the idea, the teaching and the page it was seen on beside each option. Rearranging the current design is one option at most; a round of rearrangements was rejected as "just iterations on the existing one".
+
 ## 3. The read log (proof you read it)
 Before the first line of build, write `design-log.md` beside the work:
 
