@@ -66,6 +66,7 @@
 - **Size the scrollbar to the full list** before items load so the footer is reachable without jumps (Baymard).
 - **Don't trust thumb-zone heatmaps.** Hoober retracted his 2013 drawings; people prefer the screen center and adjust grip (Hoober 2017). Put primary content center, navigation on edges.
 - **Prediction cones.** Submenus should tolerate diagonal mouse travel toward the open panel so they do not close (Vercel "forgiving interactions"; classic Amazon mega menu technique).
+- **Hand the nav over on scroll.** On a page with a full-bleed hero, the bar starts clear over the image, then after the first scroll gets shorter and turns frosted or solid: Leica 77 to 64px, white at 50% with `blur(8px)`, 300ms (`kb/teardowns/leica-home.md`); Lucid 128 to 80px with a 30px blur; Eight Sleep clear with white text, then a white bar. Sonos and Atmos hide the bar on scroll down and bring it back on scroll up. Keep focus visible under it (`scroll-padding-top`, design-frontend). The nav's scroll behaviour was the thing named most often in Davon's taste picks (Dec. 2026). Opinion on the exact values.
 
 ## Hand-offs
 - Search UI and SEO of navigation: design-search.

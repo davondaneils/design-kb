@@ -1,0 +1,1795 @@
+{
+ "url": "https://www.othership.us/",
+ "measuredAt": "2026-12-19T20:10:45.451Z",
+ "method": "Playwright Chromium, getComputedStyle on visible elements, light scheme, after scroll-through and fonts.ready",
+ "widths": {
+  "390": {
+   "status": 200,
+   "finalUrl": "https://www.othership.us/",
+   "width": 390,
+   "h1Style": {
+    "font": "\"Lido Condensed\" 39px/39px w400 ls normal",
+    "color": "#ffffff",
+    "top": 356,
+    "width": 351,
+    "align": "start"
+   },
+   "title": "Othership | Immersive Sauna + Ice Bath",
+   "description": "Othership is a space for transformation. Explore the sauna to sweat, ice baths to drop-in and a commons to be yourself with others. Embark on a shared journey to regulate yourself and your emotions, in a world that can’t be regulated, and expect to shift your state in more ways than one.",
+   "pageHeight": 14211,
+   "bodyBg": "#ece8e3",
+   "htmlBg": "#000000 a0",
+   "fontsLoaded": [
+    "Founders Grotesk 300 normal",
+    "Founders Grotesk 400 normal",
+    "Founders Grotesk 500 normal",
+    "Founders Grotesk 600 normal",
+    "Founders Grotesk 700 normal",
+    "Lido Condensed 400 normal"
+   ],
+   "families": [
+    {
+     "v": "\"Founders Grotesk\", Arial",
+     "n": 10514
+    },
+    {
+     "v": "\"Lido Condensed\", Arial",
+     "n": 422
+    }
+   ],
+   "typeScale": [
+    {
+     "v": "13px / lh 19.5px / w300 / ls 0.7px",
+     "n": 7474,
+     "ex": "p: a 75-minute self-guided journey to explore the sauna to swea"
+    },
+    {
+     "v": "18px / lh 18px / w600 / ls normal",
+     "n": 580,
+     "ex": "div: feels like an hour of therapy both physically and mentally"
+    },
+    {
+     "v": "21px / lh 31.5px / w400 / ls normal",
+     "n": 416,
+     "ex": "div: What ship are you building"
+    },
+    {
+     "v": "39px / lh 42.9px / w400 / ls normal",
+     "n": 279,
+     "ex": "h2: Othership is a modern bathhouse to regulate your nervous sys"
+    },
+    {
+     "v": "12px / lh 16.8px / w700 / ls 1px",
+     "n": 198,
+     "ex": "h3: Through music-driven sauna sessions and guided ice bath expe"
+    },
+    {
+     "v": "12px / lh 15px / w400 / ls normal",
+     "n": 167,
+     "ex": "div: Refer a first-timer friend and you’ll both receive 22% off a"
+    },
+    {
+     "v": "14px / lh 21px / w600 / ls 1px",
+     "n": 149,
+     "ex": "a: Book free flow"
+    },
+    {
+     "v": "16px / lh 24px / w400 / ls normal",
+     "n": 141,
+     "ex": "a: Accessibility Screen-Reader Guide, Feedback, and Issue Repor"
+    },
+    {
+     "v": "14px / lh 21px / w500 / ls normal",
+     "n": 132,
+     "ex": "label: Select your location"
+    },
+    {
+     "v": "12px / lh 18px / w500 / ls 2px",
+     "n": 113,
+     "ex": "div: Julia Glynn"
+    },
+    {
+     "v": "16px / lh 16px / w400 / ls 1px",
+     "n": 109,
+     "ex": "p: View our four locations in downtown Toronto, NYC and Brookly"
+    },
+    {
+     "v": "20px / lh 20px / w600 / ls normal",
+     "n": 100,
+     "ex": "div: why do you love othership?"
+    },
+    {
+     "v": "28px / lh 28px / w600 / ls normal",
+     "n": 98,
+     "ex": "h3: free flow"
+    },
+    {
+     "v": "12px / lh 14.4px / w500 / ls 2px",
+     "n": 94,
+     "ex": "div: 1:1 Guidance"
+    },
+    {
+     "v": "16px / lh 24px / w300 / ls 0.7px",
+     "n": 93,
+     "ex": "p: Take the ritual home with you. shop sauna essentials and Oth"
+    },
+    {
+     "v": "18px / lh 27px / w600 / ls normal",
+     "n": 91,
+     "ex": "div: powerful techniques"
+    },
+    {
+     "v": "14px / lh 14px / w500 / ls 2px",
+     "n": 83,
+     "ex": "div: 75 mins"
+    },
+    {
+     "v": "11px / lh 16.5px / w500 / ls 0.7px",
+     "n": 82,
+     "ex": "div: SHOP OTHERSHIP PRODUCTS | 22% OFF OTHERWORLDLY HOLIDAY GIFTS"
+    },
+    {
+     "v": "12px / lh 16.8px / w600 / ls 2px",
+     "n": 82,
+     "ex": "h3: Othership:Booking App"
+    },
+    {
+     "v": "39px / lh 39px / w400 / ls normal",
+     "n": 77,
+     "ex": "h1: Otherworldly sauna and ice bath experiences for human beings"
+    },
+    {
+     "v": "8px / lh 12px / w600 / ls 1px",
+     "n": 71,
+     "ex": "p: 1000+ FIVE-STAR REVIEWS"
+    },
+    {
+     "v": "13px / lh 19.5px / w700 / ls 0.7px",
+     "n": 71,
+     "ex": "p: Colin response"
+    },
+    {
+     "v": "16px / lh 24px / w500 / ls 1px",
+     "n": 44,
+     "ex": "a: See Schedule"
+    },
+    {
+     "v": "16px / lh 24px / w500 / ls normal",
+     "n": 33,
+     "ex": "div: GET 22% OFF"
+    }
+   ],
+   "textColors": [
+    {
+     "v": "#372338",
+     "n": 8272
+    },
+    {
+     "v": "#ffffff",
+     "n": 2462
+    },
+    {
+     "v": "#a24e2b",
+     "n": 155
+    },
+    {
+     "v": "#222222",
+     "n": 23
+    },
+    {
+     "v": "#dbf572",
+     "n": 13
+    },
+    {
+     "v": "#171520",
+     "n": 7
+    },
+    {
+     "v": "#ece8e3",
+     "n": 4
+    }
+   ],
+   "contrastPairs": [
+    {
+     "v": "#372338 on #a7cfc9",
+     "n": 4261,
+     "ex": "8.5:1"
+    },
+    {
+     "v": "#372338 on #ece8e3",
+     "n": 3057,
+     "ex": "11.79:1"
+    },
+    {
+     "v": "#ffffff on #372338",
+     "n": 1838,
+     "ex": "14.38:1"
+    },
+    {
+     "v": "#372338 on #dbf572",
+     "n": 770,
+     "ex": "11.86:1"
+    },
+    {
+     "v": "#ffffff on #ece8e3",
+     "n": 388,
+     "ex": "1.22:1"
+    },
+    {
+     "v": "#372338 on #ffffff",
+     "n": 184,
+     "ex": "14.38:1"
+    },
+    {
+     "v": "#ffffff on #000000",
+     "n": 170,
+     "ex": "21:1"
+    },
+    {
+     "v": "#a24e2b on #ece8e3",
+     "n": 155,
+     "ex": "4.7:1"
+    },
+    {
+     "v": "#ffffff on #a24e2b",
+     "n": 41,
+     "ex": "5.74:1"
+    },
+    {
+     "v": "#ffffff on #cb72c4",
+     "n": 24,
+     "ex": "3.11:1"
+    },
+    {
+     "v": "#222222 on #ece8e3",
+     "n": 18,
+     "ex": "13.04:1"
+    },
+    {
+     "v": "#dbf572 on #ece8e3",
+     "n": 13,
+     "ex": "1.01:1"
+    }
+   ],
+   "backgrounds": [
+    {
+     "v": "#a7cfc9",
+     "n": 1445
+    },
+    {
+     "v": "#372338",
+     "n": 1211
+    },
+    {
+     "v": "#000000",
+     "n": 1053
+    },
+    {
+     "v": "#ece8e3",
+     "n": 672
+    },
+    {
+     "v": "#000000 a0.5",
+     "n": 351
+    },
+    {
+     "v": "linear-gradient(rgba(55, 35, 56, 0.2), rgb(55, 35, 56) 95%), url(\"https://cdn.prod.website-files.com/67c208983c2848098aa364f1/67d10cdbd161c9",
+     "n": 351
+    },
+    {
+     "v": "linear-gradient(rgba(55, 35, 56, 0.2), rgb(55, 35, 56) 95%), url(\"https://cdn.prod.website-files.com/67c208983c2848098aa364f1/67d1146bf1c31b",
+     "n": 351
+    },
+    {
+     "v": "linear-gradient(rgba(55, 35, 56, 0.2), rgb(55, 35, 56) 95%), url(\"https://cdn.prod.website-files.com/67c208983c2848098aa364f1/67d3e0d63b7f3d",
+     "n": 351
+    },
+    {
+     "v": "#dbf572",
+     "n": 188
+    },
+    {
+     "v": "#ffffff",
+     "n": 125
+    },
+    {
+     "v": "#a24e2b",
+     "n": 44
+    },
+    {
+     "v": "#dddddd",
+     "n": 24
+    }
+   ],
+   "borders": [
+    {
+     "v": "1px #372338",
+     "n": 59
+    },
+    {
+     "v": "1px #000000",
+     "n": 14
+    },
+    {
+     "v": "2px #372338",
+     "n": 6
+    },
+    {
+     "v": "1px #ffffff",
+     "n": 5
+    },
+    {
+     "v": "1px #ece8e3",
+     "n": 1
+    }
+   ],
+   "radii": [
+    {
+     "v": "16px",
+     "n": 33,
+     "ex": "a.practices_tab is-orange w-inli"
+    },
+    {
+     "v": "5px",
+     "n": 15,
+     "ex": "a.button referral-redirect-butto"
+    },
+    {
+     "v": "30px",
+     "n": 13,
+     "ex": "div.badge-container"
+    },
+    {
+     "v": "50%",
+     "n": 13,
+     "ex": "div.classes_left-arrow w-slider-ar"
+    },
+    {
+     "v": "10px",
+     "n": 6,
+     "ex": "div.classes_slide-item"
+    },
+    {
+     "v": "32px",
+     "n": 6,
+     "ex": "div.classes_badge"
+    },
+    {
+     "v": "8px",
+     "n": 2,
+     "ex": "a.button is-secondary is-small i"
+    },
+    {
+     "v": "7px",
+     "n": 2,
+     "ex": "a.cta-book sticky-btn w-inline-b"
+    },
+    {
+     "v": "80px",
+     "n": 1,
+     "ex": "div.referral-launcher"
+    },
+    {
+     "v": "20px",
+     "n": 1,
+     "ex": "div.referral-modal is-open"
+    },
+    {
+     "v": "100px",
+     "n": 1,
+     "ex": "div.hero_badge-container"
+    },
+    {
+     "v": "16px 0px 0px 16px",
+     "n": 1,
+     "ex": "div.practices_image-wrapper"
+    }
+   ],
+   "shadows": [
+    {
+     "v": "rgba(0, 0, 0, 0.2) 0px 2px 5px 0px",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "rgba(204, 204, 204, 0.18) 0px 4px 20px 0px",
+     "n": 1,
+     "ex": "div"
+    }
+   ],
+   "transitions": [
+    {
+     "v": "transform 0.3s ease",
+     "n": 16,
+     "ex": "a"
+    },
+    {
+     "v": "transform, color 0.3s, 0.3s ease, ease",
+     "n": 10,
+     "ex": "a"
+    },
+    {
+     "v": "color, background-color 0.2s, 0.2s ease, ease",
+     "n": 6,
+     "ex": "div"
+    },
+    {
+     "v": "background-color 0.2s ease",
+     "n": 4,
+     "ex": "div"
+    },
+    {
+     "v": "all, transform 0s, 0.5s ease, ease",
+     "n": 4,
+     "ex": "div"
+    },
+    {
+     "v": "border-color, box-shadow 0.15s, 0.15s ease-in-out, ease-in-out",
+     "n": 4,
+     "ex": "select"
+    },
+    {
+     "v": "transform 0.2s ease",
+     "n": 2,
+     "ex": "a"
+    },
+    {
+     "v": "transform 0.15s ease",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "transform, opacity 0.2s, 0.2s ease, ease",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "opacity 0.3s ease-in-out",
+     "n": 1,
+     "ex": "video"
+    }
+   ],
+   "animations": [
+    {
+     "v": "marquee 40s linear xinfinite",
+     "n": 8
+    }
+   ],
+   "maxWidths": [
+    {
+     "v": "1312px (rendered 351px)",
+     "n": 11,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 351px)",
+     "n": 8,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 349px)",
+     "n": 4,
+     "ex": "img"
+    },
+    {
+     "v": "100% (rendered 390px)",
+     "n": 4,
+     "ex": "img"
+    },
+    {
+     "v": "100% (rendered 173px)",
+     "n": 2,
+     "ex": "a"
+    },
+    {
+     "v": "100% (rendered 287px)",
+     "n": 2,
+     "ex": "a"
+    },
+    {
+     "v": "100% (rendered 312px)",
+     "n": 1,
+     "ex": "img"
+    },
+    {
+     "v": "1440px (rendered 351px)",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "880px (rendered 311px)",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "880px (rendered 351px)",
+     "n": 1,
+     "ex": "div"
+    }
+   ],
+   "sections": [
+    {
+     "v": "pt 0px pb 0px",
+     "n": 14
+    }
+   ],
+   "gaps": [
+    {
+     "v": "16px",
+     "n": 29
+    },
+    {
+     "v": "8px",
+     "n": 27
+    },
+    {
+     "v": "4px",
+     "n": 13
+    },
+    {
+     "v": "32px",
+     "n": 5
+    },
+    {
+     "v": "27.52px",
+     "n": 4
+    },
+    {
+     "v": "48px",
+     "n": 3
+    },
+    {
+     "v": "15px",
+     "n": 2
+    },
+    {
+     "v": "2px",
+     "n": 1
+    },
+    {
+     "v": "12px",
+     "n": 1
+    },
+    {
+     "v": "7.8px",
+     "n": 1
+    }
+   ],
+   "paddings": [
+    {
+     "v": "16px",
+     "n": 192
+    },
+    {
+     "v": "8px",
+     "n": 81
+    },
+    {
+     "v": "12px",
+     "n": 67
+    },
+    {
+     "v": "4px",
+     "n": 36
+    },
+    {
+     "v": "32px",
+     "n": 27
+    },
+    {
+     "v": "19.5px",
+     "n": 19
+    },
+    {
+     "v": "24px",
+     "n": 10
+    },
+    {
+     "v": "48px",
+     "n": 9
+    },
+    {
+     "v": "9px",
+     "n": 6
+    },
+    {
+     "v": "5.6px",
+     "n": 4
+    },
+    {
+     "v": "2px",
+     "n": 2
+    },
+    {
+     "v": "20px",
+     "n": 2
+    },
+    {
+     "v": "64px",
+     "n": 1
+    },
+    {
+     "v": "40px",
+     "n": 1
+    }
+   ],
+   "margins": [
+    {
+     "v": "20px",
+     "n": 50
+    },
+    {
+     "v": "16px",
+     "n": 13
+    },
+    {
+     "v": "32px",
+     "n": 13
+    },
+    {
+     "v": "12px",
+     "n": 5
+    },
+    {
+     "v": "4px",
+     "n": 5
+    },
+    {
+     "v": "6px",
+     "n": 2
+    },
+    {
+     "v": "8px",
+     "n": 2
+    },
+    {
+     "v": "10px",
+     "n": 1
+    },
+    {
+     "v": "24px",
+     "n": 1
+    }
+   ],
+   "measure": {
+    "text": "Take the ritual home with you. shop sauna essentials and Othership’s signature scents online.",
+    "chars": 93,
+    "lines": 3,
+    "charsPerLine": 31,
+    "width": 351,
+    "fontSize": "16px",
+    "lineHeight": "24px",
+    "color": "#372338"
+   },
+   "rootVars": {
+    "--background-color--background-primary": "var(--base-color-brand--off-white)",
+    "--text-color--text-primary": "var(--base-color-brand--white)",
+    "--link-color--link-primary": "var(--base-color-brand--dark-purple)",
+    "--base-color-brand--off-black": "#171520",
+    "--base-color-brand--dark-orange": "#a24e2b",
+    "--os-offwhite": "#f5f0e8",
+    "--base-color-brand--off-white": "#ece8e3",
+    "--os-plum": "#372338",
+    "--text-color--text-alternate": "var(--base-color-neutral--white)",
+    "--border-color--border-primary": "var(--base-color-neutral--black)",
+    "--base-color-neutral--white": "white",
+    "--base-color-neutral--black": "black",
+    "--background-color--background-secondary": "var(--base-color-brand--yellow)",
+    "--base-color-brand--transparent": "transparent",
+    "--base-color-brand--white": "white",
+    "--base-color-brand--dark-purple": "#372338",
+    "--base-color-brand--pink": "#cb72c4",
+    "--os-lime": "#dbf572",
+    "--base-color-brand--button-hover": "#d1cac9",
+    "--base-color-brand--teal": "#a7cfc9",
+    "--black-archive<deleted|variable-dccb7db6>": "black",
+    "--os-cream": "#ece8e3",
+    "--background-color--background-alternate": "var(--base-color-brand--dark-purple)",
+    "--link-color--link-alternate": "var(--base-color-neutral--white)",
+    "--text-color--text-secondary": "var(--base-color-brand--dark-purple)",
+    "--background-color--background-tertiary": "var(--base-color-brand--dark-orange)",
+    "--background-color--background-success": "var(--base-color-system--success-green-light)",
+    "--text-color--text-success": "var(--base-color-system--success-green)",
+    "--background-color--background-error": "var(--base-color-system--error-red-light)",
+    "--base-color-neutral--neutral-lightest": "#ece8e3",
+    "--base-color-brand--black": "black",
+    "--base-color-brand--yellow": "#dbf572",
+    "--base-color-brand--dark-khaki": "#9ba17b",
+    "--base-color-brand--grey": "#c4c4c4",
+    "--base-color-brand--mossy-green": "#707967",
+    "--background-color--background-grey": "var(--base-color-brand--grey)",
+    "--background-color--background-dark-khaki": "var(--base-color-brand--dark-khaki)",
+    "--base-color-neutral--neutral": "#666",
+    "--os-espresso": "#2a2825",
+    "--os-radius-btn": "6px",
+    "--os-accent-dk": "#6fa8a1",
+    "--os-accent": "#a7cfc9",
+    "--os-accent-txt": "#1a3330",
+    "--os-page-pad": "2.5rem",
+    "--os-radius-card": "8px",
+    "--os-radius-pill": "100px",
+    "--os-sand": "#ebe8db",
+    "--os-radius-lg": "16px",
+    "--os-gold": "#f0c27f",
+    "--os-amber": "#f2c46d",
+    "--os-sage": "#a5c686",
+    "--os-pad-x": "5%",
+    "--_responsiveness---mobile": "0px",
+    "--base-color-neutral--neutral-lighter": "#ccc",
+    "--base-color-neutral--neutral-light": "#aaa",
+    "--base-color-neutral--neutral-dark": "",
+    "--base-color-neutral--neutral-darker": "#222",
+    "--base-color-neutral--neutral-darkest": "#111",
+    "--base-color-system--success-green": "#027a48",
+    "--base-color-system--success-green-light": "#ecfdf3",
+    "--base-color-system--error-red": "#b42318",
+    "--base-color-system--error-red-light": "#fef3f2",
+    "--border-color--border-secondary": "var(--base-color-neutral--neutral-light)",
+    "--border-color--border-alternate": "var(--base-color-neutral--white)",
+    "--link-color--link-secondary": "var(--base-color-neutral--neutral-light)",
+    "--text-color--text-error": "var(--base-color-system--error-red)",
+    "--os-cta-h": "0px"
+   },
+   "blockedSheets": 1,
+   "reducedMotionRules": 0,
+   "h1": [
+    "Otherworldly sauna and ice bath experiences for human beings to feel good now"
+   ],
+   "h2": [
+    "Othership is a modern bathhouse to regulate your nervous system, process emotions and connect meaningfully with other human beings.",
+    "Class Types",
+    "Everything you need to sweat and drop-in",
+    "Practices",
+    "Social self-care in the city",
+    "Experience",
+    "1000+ reviews",
+    "Shop Othership Products",
+    "Let's stay connected",
+    "Your ship, your journey"
+   ],
+   "h3": [
+    "Through music-driven sauna sessions and guided ice bath experiences we help people feel better—together.",
+    "free flow",
+    "quieter free flow",
+    "evening social",
+    "guided class: up",
+    "guided class: down",
+    "guided class: all around",
+    "Shift your state + regulate",
+    "Shop our best sellers",
+    "IMMERSIVE Wellness that's actually fun",
+    "Kind words from those onboard",
+    "Othership:Booking App",
+    "URL: Digital Space",
+    "IRL: Physical Space",
+    "We're Hiring",
+    "Earn rewards"
+   ],
+   "nav": [],
+   "ctas": [
+    "SHOP SALE [73x48 bg #372338 fg #ffffff r 8px pad 5.6px 16px 14px/600]",
+    "sign up or login [144x40 bg #dbf572 fg #372338 r 5px pad 12px 16px 12px/500]",
+    "BOOK A CLASS [173x50 bg #dbf572 fg #ffffff r 7px pad 0px 16px/400]",
+    "BUY A PASS [173x50 bg #a24e2b fg #ffffff r 7px pad 0px 16px/400]",
+    "Book free flow [159x47 bg #372338 fg #ffffff r 5px pad 12px 16px 14px/600]",
+    "book QUIETER FREE FLOW [226x47 bg #372338 fg #ffffff r 5px pad 12px 16px 14px/600]",
+    "Book evening social [200x47 bg #372338 fg #ffffff r 5px pad 12px 16px 14px/600]",
+    "Book UP CLASS [149x47 bg #372338 fg #ffffff r 5px pad 12px 16px 14px/600]",
+    "Book down class [174x47 bg #372338 fg #ffffff r 5px pad 12px 16px 14px/600]",
+    "Book ALL AROUND [171x47 bg #372338 fg #ffffff r 5px pad 12px 16px 14px/600]",
+    "See Schedule [154x50 bg #dbf572 fg #372338 r 5px pad 12px 16px 16px/500]",
+    "sauna [351x60 bg #a24e2b fg #222222 r 16px pad 9px 16px 9px 8px 16px/600]",
+    "ice bath [351x60 bg #000000 a0 fg #222222 r 16px pad 9px 16px 9px 8px 16px/600]",
+    "breathwork [351x60 bg #000000 a0 fg #222222 r 16px pad 9px 16px 9px 8px 16px/600]"
+   ],
+   "media": {
+    "img": 51,
+    "svg": 145,
+    "video": 1,
+    "canvas": 0
+   }
+  },
+  "1440": {
+   "status": 200,
+   "finalUrl": "https://www.othership.us/",
+   "width": 1440,
+   "h1Style": {
+    "font": "\"Lido Condensed\" 72px/72px w400 ls normal",
+    "color": "#ffffff",
+    "top": 330,
+    "width": 1296,
+    "align": "start"
+   },
+   "title": "Othership | Immersive Sauna + Ice Bath",
+   "description": "Othership is a space for transformation. Explore the sauna to sweat, ice baths to drop-in and a commons to be yourself with others. Embark on a shared journey to regulate yourself and your emotions, in a world that can’t be regulated, and expect to shift your state in more ways than one.",
+   "pageHeight": 11361,
+   "bodyBg": "#ece8e3",
+   "htmlBg": "#000000 a0",
+   "fontsLoaded": [
+    "Founders Grotesk 300 normal",
+    "Founders Grotesk 400 normal",
+    "Founders Grotesk 500 normal",
+    "Founders Grotesk 600 normal",
+    "Founders Grotesk 700 normal",
+    "Lido Condensed 400 normal"
+   ],
+   "families": [
+    {
+     "v": "\"Founders Grotesk\", Arial",
+     "n": 10657
+    },
+    {
+     "v": "\"Lido Condensed\", Arial",
+     "n": 422
+    }
+   ],
+   "typeScale": [
+    {
+     "v": "13px / lh 19.5px / w300 / ls 0.7px",
+     "n": 7513,
+     "ex": "p: a 75-minute self-guided journey to explore the sauna to swea"
+    },
+    {
+     "v": "20px / lh 20px / w600 / ls normal",
+     "n": 680,
+     "ex": "div: why do you love othership?"
+    },
+    {
+     "v": "21px / lh 31.5px / w400 / ls normal",
+     "n": 416,
+     "ex": "div: What ship are you building"
+    },
+    {
+     "v": "56px / lh 56px / w400 / ls normal",
+     "n": 307,
+     "ex": "h2: Othership is a modern bathhouse to regulate your nervous sys"
+    },
+    {
+     "v": "14px / lh 19.6px / w700 / ls 1px",
+     "n": 198,
+     "ex": "h3: Through music-driven sauna sessions and guided ice bath expe"
+    },
+    {
+     "v": "16px / lh 20px / w400 / ls normal",
+     "n": 167,
+     "ex": "div: Refer a first-timer friend and you’ll both receive 22% off a"
+    },
+    {
+     "v": "14px / lh 21px / w600 / ls 1px",
+     "n": 149,
+     "ex": "a: Book free flow"
+    },
+    {
+     "v": "16px / lh 24px / w400 / ls normal",
+     "n": 141,
+     "ex": "a: Accessibility Screen-Reader Guide, Feedback, and Issue Repor"
+    },
+    {
+     "v": "14px / lh 21px / w500 / ls normal",
+     "n": 132,
+     "ex": "label: Select your location"
+    },
+    {
+     "v": "12px / lh 18px / w500 / ls 2px",
+     "n": 113,
+     "ex": "div: Julia Glynn"
+    },
+    {
+     "v": "24px / lh 24px / w400 / ls 1px",
+     "n": 109,
+     "ex": "p: View our four locations in downtown Toronto, NYC and Brookly"
+    },
+    {
+     "v": "28px / lh 28px / w600 / ls normal",
+     "n": 98,
+     "ex": "h3: free flow"
+    },
+    {
+     "v": "12px / lh 14.4px / w500 / ls 2px",
+     "n": 94,
+     "ex": "div: 1:1 Guidance"
+    },
+    {
+     "v": "16px / lh 24px / w300 / ls 0.7px",
+     "n": 93,
+     "ex": "p: Take the ritual home with you. shop sauna essentials and Oth"
+    },
+    {
+     "v": "16px / lh 24px / w500 / ls 1px",
+     "n": 91,
+     "ex": "a: sign up or login"
+    },
+    {
+     "v": "18px / lh 27px / w600 / ls normal",
+     "n": 91,
+     "ex": "div: powerful techniques"
+    },
+    {
+     "v": "13px / lh 19.5px / w700 / ls 0.7px",
+     "n": 87,
+     "ex": "p: Colin response"
+    },
+    {
+     "v": "14px / lh 14px / w500 / ls 2px",
+     "n": 83,
+     "ex": "div: 75 mins"
+    },
+    {
+     "v": "12px / lh 18px / w500 / ls 0.7px",
+     "n": 82,
+     "ex": "div: SHOP OTHERSHIP PRODUCTS | 22% OFF OTHERWORLDLY HOLIDAY GIFTS"
+    },
+    {
+     "v": "12px / lh 16.8px / w600 / ls 2px",
+     "n": 82,
+     "ex": "h3: Othership:Booking App"
+    },
+    {
+     "v": "72px / lh 72px / w400 / ls normal",
+     "n": 77,
+     "ex": "h1: Otherworldly sauna and ice bath experiences for human beings"
+    },
+    {
+     "v": "12px / lh 18px / w600 / ls 1.5px",
+     "n": 71,
+     "ex": "p: 1000+ FIVE-STAR REVIEWS"
+    },
+    {
+     "v": "20px / lh 30px / w600 / ls normal",
+     "n": 49,
+     "ex": "div: sauna"
+    },
+    {
+     "v": "12px / lh 14.4px / w500 / ls normal",
+     "n": 26,
+     "ex": "div: Experience"
+    }
+   ],
+   "textColors": [
+    {
+     "v": "#372338",
+     "n": 8326
+    },
+    {
+     "v": "#ffffff",
+     "n": 2520
+    },
+    {
+     "v": "#a24e2b",
+     "n": 186
+    },
+    {
+     "v": "#222222",
+     "n": 23
+    },
+    {
+     "v": "#dbf572",
+     "n": 13
+    },
+    {
+     "v": "#171520",
+     "n": 7
+    },
+    {
+     "v": "#ece8e3",
+     "n": 4
+    }
+   ],
+   "contrastPairs": [
+    {
+     "v": "#372338 on #a7cfc9",
+     "n": 4261,
+     "ex": "8.5:1"
+    },
+    {
+     "v": "#372338 on #ece8e3",
+     "n": 3097,
+     "ex": "11.79:1"
+    },
+    {
+     "v": "#ffffff on #372338",
+     "n": 1893,
+     "ex": "14.38:1"
+    },
+    {
+     "v": "#372338 on #dbf572",
+     "n": 780,
+     "ex": "11.86:1"
+    },
+    {
+     "v": "#ffffff on #ece8e3",
+     "n": 401,
+     "ex": "1.22:1"
+    },
+    {
+     "v": "#372338 on #ffffff",
+     "n": 184,
+     "ex": "14.38:1"
+    },
+    {
+     "v": "#ffffff on #000000",
+     "n": 170,
+     "ex": "21:1"
+    },
+    {
+     "v": "#a24e2b on #ece8e3",
+     "n": 155,
+     "ex": "4.7:1"
+    },
+    {
+     "v": "#a24e2b on #a7cfc9",
+     "n": 31,
+     "ex": "3.39:1"
+    },
+    {
+     "v": "#ffffff on #a24e2b",
+     "n": 31,
+     "ex": "5.74:1"
+    },
+    {
+     "v": "#ffffff on #cb72c4",
+     "n": 24,
+     "ex": "3.11:1"
+    },
+    {
+     "v": "#222222 on #ece8e3",
+     "n": 18,
+     "ex": "13.04:1"
+    }
+   ],
+   "backgrounds": [
+    {
+     "v": "#000000",
+     "n": 3888
+    },
+    {
+     "v": "#372338",
+     "n": 2678
+    },
+    {
+     "v": "#ece8e3",
+     "n": 1709
+    },
+    {
+     "v": "#a7cfc9",
+     "n": 1628
+    },
+    {
+     "v": "#000000 a0.5",
+     "n": 1296
+    },
+    {
+     "v": "linear-gradient(rgba(55, 35, 56, 0.2), rgb(55, 35, 56) 95%), url(\"https://cdn.prod.website-files.com/67c208983c2848098aa364f1/67d10cdbd161c9",
+     "n": 1296
+    },
+    {
+     "v": "linear-gradient(rgba(55, 35, 56, 0.2), rgb(55, 35, 56) 95%), url(\"https://cdn.prod.website-files.com/67c208983c2848098aa364f1/67d1146bf1c31b",
+     "n": 1296
+    },
+    {
+     "v": "linear-gradient(rgba(55, 35, 56, 0.2), rgb(55, 35, 56) 95%), url(\"https://cdn.prod.website-files.com/67c208983c2848098aa364f1/67d3e0d63b7f3d",
+     "n": 1296
+    },
+    {
+     "v": "#ffffff",
+     "n": 484
+    },
+    {
+     "v": "#dbf572",
+     "n": 316
+    },
+    {
+     "v": "#dddddd",
+     "n": 60
+    },
+    {
+     "v": "#a24e2b",
+     "n": 47
+    }
+   ],
+   "borders": [
+    {
+     "v": "1px #372338",
+     "n": 65
+    },
+    {
+     "v": "1px #000000",
+     "n": 16
+    },
+    {
+     "v": "2px #372338",
+     "n": 6
+    },
+    {
+     "v": "1px #ffffff",
+     "n": 5
+    },
+    {
+     "v": "1px #ece8e3",
+     "n": 1
+    }
+   ],
+   "radii": [
+    {
+     "v": "16px",
+     "n": 33,
+     "ex": "a.practices_tab is-orange w-inli"
+    },
+    {
+     "v": "30px",
+     "n": 21,
+     "ex": "a.navbar_link hide-tablet is-sho"
+    },
+    {
+     "v": "5px",
+     "n": 17,
+     "ex": "a.button referral-redirect-butto"
+    },
+    {
+     "v": "50%",
+     "n": 15,
+     "ex": "div.classes_left-arrow w-slider-ar"
+    },
+    {
+     "v": "10px",
+     "n": 6,
+     "ex": "div.classes_slide-item"
+    },
+    {
+     "v": "32px",
+     "n": 6,
+     "ex": "div.classes_badge"
+    },
+    {
+     "v": "8px",
+     "n": 2,
+     "ex": "a.button is-secondary is-small i"
+    },
+    {
+     "v": "80px",
+     "n": 1,
+     "ex": "div.referral-launcher"
+    },
+    {
+     "v": "20px",
+     "n": 1,
+     "ex": "div.referral-modal is-open"
+    },
+    {
+     "v": "100px",
+     "n": 1,
+     "ex": "div.hero_badge-container"
+    },
+    {
+     "v": "16px 0px 0px 16px",
+     "n": 1,
+     "ex": "div.practices_image-wrapper"
+    }
+   ],
+   "shadows": [],
+   "transitions": [
+    {
+     "v": "transform 0.3s ease",
+     "n": 18,
+     "ex": "a"
+    },
+    {
+     "v": "transform, color 0.3s, 0.3s ease, ease",
+     "n": 10,
+     "ex": "a"
+    },
+    {
+     "v": "background-color 0.3s ease",
+     "n": 8,
+     "ex": "a"
+    },
+    {
+     "v": "color, background-color 0.2s, 0.2s ease, ease",
+     "n": 6,
+     "ex": "div"
+    },
+    {
+     "v": "background-color 0.2s ease",
+     "n": 4,
+     "ex": "div"
+    },
+    {
+     "v": "all, transform 0s, 0.5s ease, ease",
+     "n": 4,
+     "ex": "div"
+    },
+    {
+     "v": "border-color, box-shadow 0.15s, 0.15s ease-in-out, ease-in-out",
+     "n": 4,
+     "ex": "select"
+    },
+    {
+     "v": "transform 0.2s ease",
+     "n": 2,
+     "ex": "a"
+    },
+    {
+     "v": "transform 0.15s ease",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "transform, opacity 0.2s, 0.2s ease, ease",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "opacity 0.3s ease-in-out",
+     "n": 1,
+     "ex": "video"
+    }
+   ],
+   "animations": [
+    {
+     "v": "marquee 40s linear xinfinite",
+     "n": 8
+    },
+    {
+     "v": "practiceRotate 6s linear xinfinite",
+     "n": 1
+    }
+   ],
+   "maxWidths": [
+    {
+     "v": "1312px (rendered 1296px)",
+     "n": 11,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 720px)",
+     "n": 4,
+     "ex": "img"
+    },
+    {
+     "v": "584px (rendered 584px)",
+     "n": 4,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 632px)",
+     "n": 3,
+     "ex": "img"
+    },
+    {
+     "v": "960px (rendered 864px)",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "1440px (rendered 1296px)",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 1296px)",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "880px (rendered 767px)",
+     "n": 1,
+     "ex": "div"
+    },
+    {
+     "v": "100% (rendered 647px)",
+     "n": 1,
+     "ex": "img"
+    },
+    {
+     "v": "1312px (rendered 635px)",
+     "n": 1,
+     "ex": "div"
+    }
+   ],
+   "sections": [
+    {
+     "v": "pt 0px pb 0px",
+     "n": 14
+    }
+   ],
+   "gaps": [
+    {
+     "v": "8px",
+     "n": 33
+    },
+    {
+     "v": "16px",
+     "n": 32
+    },
+    {
+     "v": "4px",
+     "n": 12
+    },
+    {
+     "v": "32px",
+     "n": 5
+    },
+    {
+     "v": "27.52px",
+     "n": 4
+    },
+    {
+     "v": "7.2px",
+     "n": 2
+    },
+    {
+     "v": "15px",
+     "n": 2
+    },
+    {
+     "v": "48px",
+     "n": 1
+    },
+    {
+     "v": "60px",
+     "n": 1
+    },
+    {
+     "v": "43.2px",
+     "n": 1
+    },
+    {
+     "v": "16px / col 72px",
+     "n": 1
+    },
+    {
+     "v": "28.8px",
+     "n": 1
+    }
+   ],
+   "paddings": [
+    {
+     "v": "16px",
+     "n": 176
+    },
+    {
+     "v": "8px",
+     "n": 89
+    },
+    {
+     "v": "12px",
+     "n": 70
+    },
+    {
+     "v": "4px",
+     "n": 44
+    },
+    {
+     "v": "24px",
+     "n": 23
+    },
+    {
+     "v": "48px",
+     "n": 23
+    },
+    {
+     "v": "16.56px",
+     "n": 17
+    },
+    {
+     "v": "72px",
+     "n": 15
+    },
+    {
+     "v": "32px",
+     "n": 13
+    },
+    {
+     "v": "9px",
+     "n": 6
+    },
+    {
+     "v": "14px",
+     "n": 5
+    },
+    {
+     "v": "5.6px",
+     "n": 4
+    },
+    {
+     "v": "30px",
+     "n": 3
+    },
+    {
+     "v": "14.4px",
+     "n": 2
+    },
+    {
+     "v": "2px",
+     "n": 2
+    },
+    {
+     "v": "20px",
+     "n": 2
+    },
+    {
+     "v": "64px",
+     "n": 1
+    },
+    {
+     "v": "40px",
+     "n": 1
+    }
+   ],
+   "margins": [
+    {
+     "v": "20px",
+     "n": 58
+    },
+    {
+     "v": "16px",
+     "n": 18
+    },
+    {
+     "v": "4px",
+     "n": 5
+    },
+    {
+     "v": "48px",
+     "n": 3
+    },
+    {
+     "v": "8px",
+     "n": 2
+    },
+    {
+     "v": "10px",
+     "n": 1
+    },
+    {
+     "v": "32px",
+     "n": 1
+    },
+    {
+     "v": "24px",
+     "n": 1
+    }
+   ],
+   "measure": {
+    "text": "Take the ritual home with you. shop sauna essentials and Othership’s signature scents online.",
+    "chars": 93,
+    "lines": 1,
+    "charsPerLine": 93,
+    "width": 1296,
+    "fontSize": "16px",
+    "lineHeight": "24px",
+    "color": "#372338"
+   },
+   "rootVars": {
+    "--background-color--background-primary": "var(--base-color-brand--off-white)",
+    "--text-color--text-primary": "var(--base-color-brand--white)",
+    "--link-color--link-primary": "var(--base-color-brand--dark-purple)",
+    "--base-color-brand--off-black": "#171520",
+    "--base-color-brand--dark-orange": "#a24e2b",
+    "--os-offwhite": "#f5f0e8",
+    "--base-color-brand--off-white": "#ece8e3",
+    "--os-plum": "#372338",
+    "--text-color--text-alternate": "var(--base-color-neutral--white)",
+    "--border-color--border-primary": "var(--base-color-neutral--black)",
+    "--base-color-neutral--white": "white",
+    "--base-color-neutral--black": "black",
+    "--background-color--background-secondary": "var(--base-color-brand--yellow)",
+    "--base-color-brand--transparent": "transparent",
+    "--base-color-brand--white": "white",
+    "--base-color-brand--dark-purple": "#372338",
+    "--base-color-brand--pink": "#cb72c4",
+    "--os-lime": "#dbf572",
+    "--base-color-brand--button-hover": "#d1cac9",
+    "--base-color-brand--teal": "#a7cfc9",
+    "--black-archive<deleted|variable-dccb7db6>": "black",
+    "--os-cream": "#ece8e3",
+    "--background-color--background-alternate": "var(--base-color-brand--dark-purple)",
+    "--link-color--link-alternate": "var(--base-color-neutral--white)",
+    "--text-color--text-secondary": "var(--base-color-brand--dark-purple)",
+    "--background-color--background-tertiary": "var(--base-color-brand--dark-orange)",
+    "--background-color--background-success": "var(--base-color-system--success-green-light)",
+    "--text-color--text-success": "var(--base-color-system--success-green)",
+    "--background-color--background-error": "var(--base-color-system--error-red-light)",
+    "--base-color-neutral--neutral-lightest": "#ece8e3",
+    "--base-color-brand--black": "black",
+    "--base-color-brand--yellow": "#dbf572",
+    "--base-color-brand--dark-khaki": "#9ba17b",
+    "--base-color-brand--grey": "#c4c4c4",
+    "--base-color-brand--mossy-green": "#707967",
+    "--background-color--background-grey": "var(--base-color-brand--grey)",
+    "--background-color--background-dark-khaki": "var(--base-color-brand--dark-khaki)",
+    "--base-color-neutral--neutral": "#666",
+    "--os-espresso": "#2a2825",
+    "--os-radius-btn": "6px",
+    "--os-accent-dk": "#6fa8a1",
+    "--os-accent": "#a7cfc9",
+    "--os-accent-txt": "#1a3330",
+    "--os-page-pad": "2.5rem",
+    "--os-radius-card": "8px",
+    "--os-radius-pill": "100px",
+    "--os-sand": "#ebe8db",
+    "--os-radius-lg": "16px",
+    "--os-gold": "#f0c27f",
+    "--os-amber": "#f2c46d",
+    "--os-sage": "#a5c686",
+    "--os-pad-x": "5%",
+    "--_responsiveness---mobile": "0px",
+    "--base-color-neutral--neutral-lighter": "#ccc",
+    "--base-color-neutral--neutral-light": "#aaa",
+    "--base-color-neutral--neutral-dark": "",
+    "--base-color-neutral--neutral-darker": "#222",
+    "--base-color-neutral--neutral-darkest": "#111",
+    "--base-color-system--success-green": "#027a48",
+    "--base-color-system--success-green-light": "#ecfdf3",
+    "--base-color-system--error-red": "#b42318",
+    "--base-color-system--error-red-light": "#fef3f2",
+    "--border-color--border-secondary": "var(--base-color-neutral--neutral-light)",
+    "--border-color--border-alternate": "var(--base-color-neutral--white)",
+    "--link-color--link-secondary": "var(--base-color-neutral--neutral-light)",
+    "--text-color--text-error": "var(--base-color-system--error-red)",
+    "--os-cta-h": "0px"
+   },
+   "blockedSheets": 1,
+   "reducedMotionRules": 0,
+   "h1": [
+    "Otherworldly sauna and ice bath experiences for human beings to feel good now"
+   ],
+   "h2": [
+    "Othership is a modern bathhouse to regulate your nervous system, process emotions and connect meaningfully with other human beings.",
+    "Class Types",
+    "Everything you need to sweat and drop-in",
+    "Practices",
+    "Social self-care in the city",
+    "Experience",
+    "1000+ reviews",
+    "Shop Othership Products",
+    "Let's stay connected",
+    "Your ship, your journey"
+   ],
+   "h3": [
+    "Through music-driven sauna sessions and guided ice bath experiences we help people feel better—together.",
+    "free flow",
+    "quieter free flow",
+    "evening social",
+    "guided class: up",
+    "guided class: down",
+    "guided class: all around",
+    "Shift your state + regulate",
+    "Shop our best sellers",
+    "IMMERSIVE Wellness that's actually fun",
+    "Kind words from those onboard",
+    "Othership:Booking App",
+    "URL: Digital Space",
+    "IRL: Physical Space",
+    "We're Hiring",
+    "Earn rewards"
+   ],
+   "nav": [
+    "Breathwork App",
+    "Book a session",
+    "Explore Locations"
+   ],
+   "ctas": [
+    "SHOP SALE [115x31 bg #372338 fg #ffffff r 8px pad 5.6px 16px 14px/600]",
+    "Shop [59x34 bg #cb72c4 fg #372338 r 30px pad 8px 12px 12px/500]",
+    "Breathwork App [141x34 bg #ece8e3 fg #372338 r 30px pad 8px 14px 12px/500]",
+    "Book A Class [150x34 bg #dbf572 fg #372338 r 30px pad 8px 14.4px 12px/500]",
+    "Buy a pass [131x34 bg #dbf572 fg #372338 r 30px pad 8px 14.4px 12px/500]",
+    "sign up or login [177x40 bg #dbf572 fg #372338 r 5px pad 12px 16.56px 16px/500]",
+    "Book a session [167x48 bg #a7cfc9 fg #a24e2b r 5px pad 12px 16.56px 16px/500]",
+    "Explore Locations [202x48 bg #a7cfc9 fg #a24e2b r 5px pad 12px 16.56px 16px/500]",
+    "Book free flow [160x47 bg #372338 fg #ffffff r 5px pad 12px 16.56px 14px/600]",
+    "book QUIETER FREE FLOW [227x47 bg #372338 fg #ffffff r 5px pad 12px 16.56px 14px/600]",
+    "Book evening social [201x47 bg #372338 fg #ffffff r 5px pad 12px 16.56px 14px/600]",
+    "Book UP CLASS [150x47 bg #372338 fg #ffffff r 5px pad 12px 16.56px 14px/600]",
+    "Book down class [175x47 bg #372338 fg #ffffff r 5px pad 12px 16.56px 14px/600]",
+    "Book ALL AROUND [172x47 bg #372338 fg #ffffff r 5px pad 12px 16.56px 14px/600]"
+   ],
+   "media": {
+    "img": 51,
+    "svg": 145,
+    "video": 1,
+    "canvas": 0
+   }
+  }
+ },
+ "head": {
+  "lang": "en",
+  "title": "Othership | Immersive Sauna + Ice Bath",
+  "description": "Othership is a space for transformation. Explore the sauna to sweat, ice baths to drop-in and a commons to be yourself with others. Embark on a shared journey to regulate yourself and your emotions, in a world that can’t be regulated, and expect to shift your state in more ways than one.",
+  "canonical": null,
+  "robots": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "themeColor": [],
+  "colorScheme": null,
+  "og": [
+   {
+    "key": "og:title",
+    "content": "Othership | Immersive Sauna + Ice Bath"
+   },
+   {
+    "key": "og:description",
+    "content": "Othership is a space for transformation. Explore the sauna to sweat, ice baths to drop-in and a commons to be yourself with others. Embark on a shared journey to regulate yourself and your emotions, in a world that can’t be regulated, and expect to shift your state in more ways than one."
+   },
+   {
+    "key": "og:image",
+    "content": "https://cdn.prod.website-files.com/67c208983c2848098aa364f1/67d0a166641f4fbaf2c62065_othership-homepage-open-graph.jpg"
+   },
+   {
+    "key": "og:type",
+    "content": "website"
+   }
+  ],
+  "twitter": [
+   {
+    "key": "twitter:title",
+    "content": "Othership | Immersive Sauna + Ice Bath"
+   },
+   {
+    "key": "twitter:description",
+    "content": "Othership is a space for transformation. Explore the sauna to sweat, ice baths to drop-in and a commons to be yourself with others. Embark on a shared journey to regulate yourself and your emotions, in a world that can’t be regulated, and expect to shift your state in more ways than one."
+   },
+   {
+    "key": "twitter:image",
+    "content": "https://cdn.prod.website-files.com/67c208983c2848098aa364f1/67d0a166641f4fbaf2c62065_othership-homepage-open-graph.jpg"
+   },
+   {
+    "key": "twitter:card",
+    "content": "summary_large_image"
+   }
+  ],
+  "jsonld": [
+   {
+    "index": 0,
+    "inHead": true,
+    "bytes": 4408,
+    "types": [
+     "Organization",
+     "ContactPoint",
+     "HealthClub",
+     "PostalAddress",
+     "GeoCoordinates",
+     "AggregateRating",
+     "OpeningHoursSpecification",
+     "Product",
+     "BreadcrumbList",
+     "ListItem"
+    ],
+    "context": "https://schema.org"
+   }
+  ],
+  "icons": [
+   {
+    "rel": "shortcut icon",
+    "type": "image/x-icon",
+    "sizes": "",
+    "media": "",
+    "href": "https://cdn.prod.website-files.com/67c208983c2848098aa364f1/67d0ae456962a659bdff5f52_favicon.png"
+   },
+   {
+    "rel": "apple-touch-icon",
+    "type": "",
+    "sizes": "",
+    "media": "",
+    "href": "https://cdn.prod.website-files.com/67c208983c2848098aa364f1/67d0ae684ea579e2a062d1b6_webclip.png"
+   }
+  ],
+  "order": [
+   "0 style 58B",
+   "1 meta charset",
+   "2 link preconnect",
+   "3 title",
+   "4 meta description",
+   "5 meta og:title",
+   "6 meta og:description",
+   "7 meta og:image",
+   "8 meta twitter:title",
+   "9 meta twitter:description",
+   "10 meta twitter:image",
+   "11 meta og:type",
+   "12 meta twitter:card",
+   "13 meta viewport",
+   "14 meta generator",
+   "15 link stylesheet",
+   "16 style 363B",
+   "17 script src async",
+   "18 script src async",
+   "19 script src async",
+   "20 script src async",
+   "21 script src async",
+   "22 script src async",
+   "23 script src async",
+   "24 script src async",
+   "25 script src async",
+   "26 script src async",
+   "27 script inline text/javascript 181B",
+   "28 link shortcut icon",
+   "29 link apple-touch-icon",
+   "30 style 495B",
+   "31 link preload as=font",
+   "32 link preload as=font",
+   "33 link preload as=font",
+   "34 link dns-prefetch",
+   "35 link preconnect",
+   "36 script inline 401B",
+   "37 script src async",
+   "38 script src async",
+   "39 noscript",
+   "40 script src defer",
+   "41 script inline 430B",
+   "42 script src",
+   "43 script src async",
+   "44 script inline 437B",
+   "45 script src async",
+   "46 script inline 318B",
+   "47 meta msvalidate.01",
+   "48 script inline application/ld+json 4410B",
+   "49 style 557B",
+   "50 script src async",
+   "51 script src async",
+   "52 script src",
+   "53 script src async",
+   "54 script src async",
+   "55 style 2675B",
+   "56 script src async",
+   "57 script src async",
+   "58 script src async",
+   "59 script src async"
+  ],
+  "positions": {
+   "count": 60,
+   "title": 3,
+   "description": 4,
+   "canonical": null,
+   "firstOg": 5,
+   "firstJsonLd": 48,
+   "firstStylesheet": 0,
+   "firstScript": 17,
+   "firstLargeInline": null
+  },
+  "headBytes": 18501,
+  "htmlBytes": 473090,
+  "served": {
+   "bytes": 439824,
+   "headBytes": 11887,
+   "order": [
+    "0 meta charset",
+    "1 link preconnect",
+    "2 title",
+    "3 meta description",
+    "4 meta og:title",
+    "5 meta og:description",
+    "6 meta og:image",
+    "7 meta twitter:title",
+    "8 meta twitter:description",
+    "9 meta twitter:image",
+    "10 meta og:type",
+    "11 meta twitter:card",
+    "12 meta viewport",
+    "13 meta generator",
+    "14 link stylesheet",
+    "15 style",
+    "16 script inline text/javascript",
+    "17 link shortcut icon",
+    "18 link apple-touch-icon",
+    "19 style",
+    "20 link preload",
+    "21 link preload",
+    "22 link preload",
+    "23 link dns-prefetch",
+    "24 link preconnect",
+    "25 script inline",
+    "26 noscript",
+    "27 script src",
+    "28 script inline",
+    "29 script src",
+    "30 script inline",
+    "31 script inline",
+    "32 meta msvalidate.01",
+    "33 script inline application/ld+json",
+    "34 style"
+   ],
+   "over2MB": false
+  }
+ }
+}

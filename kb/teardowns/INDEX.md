@@ -15,8 +15,13 @@ How to use it (the Critic's step "compare to exemplars"): pick the job first (ta
 | Dashboard or app UI | [linear-app](linear-app.md) | [stripe-dashboard](stripe-dashboard.md), [vercel-dashboard](vercel-dashboard.md) | Density, row heights, status color, 12 to 13px type |
 | Consumer app or to-do style UI | [things-home](things-home.md) | [notion-product](notion-product.md), [superhuman-home](superhuman-home.md) | Calm UI, keyboard-first, published app shots |
 | Phone (390) layout | the 390 rows of the job's first pick | [apple-macbook-air](apple-macbook-air.md), [stripe-home](stripe-home.md) | Every teardown records the 390 hero size and characters per line |
+| Landing page, premium product or service (measured 2026-12-19) | [rivian-home](rivian-home.md) | [eightsleep-home](eightsleep-home.md), [leica-home](leica-home.md), [othership-home](othership-home.md) (playful) | Davon's taste set: photo-led sections, size gap, nav hand-over, colour pacing |
 | Brand, studio or portfolio | [pentagram-home](pentagram-home.md) | [teenage-engineering-home](teenage-engineering-home.md), [rauno-home](rauno-home.md), [emilkowalski-home](emilkowalski-home.md) | Work as the color, proportional layout, interaction craft, restraint |
 | Editorial or long read | [brandidentity-home](brandidentity-home.md) | [nytimes-feature](nytimes-feature.md) (not measured, see below) | Two faces with fixed jobs, fluid type tokens, magazine rhythm |
+| [rivian-home](rivian-home.md) | ● | ● | ● |  | ● | ● |  |  |  |  | ● |  |
+| [leica-home](leica-home.md) | ○ | ○ | ● | ● | ○ |  |  | ● |  |  |  |  |
+| [eightsleep-home](eightsleep-home.md) | ● | ● | ○ | ● | ● | ○ |  | ● |  |  |  |  |
+| [othership-home](othership-home.md) | ○ | ● |  |  | ● |  |  | ○ |  |  | ● |  |
 
 ## 2. Pick by domain
 
@@ -56,6 +61,7 @@ How to use it (the Critic's step "compare to exemplars"): pick the job first (ta
 - **Variable in-between weights:** Linear 510 and 590, Vercel 450, Superhuman 460 and 540, Mercury 360, 420 and 480, Pentagram 350 and 375.
 - **Product shown as live HTML, not screenshots:** Stripe, Linear, Raycast, Framer, Notion.
 - **One weight or one face for a whole page:** Stripe (300), Ramp (400), Cash App, Emil Kowalski (one 16px size).
+- **Premium product set (2026-12-19), shared by 3 or 4 of Rivian, Leica, Eight Sleep, Othership:** photos fade into the section colour (Rivian, Eight Sleep, Othership); a size gap, reading sizes up to 24px then display 54 to 96px on desktop and 39 to 44px on phone (all four); the nav is clear over the hero and turns frosted or solid on scroll (Leica, Eight Sleep, also Lucid); text only in one dark ink and white (all four).
 - **Contrast misses inside the exemplar set** (do not copy): Raycast gray heading halves 3.75:1, Designjoy hero sub 2.44:1, Family colored eyebrows 2.2 to 3.6:1, Apple `#86868b` below large sizes, Notion's closing button 4.03:1. The fundamentals gate in `kb/FOUNDATIONS.md` still applies to anything borrowed.
 
 ## 4. Coverage and gaps
