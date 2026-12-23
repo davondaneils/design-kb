@@ -1129,7 +1129,16 @@ async function lintOne(browser, target, outPath) {
 // record each text box and color, hide all text, screenshot, decode in a canvas, take the minimum ratio.
 async function overlayCheck(page, targets, scheme, width, add) {
   const items = await page.evaluate((targets) => {
-    const toRGB = (c) => (c.match(/[\d.]+/g) || []).slice(0, 4).map(Number);
+    // Computed colors are not always rgb(): Chrome returns oklch(), lab() and color() as written, and reading their
+    // numbers as red, green and blue made every such text color near-black (cream on a dark photo measured 1.1:1,
+    // and dark-on-light could pass by accident). Let the canvas convert any CSS color to sRGB.
+    const cx = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+    const toRGB = (c) => {
+      if (/^rgba?\(/.test(c)) return (c.match(/[\d.]+/g) || []).slice(0, 4).map(Number);
+      cx.clearRect(0, 0, 1, 1); cx.fillStyle = '#000'; cx.fillStyle = c; cx.fillRect(0, 0, 1, 1);
+      const d = cx.getImageData(0, 0, 1, 1).data;
+      return [d[0], d[1], d[2], Math.round(d[3] / 2.55) / 100];
+    };
     const out = [];
     for (const t of targets) {
       let el; try { el = document.querySelector(t); } catch { continue; }
