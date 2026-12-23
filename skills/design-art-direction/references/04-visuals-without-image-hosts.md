@@ -79,6 +79,17 @@ Hobbs: a grid that stores an angle at each point; resolution about 0.5 percent o
 ### 7. CSS-drawn object (simple packaging, cards, devices)
 Allowed when the object is mostly rectangles: use `aspect-ratio` from the real product, layered gradients for one consistent light, `border-radius` from the radius scale, real HTML text on the label. Keep the object `aria-hidden` and name it once on the wrapping `figure`.
 
+**7a. When the object is a product the reader knows (a phone, a browser, a search page, a message thread), draw the product, not a sketch of it.** A dark rounded rectangle with a few lines of text reads as a wireframe. If the picture's job is recognition ("that is my phone, that is what Google shows me"), a wireframe fails the job. Davon sent one back on the Flagship sales page: "Make the mockup look more like an iPhone ... as realistic as possible" (2026-12-04, research note section "Correction").
+- **Decide first: generic or real.** Generic (a diagram of "a phone") keeps the page's radius and type scale and no one should mistake it for a real device. Real means the product's own numbers everywhere. Do not ship the halfway version.
+- **Use the product's unit.** An iPhone 17 screen is 402 x 874 points at 3x, with safe areas of 62 points top and 34 bottom [D1]. Set one unit token on the wrapper (`--pt: 1px`), write every length as `calc(N * var(--pt))`, and scale the whole wrapper with one `transform: scale(var(--k))`, where a script sets `--k` to the smaller of box width over drawing width and box height over drawing height. Not `zoom` and not container units: small type hits the browser's minimum font size and the engines differ. (opinion, checked in Chromium and WebKitGTK)
+- **Corners, type, icons and colours are the product's, not the page's.** Declare them as custom properties on the wrapper so the CSS audit still holds (no raw colours or px in rules). Mark the wrapper `data-lint-skip="radius type-scale spacing icons typography"` and write the reason in the design log. Do not skip `overlay`: contrast still counts inside a drawing.
+- **Where the real product fails contrast, fix the drawing.** White on Apple's message blue (#007AFF) measures 4.0:1; deepen the blue until it passes 4.5:1. Nobody notices the shade. (measured)
+- **Fill the screen with what would really be there at that moment.** A clock that moves forward from screen to screen, a visited link in purple, ratings with counts, a fourth result cut off by the toolbar. Real screens are never half empty.
+- **Icons inline, not a sprite.** `<use href="#id">` breaks on hosts that add a `<base>` tag. Give each icon padding inside its own box and one cap and join style, so the icon audit passes without an opt-out.
+- **Check class names against the rest of the stylesheet.** A drawing brings dozens of short names (`.pin` collided with the page's own `.pin`).
+- **It is another company's product: tell the owner.** Apple asks that a product image in someone else's marketing be "an actual photograph of the genuine Apple product and not an artist's rendering" [D2]. Google asks to "Use only Google-approved artwork when using Google's logos" and not to "remove, distort, or alter any element of a Google Brand Feature" [D3]. A drawn look-alike follows neither. Leave out their logos and product names unless the owner asks, flag it in the hand-over as the owner's decision, and name the neutral version you can swap in. This is a flag, not legal advice.
+- **Known gap in the gate.** `tools/lint.mjs` reads `data-lint-skip`; the polish audit's radius check and the icon audit do not. Expect the polish audit to report the device's corners. Say so in the hand-over. Do not edit an audit so your own page passes; that is the owner's call.
+
 ### 8. Honest photo slot
 `<figure class="slot" style="aspect-ratio: 4 / 5">` with a quiet surface, the concept's motif at low contrast, and a visible caption ("Photo: the 1962 Probat, door open, coming soon") only on internal previews. On a public page, prefer drawing to an empty slot. The hand-over carries the request (05).
 
@@ -107,6 +118,7 @@ Allowed when the object is mostly rectangles: use `aspect-ratio` from the real p
 |---|---|
 | Contours generated from the farm's altitude | A random blob gradient |
 | A bag drawn to the real 3:4.2 pouch shape with a live HTML label | A rectangle with a sticker |
+| A phone drawn in the iPhone's own points, with screens that look like the real apps | A dark rounded rectangle with grey bars that is supposed to read as "their phone" |
 | Sparkline beside the number it summarizes | Sparkline instead of the number |
 | `aria-hidden` texture, named figure | Unlabeled SVG read out node by node |
 | Seeded, identical every render | `Math.random()` art that changes per load |
@@ -138,4 +150,7 @@ Claim IDs refer to the research notes in `kb/research/art-direction/` (quotes, t
 - [V12] https://www.tylerxhobbs.com/words/flow-fields
 - [V13] https://www.edwardtufte.com/notebook/sparkline-theory-and-practice-edward-tufte/
 - [V14] https://stripe.com
+- [D1] https://useyourloaf.com/blog/iphone-17-screen-sizes/ (accessed 2026-12-04)
+- [D2] https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html (accessed 2026-12-04)
+- [D3] https://partnermarketinghub.withgoogle.com/brands/google/trademarks-and-terms/trademark-guidelines-for-proper-usage/ (accessed 2026-12-04)
 - [V15] https://developer.apple.com/tutorials/data/design/human-interface-guidelines/images.json
