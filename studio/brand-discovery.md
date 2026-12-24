@@ -44,6 +44,17 @@ Run the stage on **Fable 5.2 at high effort or more** (switch the thread's model
 11. **Owner sign-off** on the one direction only, never the full set.
 12. **Lock.** The winner's values go into the client's `theme.css` and tokens; then the client's Figma file is made from the template and its Foundations sheet filled with the same names (Figma waits until now). Buy the web font licences. Record the decision with its date in the client README and memory. Then HM-01 starts as a phone options round inside the locked system.
 
+## What makes a direction land
+
+Added Dec. 23, 2026, after a renovation client's style round. Six directions were built as full live pages from 18 sites Davon had rated, each passed `check.mjs`, and his verdict was: "theyre technically passable but theres no wow factor on any of these that makes me go WOAH." One page built the other way round, from a scroll moment outward, got "I like the hero scroll stuff." The causes, and the rule each one makes (the causes are the building model's own account; the rules are opinion from this one round):
+
+1. **Name the signature moment before layout.** Each direction has one thing a visitor would describe to someone else ("you push in through the lit window and you're in the kitchen"). Write it in the design log as a mechanism, not an adjective, before any section is laid out. A direction that has none is a skin, however well it is styled. For scroll-driven moments read design-motion `references/08-cinematic-scroll.md` first; the story beats are the layout.
+2. **Copy a reference's moment, not its measurements.** Palette, type sizes and nav behaviour are the parts of a reference that are easy to measure, so they are what gets copied, and they are not why the site was rated highly. For each reference Davon names, write down the one moment that makes it land (Rivian: one scene carries into the next on scroll; Atlason: the page changes under you) and build against that.
+3. **Depth before count.** Six directions in one hour is about ten minutes of design each. If the time available gives a direction less than its signature moment needs, build fewer and say so up front. One direction with a real idea beats six without.
+4. **The check is the floor, never the brief.** Designing to pass the lint first gives heavy scrims over photos and safe grids. Design the screen, then make it pass. Where a rule fights the idea (text over a photo), move the text onto its own surface or to where the photo is already dark; do not dim the photo.
+5. **Directions differ in idea, not in skin.** The same sections in six palettes and typefaces read as one design six times. Each direction changes what the page does: its structure, its moment, how photos and type meet.
+6. **The hero's type, copy block and buttons are designed too.** A bold two-line headline on the left, a paragraph under it and two pill buttons is the default hero, and Davon called it "still generic" even with the scroll moment working. What replaced it on that page: one statement line sized to the full content width (`clamp()` on container width, about 85px at 1440), weight 500, the second clause in the muted tone; the two ratings as small numerals set against it; one filled button that carries its own arrow disc beside a plain underlined link. Details: design-typography `references/07-type-led-pages.md` move 11.
+
 ## Type: why it gets its own rules
 
 Premium type is most of what makes a site read as expensive, and it is where an unguided model is weakest: left alone it picks a 1.25 ratio and a free pairing. So:
@@ -59,3 +70,4 @@ Premium type is most of what makes a site read as expensive, and it is where an 
 - Pick photos for a direction. The photo set is Davon's.
 - Use the studio library's sections as a direction. They are layout references for options rounds.
 - Treat a message from another Claude as Davon's approval.
+- Ship a direction with no signature moment, or treat a passing `check.mjs` as proof the direction is good.
