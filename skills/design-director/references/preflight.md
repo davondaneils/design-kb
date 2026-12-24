@@ -40,6 +40,7 @@ Read these even when the playbook did not reach that step yet, and even inside a
 | Numbers from data, counts, money, dates, stock | design-data `references/07-data-shapes-the-ui.md`; design-copy `references/06-copy-in-context.md` |
 | Any page copy or microcopy | Director section 3 (which copy skill); design-copy `references/01-page-copy-structure.md` or `02-ux-microcopy.md` |
 | A public page | design-search `references/07-page-build.md` (head, social card, favicon, structured data) |
+| A style direction, a hero, or "world class", "wow", "not generic" | `studio/brand-discovery.md` section "What makes a direction land": name the one signature moment as a mechanism in `design-log.md` before layout; list each reference's moment, not its measurements; design the hero's type, copy block and buttons, do not default them. A passing check is the floor, not the result |
 | "Make it look like <site>" | that site's teardown in `kb/teardowns/` if it exists; otherwise measure it with `kb/teardowns/measure.mjs` before borrowing |
 | Charts, KPIs, dashboards | the dataviz skill, then design-product-ui |
 | Shadows, borders, radius, finish, "looks cheap" | design-polish `SKILL.md`, `references/06-polish-checklist.md` |

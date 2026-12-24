@@ -124,3 +124,16 @@ The half-time figures are computed from the curves (x = 0.5). Adopted as `--ease
 - Count-up numbers (Valmora's tachometer, Cold Club's cooling curve): our rule is that numbers stay still on arrival (design-motion rule 10).
 - Smooth-scroll libraries (Lenis is in Scrolltide's listed stack): take scroll from the reader (design-motion 03, never scroll-jack). Pinned stages driven by native scroll are fine.
 - Cursor toys as the hero's point (googly-eye buttons, pointer-grown grass, burn-through reveals): a novelty that does not say what the product is. Fine as a second-screen delight on a studio portfolio.
+
+## H. Field note: a renovation client's style round (Dec. 23, 2026)
+
+Source: the client project's thread and design log (private; "Style directions, round 3" and "Direction 7"); one build, one judge (Davon). Tier: first-hand, a single case.
+
+- **What was built first.** Six full pages in about 55 minutes from 18 sites Davon had rated (Rivian, Eight Sleep, Oura, Leica, Analogue, Sonos, Porsche, Atlason, Archive for Space, Lafour, Atmos, Raca, Ghia, Brightland, Liquid Death, Locomotive, Othership; Lucid studied, not used). Each took its references' palette, type sizes and nav behaviour, used the same four sections, and animated with fade-ups. All six passed `check.mjs`.
+- **Verdict.** "why arent these as world class as possible? like theyre technically passable but theres no wow factor on any of these that makes me go WOAH."
+- **The building model's account of why.** Breadth over depth; measurable traits copied instead of each reference's signature moment; generic motion; layouts shaped by the lint (heavy scrims so text over photos passes); one skeleton in six skins.
+- **What was built second.** One page, planned from three scroll moments (section 1 rule 2 of the skill chapter): a push in through the lit window of a dusk exterior into a kitchen (two stills, no film); the three price steps as chapters on one pinned sheet with the photo changing behind; the award kitchen growing from an inset card to the full screen. Native scroll, `position: sticky`, one `requestAnimationFrame` loop with a damped follow, stills under reduced motion. About 16 minutes to a passing build.
+- **Verdict.** "I like the hero scroll stuff. now just the UI design of the text heading, body and buttons on the hero before that happens its still generic." So the moment carried, and the hero's static UI needed its own design pass (fix recorded in `studio/brand-discovery.md` and design-typography `references/07-type-led-pages.md` move 11).
+- **Values that worked.** Window found from the photo's own pixels (a rectangle about 7% of the photo's width); zoom over 1.5 screen heights, scale `S^(t^1.3)`; outside shade to 88% by two thirds of the move; inside fades in from `t` 0.2 to 0.45; sheet lands at 1.62 screen heights on a wide screen (after the room has opened) and 1.42 on a phone; chapters every 0.8 screen heights; award card from a 20% by 22% inset with a 24px radius to full over 0.9 screen heights.
+- **Not verified.** Smoothness was judged from frame strips, not a recording; no fresh-context review.
+
