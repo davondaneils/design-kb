@@ -15,6 +15,7 @@ One table for "where do I look for X". Each row points at the file that holds th
 | The research behind any skill rule, with quotes and dates | `kb/research/<domain>/` (same file names as the skill references) |
 | Past critic findings to not repeat | `kb/reviews/` (start with `round3-critic.md`) |
 | Tested pages that passed the gate | `kb/tests/` |
+| A project's own reference library: foundation options and part entries the client or Davon voted on, with house rules rebuilt from `kb/FOUNDATIONS.md` | project files `studio/reference-library/` (`library.md` to read, `library.json` for scripts, `tools/build.mjs` rebuilds, `tools/check-options.mjs` gates an options page). Lives outside this repo |
 
 ## 2. Outside resources, already mined
 | Resource | What it is for | Mined into |

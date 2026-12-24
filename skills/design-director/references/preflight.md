@@ -43,6 +43,7 @@ Read these even when the playbook did not reach that step yet, and even inside a
 | "Make it look like <site>" | that site's teardown in `kb/teardowns/` if it exists; otherwise measure it with `kb/teardowns/measure.mjs` before borrowing |
 | Charts, KPIs, dashboards | the dataviz skill, then design-product-ui |
 | Shadows, borders, radius, finish, "looks cheap" | design-polish `SKILL.md`, `references/06-polish-checklist.md` |
+| Any options round (fonts, scales, colour, depth, motion, sections, parts) in a project whose files hold a reference library (`studio/reference-library/library.md`) | That `library.md` for the parts in play (house rules, his Yes sites, his No list, entries) and the library's live votes, which override seeds. Build every option from named entries: mark it `<section data-option="A" data-ref="entry-id">`. Before showing the page, `node studio/reference-library/tools/check-options.mjs <page.html> --votes <votes file>` must exit 0: it fails an option with no entry, an unknown entry, an entry voted No, or anything on the No list. Never edit the built files; the library's README says how to add a link |
 | A resource, site or library Davon names | `references/resource-index.md` first: it may be mined already. If it is new, mine it into a research note and the skill it belongs to; never use it once and lose it |
 
 ## 3. The read log (proof you read it)
